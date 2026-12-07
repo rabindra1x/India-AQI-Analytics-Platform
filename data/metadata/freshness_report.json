@@ -1,0 +1,11 @@
+{
+  "report_generated_utc": "2026-12-07T17:24:23.948358Z",
+  "earliest_timestamp": "2026-12-07 14:30:00+00:00",
+  "latest_timestamp": "2026-12-07 14:30:00+00:00",
+  "data_age_minutes": 174.4,
+  "stale": true,
+  "total_records": 4067,
+  "n_stations": 581,
+  "n_states": 31,
+  "n_cities": 296
+}

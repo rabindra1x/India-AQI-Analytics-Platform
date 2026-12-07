@@ -1,0 +1,60 @@
+[
+  {
+    "retrieval_timestamp_utc": "2026-12-07T15:17:17.457434Z",
+    "source_url": "https://api.data.gov.in/resource/3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
+    "source_name": "Real time Air Quality Index from various locations (CPCB via data.gov.in)",
+    "license": "Government Open Data License - India (GODL)",
+    "frequency": "hourly (latest snapshot per station/pollutant)",
+    "coverage": "All India (CPCB monitoring stations)",
+    "api_metadata": {
+      "index_name": "3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
+      "title": "Real time Air Quality Index from various locations",
+      "org": [
+        "Ministry of Environment, Forest and Climate Change",
+        "Central Pollution Control Board"
+      ],
+      "source": "data.gov.in",
+      "version": "2.2.0",
+      "status": "ok",
+      "updated_date": "2026-12-07T15:03:51Z",
+      "created_date": "2016-04-08T00:00:00Z",
+      "total_records": 4067
+    },
+    "files": {
+      "raw_json": "C:\\Users\\rabin\\OneDrive\\Desktop\\air quality analytics\\data\\raw\\data_gov_in\\air_quality_raw_20261207_151717.json",
+      "raw_csv": "C:\\Users\\rabin\\OneDrive\\Desktop\\air quality analytics\\data\\raw\\data_gov_in\\air_quality_raw_20261207_151717.csv",
+      "record_count": 4067
+    },
+    "record_count": 4067,
+    "notes": "This is a live snapshot, not a historical time series. Historical coverage must be built by periodic re-ingestion. A registered data.gov.in API key is required for production use (set DATA_GOV_IN_API_KEY)."
+  },
+  {
+    "retrieval_timestamp_utc": "2026-12-07T15:47:45.843045Z",
+    "source_url": "https://api.data.gov.in/resource/3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
+    "source_name": "Real time Air Quality Index from various locations (CPCB via data.gov.in)",
+    "license": "Government Open Data License - India (GODL)",
+    "frequency": "hourly (latest snapshot per station/pollutant)",
+    "coverage": "All India (CPCB monitoring stations)",
+    "api_metadata": {
+      "index_name": "3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
+      "title": "Real time Air Quality Index from various locations",
+      "org": [
+        "Ministry of Environment, Forest and Climate Change",
+        "Central Pollution Control Board"
+      ],
+      "source": "data.gov.in",
+      "version": "2.2.0",
+      "status": "ok",
+      "updated_date": "2026-12-07T15:03:51Z",
+      "created_date": "2016-04-08T00:00:00Z",
+      "total_records": 4067
+    },
+    "files": {
+      "raw_json": "C:\\Users\\rabin\\OneDrive\\Desktop\\air quality analytics\\data\\raw\\data_gov_in\\air_quality_raw_20261207_154745.json",
+      "raw_csv": "C:\\Users\\rabin\\OneDrive\\Desktop\\air quality analytics\\data\\raw\\data_gov_in\\air_quality_raw_20261207_154745.csv",
+      "record_count": 4067
+    },
+    "record_count": 4067,
+    "notes": "This is a live snapshot, not a historical time series. Historical coverage must be built by periodic re-ingestion. A registered data.gov.in API key is required for production use (set DATA_GOV_IN_API_KEY)."
+  }
+]

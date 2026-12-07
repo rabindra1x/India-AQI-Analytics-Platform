@@ -1,0 +1,71 @@
+{
+  "source_file": "C:\\Users\\rabin\\OneDrive\\Desktop\\air quality analytics\\data\\raw\\data_gov_in\\air_quality_raw_20261207_154745.csv",
+  "validation_timestamp_utc": "2026-12-07T17:18:17.971134Z",
+  "total_rows": 4067,
+  "flagged_rows": 401,
+  "valid_rows": 3666,
+  "aqi_usable_rows": 3698,
+  "flag_breakdown": {
+    "qc_missing_value": 369,
+    "qc_duplicate": 36,
+    "qc_invalid_timestamp": 0,
+    "qc_invalid_coords": 0,
+    "qc_negative": 0,
+    "qc_outlier": 0,
+    "qc_invalid_station": 0
+  },
+  "coverage": {
+    "states": 31,
+    "cities": 296,
+    "stations": 581,
+    "pollutants": [
+      "CO",
+      "NH3",
+      "NO2",
+      "OZONE",
+      "PM10",
+      "PM2.5",
+      "SO2"
+    ],
+    "states_list": [
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chandigarh",
+      "Chhattisgarh",
+      "Delhi",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jammu and Kashmir",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Ladakh",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Odisha",
+      "Puducherry",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ]
+  },
+  "staleness": {
+    "stale": false,
+    "latest_timestamp": "07-12-2026 20:00:00 (IST)",
+    "latest_timestamp_utc": "07-12-2026 14:30:00 (UTC)",
+    "age_hours": 2.8
+  },
+  "rules": "No readings were silently deleted. All questionable records are retained with quality flags in validated_with_flags.csv. Outliers are judged against physical limits only; duplicate rows stay AQI-usable because they carry the same valid reading."
+}

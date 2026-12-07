@@ -1,0 +1,112 @@
+# ===========================================================================
+# India Air Quality Analytics - .gitignore
+# ---------------------------------------------------------------------------
+# Things listed here are NOT pushed to GitHub.
+# Rule of thumb: never commit secrets, installed dependencies, build output,
+# caches, the local database, or temporary/scratch files.
+# Files the app needs to run (processed CSVs, source code, docs) ARE committed.
+# ===========================================================================
+
+
+# ---------------------------------------------------------------------------
+# Secrets and environment files
+# ---------------------------------------------------------------------------
+# Real credentials must never be committed. Keep only the example file.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# Local scratch files that may contain an API key or raw API responses.
+api_key*.txt
+api_response.txt
+api_retry*.txt
+
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Virtual environments (large, machine-specific)
+venv/
+.venv/
+env/
+ENV/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+
+# ---------------------------------------------------------------------------
+# Node.js / Next.js frontend
+# ---------------------------------------------------------------------------
+node_modules/
+.next/
+out/
+build/
+dist/
+.eslintcache
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# ---------------------------------------------------------------------------
+# Database (local runtime file, recreated automatically from the CSVs)
+# ---------------------------------------------------------------------------
+data/air_quality.db
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+
+# ---------------------------------------------------------------------------
+# Raw downloaded snapshots (large, replaceable by re-running the pipeline)
+# Processed data in data/processed/ IS committed so the app runs after cloning.
+# ---------------------------------------------------------------------------
+data/raw/**
+
+
+# ---------------------------------------------------------------------------
+# Logs and temporary files
+# ---------------------------------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+
+
+# ---------------------------------------------------------------------------
+# Editor and operating-system files
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+
+# ---------------------------------------------------------------------------
+# Local scratch script (unused by the app; remove this line if you want it
+# versioned)
+# ---------------------------------------------------------------------------
+extract_pdf.py

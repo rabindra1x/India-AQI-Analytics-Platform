@@ -1,0 +1,707 @@
+FILE: caaqms_stations_list.pdf  PAGES: 17
+
+----- PAGE 1 -----
+CAAQM Stations
+ 
+Andaman and Nicobar
+S. No. Station Name City
+1 Police Line, Sri Vijaya Puram - ANPCC Sri Vijaya Puram
+Total Stations 1
+Andhra Pradesh
+S. No. Station Name City
+2 Secretariat, Amaravati - APPCB Amaravati
+3 Gulzarpet, Anantapur - APPCB Anantapur
+4 Gangineni Cheruvu, Chittoor - APPCB Chittoor
+5 District Court, Eluru - APPCB Eluru
+6 Rajendra Nagar North, Guntur - APPCB Guntur
+7 Yerramukkapalli, Kadapa - APPCB Kadapa
+8 Srinivas Nagar Colony, Machilipatnam - APPCB Machilipatnam
+9 Ambedkar Nagar, Nellore - APPCB Nellore
+10 Anand Kala Kshetram, Rajamahendravaram - APPCB Rajamahendravaram
+11 Toll Gate, Tirumala - APPCB Tirumala
+12 Vaikuntapuram, Tirupati - APPCB Tirupati
+13 HB Colony, Vijayawada - APPCB Vijayawada
+14 Kanuru, Vijayawada - APPCB Vijayawada
+15 PWD Grounds, Vijayawada - APPCB Vijayawada
+16 Rajiv Gandhi Park, Vijayawada - APPCB Vijayawada
+17 Rajiv Nagar, Vijayawada - APPCB Vijayawada
+18 GVM Corporation, Visakhapatnam - APPCB Visakhapatnam
+Total Stations 17
+Arunachal Pradesh
+S. No. Station Name City
+19 Naharlagun, Naharlagun - APSPCB Naharlagun
+Total Stations 1
+Assam
+S. No. Station Name City
+20 Central Academy for SFS, Byrnihat - PCBA Byrnihat
+21 IITG, Guwahati - PCBA Guwahati
+22 LGBI Airport, Guwahati - PCBA Guwahati
+23 Pan Bazaar, Guwahati - PCBA Guwahati
+----- PAGE 2 -----
+24 Railway Colony, Guwahati - PCBA Guwahati
+25 Christianpatty, Nagaon - PCBA Nagaon
+26 Bata Chowk, Nalbari - PCBA Nalbari
+27 Tarapur, Silchar - PCBA Silchar
+28 Girls College, Sivasagar - PCBA Sivasagar
+Total Stations 9
+Bihar
+S. No. Station Name City
+29 Kharahiya Basti, Araria - BSPCB Araria
+30 New DM Office, Arrah - BSPCB Arrah
+31 Gurdeo Nagar, Aurangabad - BSPCB Aurangabad
+32 Lohiyanagar, Begusarai - BSPCB Begusarai
+33 Kamalnath Nagar, Bettiah - BSPCB Bettiah
+34 DM Office_Kachari Chowk, Bhagalpur - BSPCB Bhagalpur
+35 Mayaganj, Bhagalpur - BSPCB Bhagalpur
+36 D M Colony, Bihar Sharif - BSPCB Bihar Sharif
+37 Charitra Van, Buxar - BSPCB Buxar
+38 Darshan Nagar, Chhapra - BSPCB Chhapra
+39 Town Hall - Lal Bagh, Darbhanga - BSPCB Darbhanga
+40 Collectorate, Gaya - BSPCB Gaya
+41 Kareemganj, Gaya - BSPCB Gaya
+42 SFTI Kusdihra, Gaya - BSPCB Gaya
+43 Industrial Area, Hajipur - BSPCB Hajipur
+44 Mirchaibari, Katihar - BSPCB Katihar
+45 SDM Office_Khagra, Kishanganj - BSPCB Kishanganj
+46 Forest Rest House, Manguraha - BSPCB Manguraha
+47 Gandak Colony, Motihari - BSPCB Motihari
+48 Town Hall, Munger - BSPCB Munger
+49 Buddha Colony, Muzaffarpur - BSPCB Muzaffarpur
+50 MIT-Daudpur Kothi, Muzaffarpur - BSPCB Muzaffarpur
+51 Muzaffarpur Collectorate, Muzaffarpur - BSPCB Muzaffarpur
+52 DRM Office Danapur, Patna - BSPCB Patna
+53 Govt. High School Shikarpur, Patna - BSPCB Patna
+54 IGSC Planetarium Complex, Patna - BSPCB Patna
+55 Muradpur, Patna - BSPCB Patna
+56 Rajbansi Nagar, Patna - BSPCB Patna
+57 Samanpura, Patna - BSPCB Patna
+58 Mariam Nagar, Purnia - BSPCB Purnia
+59 Dangi Tola, Rajgir - BSPCB Rajgir
+60 Police Line, Saharsa - BSPCB Saharsa
+61 DM Office_Kasipur, Samastipur - BSPCB Samastipur
+62 Dada Peer, Sasaram - BSPCB Sasaram
+----- PAGE 3 -----
+63 Chitragupta Nagar, Siwan - BSPCB Siwan
+Total Stations 35
+Chandigarh
+S. No. Station Name City
+64 Sector 22, Chandigarh - CPCC Chandigarh
+65 Sector-25, Chandigarh - CPCC Chandigarh
+66 Sector-53, Chandigarh - CPCC Chandigarh
+Total Stations 3
+Chhattisgarh
+S. No. Station Name City
+67 32Bungalows, Bhilai - CECB Bhilai
+68 Civic Center, Bhilai - Bhilai Steel Plant Bhilai
+69 Hathkhoj, Bhilai - CECB Bhilai
+70 Mangala, Bilaspur - NTPC Bilaspur
+71 Nawapara SECL Colony, Chhal - CECB Chhal
+72 Rampur, Korba - CECB Korba
+73 Urja Nagar, Korba - CECB Korba
+74 OP Jindal School, Kunjemura - CECB Kunjemura
+75 Govt. Higher Secondary School, Milupara - CECB Milupara
+76 AIIMS, Raipur - CECB Raipur
+77 Bhatagaon New ISBT, Raipur - CECB Raipur
+78 Krishak Nagar, Raipur - CECB Raipur
+79 Siltara Phase-II, Raipur - CECB Raipur
+80 OP Jindal Industrial Park, Tumidih - CECB Tumidih
+Total Stations 14
+Delhi
+S. No. Station Name City
+81 Alipur, Delhi - DPCC Delhi
+82 Anand Vihar, Delhi - DPCC Delhi
+83 Ashok Vihar, Delhi - DPCC Delhi
+84 Aya Nagar, Delhi - IMD Delhi
+85 Bawana, Delhi - DPCC Delhi
+86 Burari Crossing, Delhi - IMD Delhi
+87 CRRI Mathura Road, Delhi - IMD Delhi
+88 Cantonment Area, Delhi - DPCC Delhi
+89 Chandni Chowk, Delhi - IITM Delhi
+90 Commonwealth Sports Complex, Delhi - DPCC Delhi
+91 DTU, Delhi - CPCB Delhi
+92 Dr. Karni Singh Shooting Range, Delhi - DPCC Delhi
+----- PAGE 4 -----
+93 Dwarka-Sector 8, Delhi - DPCC Delhi
+94 IGI Airport (T3), Delhi - IMD Delhi
+95 IGNOU_Maidan Garhi, Delhi - DPCC Delhi
+96 IHBAS, Dilshad Garden, Delhi - CPCB Delhi
+97 IIT Delhi, Delhi - IITM Delhi
+98 ITO, Delhi - CPCB Delhi
+99 JNU, Delhi - DPCC Delhi
+100 Jahangirpuri, Delhi - DPCC Delhi
+101 Jawaharlal Nehru Stadium, Delhi - DPCC Delhi
+102 Lodhi Road, Delhi - IITM Delhi
+103 Lodhi Road, Delhi - IMD Delhi
+104 Major Dhyan Chand National Stadium, Delhi - DPCC Delhi
+105 Mandir Marg, Delhi - DPCC Delhi
+106 Mundka, Delhi - DPCC Delhi
+107 NSIT Dwarka, Delhi - CPCB Delhi
+108 NSUT Jaffarpur, Delhi - DPCC Delhi
+109 Najafgarh, Delhi - DPCC Delhi
+110 Narela, Delhi - DPCC Delhi
+111 Nehru Nagar, Delhi - DPCC Delhi
+112 New Moti Bagh, Delhi - MHUA Delhi
+113 North Campus, DU, Delhi - IMD Delhi
+114 Okhla Phase-2, Delhi - DPCC Delhi
+115 Patparganj, Delhi - DPCC Delhi
+116 Punjabi Bagh, Delhi - DPCC Delhi
+117 Pusa, Delhi - DPCC Delhi
+118 Pusa, Delhi - IMD Delhi
+119 R K Puram, Delhi - DPCC Delhi
+120 Rohini, Delhi - DPCC Delhi
+121 Shadipur, Delhi - CPCB Delhi
+122 Sirifort, Delhi - CPCB Delhi
+123 Sonia Vihar, Delhi - DPCC Delhi
+124 Sri Aurobindo Marg, Delhi - DPCC Delhi
+125 Talkatora Garden, Delhi - DPCC Delhi
+126 Vivek Vihar, Delhi - DPCC Delhi
+127 Wazirpur, Delhi - DPCC Delhi
+Total Stations 47
+Gujarat
+S. No. Station Name City
+128 Chandkheda, Ahmedabad - IITM Ahmedabad
+129 Gyaspur, Ahmedabad - IITM Ahmedabad
+130 Maninagar, Ahmedabad - GPCB Ahmedabad
+131 Raikhad, Ahmedabad - IITM Ahmedabad
+----- PAGE 5 -----
+132 Rakhial, Ahmedabad - IITM Ahmedabad
+133 SAC ISRO Bopal, Ahmedabad - IITM Ahmedabad
+134 SAC ISRO Satellite, Ahmedabad - IITM Ahmedabad
+135 SVPI Airport Hansol, Ahmedabad - IITM Ahmedabad
+136 Sardar Vallabhbhai Patel Stadium, Ahmedabad - IITM Ahmedabad
+137 GIDC, Ankleshwar - GPCB Ankleshwar
+138 Vidhyanagar, Bhavnagar - Nexteng Enviro Bhavnagar
+139 GIFT City, Gandhinagar - IITM Gandhinagar
+140 IIPHG Lekawada, Gandhinagar - IITM Gandhinagar
+141 Sector-10, Gandhinagar - GPCB Gandhinagar
+142 Sadanand Nagar, Mehsana - Nexteng Enviro Mehsana
+143 GIDC, Nandesari - Nandesari Ind. Association Nandesari
+144 Mavdi, Rajkot - Nexteng Enviro Rajkot
+145 Katargam, Surat - Nexteng Enviro Surat
+146 Science Center, Surat - SMC Surat
+147 Bapunagar, Vadodara - Nexteng Enviro Vadodara
+148 Phase-1 GIDC, Vapi - GPCB Vapi
+149 Phase-4 GIDC, Vatva - GPCB Vatva
+Total Stations 22
+Haryana
+S. No. Station Name City
+150 Patti Mehar, Ambala - HSPCB Ambala
+151 Arya Nagar, Bahadurgarh - HSPCB Bahadurgarh
+152 Nathu Colony, Ballabgarh - HSPCB Ballabgarh
+153 H.B. Colony, Bhiwani - HSPCB Bhiwani
+154 Mini Secretariat, Charkhi Dadri - HSPCB Charkhi Dadri
+155 Municipal Corporation Office, Dharuhera -  HSPCB Dharuhera
+156 New Industrial Town, Faridabad - HSPCB Faridabad
+157 Sector 11, Faridabad - HSPCB Faridabad
+158 Sector 30, Faridabad - HSPCB Faridabad
+159 Sector- 16A, Faridabad - HSPCB Faridabad
+160 Huda Sector, Fatehabad - HSPCB Fatehabad
+161 NISE Gwal Pahari, Gurugram - IMD Gurugram
+162 Sector-51, Gurugram - HSPCB Gurugram
+163 Teri Gram, Gurugram - HSPCB Gurugram
+164 Vikas Sadan, Gurugram - HSPCB Gurugram
+165 Urban Estate-II, Hisar - HSPCB Hisar
+166 Police Lines, Jind - HSPCB Jind
+167 Rishi Nagar, Kaithal - HSPCB Kaithal
+168 Sector-12, Karnal - HSPCB Karnal
+169 Sector-7, Kurukshetra - HSPCB Kurukshetra
+170 General Hospital, Mandikhera(Nuh) - HSPCB Mandikhera
+----- PAGE 6 -----
+171 Sector-2 IMT, Manesar - HSPCB Manesar
+172 Shastri Nagar, Narnaul - HSPCB Narnaul
+173 Shyam Nagar, Palwal - HSPCB Palwal
+174 Amity University, Panchgaon - IITM Panchgaon
+175 Sector-6, Panchkula - HSPCB Panchkula
+176 Sector-18, Panipat - HSPCB Panipat
+177 MD University, Rohtak - HSPCB Rohtak
+178 F-Block, Sirsa - HSPCB Sirsa
+179 Murthal, Sonipat - HSPCB Sonipat
+180 Gobind Pura, Yamuna Nagar - HSPCB Yamuna Nagar
+Total Stations 31
+Himachal Pradesh
+S. No. Station Name City
+181 HIMUDA Complex Phase-1, Baddi - HPPCB Baddi
+Total Stations 1
+Jammu and Kashmir
+S. No. Station Name City
+182 Khrew, Pampore - JKPCC Pampore
+183 Khunmoh, Srinagar - JKPCC Srinagar
+184 Rajbagh, Srinagar - JKPCC Srinagar
+Total Stations 3
+Jharkhand
+S. No. Station Name City
+185 Kalakusuma, Dhanbad - DMC Dhanbad
+186 Sardar Patel Nagar, Dhanbad - JSPCB Dhanbad
+187 Tata Stadium, Jorapokhar - JSPCB Jorapokhar
+188 Mohalbani Ghat, Pathardih - DMC Pathardih
+Total Stations 4
+Karnataka
+S. No. Station Name City
+189 Vidayagiri, Bagalkot - KSPCB Bagalkot
+190 Ramteerth Nagar, Belgaum - KSPCB Belgaum
+191 BTM Layout, Bengaluru - CPCB Bengaluru
+192 BWSSB Kadabesanahalli, Bengaluru - CPCB Bengaluru
+193 Bapuji Nagar, Bengaluru - KSPCB Bengaluru
+194 City Railway Station, Bengaluru - KSPCB Bengaluru
+195 Hebbal, Bengaluru - KSPCB Bengaluru
+196 Hombegowda Nagar, Bengaluru - KSPCB Bengaluru
+----- PAGE 7 -----
+197 Jayanagar 5th Block, Bengaluru - KSPCB Bengaluru
+198 Jigani, Bengaluru - KSPCB Bengaluru
+199 Kasturi Nagar, Bengaluru - KSPCB Bengaluru
+200 Peenya, Bengaluru - CPCB Bengaluru
+201 RVCE-Mailasandra, Bengaluru - KSPCB Bengaluru
+202 Sanegurava Halli, Bengaluru - KSPCB Bengaluru
+203 Shivapura_Peenya, Bengaluru - KSPCB Bengaluru
+204 Silk Board, Bengaluru - KSPCB Bengaluru
+205 Naubad, Bidar - KSPCB Bidar
+206 Urban, Chamarajanagar - KSPCB Chamarajanagar
+207 Chikkaballapur Rural, Chikkaballapur - KSPCB Chikkaballapur
+208 Kalyana Nagara, Chikkamagaluru - KSPCB Chikkamagaluru
+209 Devaraj Urs Badavane, Davanagere - KSPCB Davanagere
+210 Kalabhavan, Dharwad - KSPCB Dharwad
+211 Panchal Nagar, Gadag - KSPCB Gadag
+212 B.Katihalli, Hassan - KSPCB Hassan
+213 Ashwini Nagar, Haveri - KSPCB Haveri
+214 Deshpande Nagar, Hubballi - KSPCB Hubballi
+215 Lingaraj Nagar, Hubballi - KSPCB Hubballi
+216 Lal Bahadur Shastri Nagar, Kalaburagi - KSPCB Kalaburagi
+217 Mahatma Basaveswar Colony, Kalaburgi - KSPCB Kalaburagi
+218 KHB Colony, Karwar - KSPCB Karwar
+219 Tamaka Ind. Area, Kolar - KSPCB Kolar
+220 Diwator Nagar, Koppal - KSPCB Koppal
+221 Stuart Hill, Madikeri - KSPCB Madikeri
+222 Kadri, Mangalore - KSPCB Mangalore
+223 Hebbal 1st Stage, Mysuru - KSPCB Mysuru
+224 Haji Colony, Raichur - KSPCB Raichur
+225 Vijay Nagar, Ramanagara - KSPCB Ramanagara
+226 Vinoba Nagara, Shivamogga - KSPCB Shivamogga
+227 Thimmalapura, Tumakuru - KSPCB Tumakuru
+228 Brahmagiri, Udupi - KSPCB Udupi
+229 Ibrahimpur, Vijayapura - KSPCB Vijayapura
+230 Collector Office, Yadgir - KSPCB Yadgir
+Total Stations 42
+Kerala
+S. No. Station Name City
+231 Udyogamandal, Eloor - Kerala PCB Eloor
+232 Kacheripady, Ernakulam - Kerala PCB Ernakulam
+233 Thavakkara, Kannur - Kerala PCB Kannur
+234 Vyttila, Kochi - Kerala PCB Kochi
+235 Polayathode, Kollam - Kerala PCB Kollam
+----- PAGE 8 -----
+236 Palayam, Kozhikode - Kerala PCB Kozhikode
+237 Kariavattom, Thiruvananthapuram - Kerala PCB Thiruvananthapuram
+238 Plammoodu, Thiruvananthapuram - Kerala PCB Thiruvananthapuram
+239 Corporation Ground, Thrissur - Kerala PCB Thrissur
+Total Stations 9
+Madhya Pradesh
+S. No. Station Name City
+240 Idgah Hills, Bhopal - MPPCB Bhopal
+241 Paryavaran Parisar, Bhopal - MPPCB Bhopal
+242 T T Nagar, Bhopal - MPPCB Bhopal
+243 Shrivastav Colony, Damoh - MPPCB Damoh
+244 Bhopal Chauraha, Dewas - MPPCB Dewas
+245 City Center, Gwalior - MPPCB Gwalior
+246 Deen Dayal Nagar, Gwalior - MPPCB Gwalior
+247 Maharaj Bada, Gwalior - MPPCB Gwalior
+248 Phool Bagh, Gwalior - Mondelez Ind. Food Gwalior
+249 Airport Area, Indore - IMC Indore
+250 Chhoti Gwaltoli, Indore - MPPCB Indore
+251 Maguda Nagar, Indore - IMC Indore
+252 Regional Park, Indore - IMC Indore
+253 Residency Area, Indore - IMC Indore
+254 Vijay Nagar Scheme-78, Indore - Glenmark Indore
+255 Govindh Bhavan Colony, Jabalpur - JMC Jabalpur
+256 Gupteshwar, Jabalpur - JMC Jabalpur
+257 Marhatal, Jabalpur - MPPCB Jabalpur
+258 Suhagi, Jabalpur - JMC Jabalpur
+259 Gole Bazar, Katni - MPPCB Katni
+260 Sahilara, Maihar - KJS Cements Maihar
+261 Sector-D Industrial Area, Mandideep - MPPCB Mandideep
+262 Sector-2 Industrial Area, Pithampur - MPPCB Pithampur
+263 Shasthri Nagar, Ratlam - IPCA Lab Ratlam
+264 Civil Lines, Sagar - MPPCB Sagar
+265 Deen Dayal Nagar, Sagar - MPPCB Sagar
+266 Bandhavgar Colony, Satna - Birla Cement Satna
+267 Suryakiran Bhawan NCL, Singrauli - MPPCB Singrauli
+268 Mahakaleshwar Temple, Ujjain - MPPCB Ujjain
+269 Mahashweta Nagar, Ujjain - MPPCB Ujjain
+Total Stations 30
+Maharashtra
+S. No. Station Name City
+270 Tarakpur, Ahmednagar - MPCB Ahmednagar
+----- PAGE 9 -----
+271 Ramdaspeth, Akola - MPCB Akola
+272 Chinchpada, Ambernath - MPCB Ambernath
+273 Shivneri Colony, Amravati - MPCB Amravati
+274 Shri Shivaji Science College, Amravati - MPCB Amravati
+275 MIDC Chilkalthana, Aurangabad - MPCB Aurangabad
+276 More Chowk Waluj, Aurangabad - MPCB Aurangabad
+277 Rachnakar Colony, Aurangabad - MPCB Aurangabad
+278 Katrap, Badlapur - MPCB Badlapur
+279 Bir, Beed - MPCB Beed
+280 CBD Belapur, Belapur - MPCB Belapur
+281 Gokul Nagar, Bhiwandi - MPCB Bhiwandi
+282 Khaira, Boisar - MPCB Boisar
+283 Chauhan Colony, Chandrapur - MPCB Chandrapur
+284 MIDC Khutala, Chandrapur - MPCB Chandrapur
+285 Deopur, Dhule - MPCB Dhule
+286 Kalu Nagar, Dombivli - MPCB Dombivli
+287 Ashta Vinayak Nagar, Hingoli - MPCB Hingoli
+288 Prabhat Colony, Jalgaon - MPCB Jalgaon
+289 Old MIDC, Jalna - MPCB Jalna
+290 Khadakpada, Kalyan - MPCB Kalyan
+291 Pimpleshwar Mandir, Kalyan - MPCB Kalyan
+292 Shivaji University, Kolhapur - MPCB Kolhapur
+293 Sinchan Bhavan, Kolhapur - MPCB Kolhapur
+294 Sawe Wadi, Latur - MPCB Latur
+295 Kamble Tarf Birwadi, Mahad - MPCB Mahad
+296 Mahesh Nagar, Malegaon - MPCB Malegaon
+297 Bhayandar West, Mira-Bhayandar - MPCB Mira-Bhayandar
+298 Bandra Kurla Complex, Mumbai - IITM Mumbai
+299 Bandra Kurla Complex, Mumbai - MPCB Mumbai
+300 Bandra, Mumbai - MPCB Mumbai
+301 Borivali East, Mumbai - IITM Mumbai
+302 Borivali East, Mumbai - MPCB Mumbai
+303 Byculla, Mumbai - BMC Mumbai
+304 Chakala-Andheri East, Mumbai - IITM Mumbai
+305 Chembur, Mumbai - MPCB Mumbai
+306 Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB Mumbai
+307 Colaba, Mumbai - MPCB Mumbai
+308 Deonar, Mumbai - IITM Mumbai
+309 Ghatkopar, Mumbai - BMC Mumbai
+310 Kandivali East, Mumbai - MPCB Mumbai
+311 Kandivali West, Mumbai - BMC Mumbai
+312 Kherwadi_Bandra East, Mumbai - MPCB Mumbai
+313 Khindipada-Bhandup West, Mumbai - IITM Mumbai
+----- PAGE 10 -----
+314 Kurla, Mumbai - MPCB Mumbai
+315 Malad West, Mumbai - IITM Mumbai
+316 Mazgaon, Mumbai - IITM Mumbai
+317 Mindspace-Malad West, Mumbai - MPCB Mumbai
+318 Mulund West, Mumbai - MPCB Mumbai
+319 Navy Nagar-Colaba, Mumbai - IITM Mumbai
+320 Powai, Mumbai - MPCB Mumbai
+321 Sewri, Mumbai - BMC Mumbai
+322 Shivaji Nagar, Mumbai - BMC Mumbai
+323 Siddharth Nagar-Worli, Mumbai - IITM Mumbai
+324 Sion, Mumbai - MPCB Mumbai
+325 Vasai West, Mumbai - MPCB Mumbai
+326 Vile Parle West, Mumbai - MPCB Mumbai
+327 Worli, Mumbai - MPCB Mumbai
+328 Ambazari, Nagpur - MPCB Nagpur
+329 Mahal, Nagpur - MPCB Nagpur
+330 Opp GPO Civil Lines, Nagpur - MPCB Nagpur
+331 Ram Nagar, Nagpur - MPCB Nagpur
+332 Sneh Nagar, Nanded - MPCB Nanded
+333 Gangapur Road, Nashik - MPCB Nashik
+334 Hirawadi, Nashik - MPCB Nashik
+335 MIDC Ambad, Nashik - MPCB Nashik
+336 Pandav Nagari, Nashik - MPCB Nashik
+337 Airoli, Navi Mumbai - MPCB Navi Mumbai
+338 Kopripada-Vashi, Navi Mumbai - MPCB Navi Mumbai
+339 Mahape, Navi Mumbai - MPCB Navi Mumbai
+340 Nerul, Navi Mumbai - MPCB Navi Mumbai
+341 Sanpada, Navi Mumbai - MPCB Navi Mumbai
+342 Sector-19A Nerul, Navi Mumbai - IITM Navi Mumbai
+343 Sector-2E Kalamboli, Navi Mumbai - MPCB Navi Mumbai
+344 Tondare-Taloja, Navi Mumbai - MPCB Navi Mumbai
+345 Masoom Colony, Parbhani - MPCB Parbhani
+346 Gavalinagar, Pimpri Chinchwad - MPCB Pimpri-Chinchwad
+347 Park Street Wakad, Pimpri Chinchwad - MPCB Pimpri-Chinchwad
+348 Savta Mali Nagar, Pimpri-Chinchwad - IITM Pimpri-Chinchwad
+349 Thergaon, Pimpri Chinchwad - MPCB Pimpri-Chinchwad
+350 Alandi, Pune - IITM Pune
+351 Bhosari, Pune - IITM Pune
+352 Bhumkar Nagar, Pune - IITM Pune
+353 Dhankawadi, Pune - IITM Pune
+354 Hadapsar, Pune - IITM Pune
+355 Karve Road, Pune - MPCB Pune
+356 Katraj Dairy, Pune - MPCB Pune
+----- PAGE 11 -----
+357 MIT-Kothrud, Pune - IITM Pune
+358 Mhada Colony, Pune - IITM Pune
+359 Panchawati_Pashan, Pune - IITM Pune
+360 Revenue Colony-Shivajinagar, Pune - IITM Pune
+361 Savitribai Phule Pune University, Pune - MPCB Pune
+362 Transport Nagar-Nigdi, Pune - IITM Pune
+363 Vijay Nagar, Sangli - MPCB Sangli
+364 Dnyaneshwar Nagar, Solapur - MPCB Solapur
+365 Ratandeep Housing Society, Solapur - MPCB Solapur
+366 Solapur, Solapur - MPCB Solapur
+367 Kasarvadavali, Thane - MPCB Thane
+368 Upvan Fort, Thane - MPCB Thane
+369 Sidhi Vinayak Nagar, Ulhasnagar - MPCB Ulhasnagar
+370 Vithalwadi, Ulhasnagar - MPCB Ulhasnagar
+371 Bolinj, Virar - MPCB Virar
+Total Stations 102
+Manipur
+S. No. Station Name City
+372 DM College of Science, Imphal - Manipur PCB Imphal
+373 Manipur University, Imphal - Manipur PCB Imphal
+Total Stations 2
+Meghalaya
+S. No. Station Name City
+374 JN Stadium, Shillong - Meghalaya PCB Shillong
+375 Lumpyngngad, Shillong - Meghalaya PCB Shillong
+Total Stations 2
+Mizoram
+S. No. Station Name City
+376 Sikulpuikawn, Aizawl - Mizoram PCB Aizawl
+Total Stations 1
+Nagaland
+S. No. Station Name City
+377 PWD Junction, Kohima - NPCB Kohima
+Total Stations 1
+Odisha
+S. No. Station Name City
+378 Hakimapada, Angul - OSPCB Angul
+----- PAGE 12 -----
+379 Kalidaspur, Balasore - OSPCB Balasore
+380 Forest Office, Barbil - OSPCB Barbil
+381 Meher Colony, Baripada - OSPCB Baripada
+382 Lingraj Mandir, Bhubaneswar - OSPCB Bhubaneswar
+383 Patia, Bhubaneswar - OSPCB Bhubaneswar
+384 Tata Township, Bileipada - OSPCB Bileipada
+385 GM Office, Brajrajnagar - OSPCB Brajrajnagar
+386 Ferro Chrome Colony, Byasanagar - OSPCB Byasanagar
+387 CDA Area, Cuttack - OSPCB Cuttack
+388 Jagamohanpur, Keonjhar - OSPCB Keonjhar
+389 Dabuna, Nayagarh - OSPCB Nayagarh
+390 Divisional Forest Office, Rairangpur - OSPCB Rairangpur
+391 Fertilizer Township, Rourkela - OSPCB Rourkela
+392 Raghunathpali, Rourkela - OSPCB Rourkela
+393 Sector-2, Rourkela - OSPCB Rourkela
+394 OMC Colony, Suakati - OSPCB Suakati
+395 Talcher Coalfields,Talcher - OSPCB Talcher
+396 Barsua Iron Ore Mines, Tensa - OSPCB Tensa
+Total Stations 19
+Puducherry
+S. No. Station Name City
+397 Jawahar Nagar, Puducherry - PPCC Puducherry
+Total Stations 1
+Punjab
+S. No. Station Name City
+398 Golden Temple, Amritsar - PPCB Amritsar
+399 Hardev Nagar, Bathinda - PPCB Bathinda
+400 Civil Line, Jalandhar - PPCB Jalandhar
+401 Kalal Majra, Khanna - PPCB Khanna
+402 Punjab Agricultural University, Ludhiana - PPCB Ludhiana
+403 RIMT University, Mandi Gobindgarh - PPCB Mandi Gobindgarh
+404 Model Town, Patiala - PPCB Patiala
+405 Ratanpura, Rupnagar - Ambuja Cements Rupnagar
+Total Stations 8
+Rajasthan
+S. No. Station Name City
+406 Civil Lines,  Ajmer - RSPCB Ajmer
+407 Moti Doongri, Alwar - RSPCB Alwar
+408 Rati Talai, Banswara - RSPCB Banswara
+----- PAGE 13 -----
+409 Bamboliya, Baran - RSPCB Baran
+410 Railway Colony, Barmer - RSPCB Barmer
+411 Krishna Nagar, Bharatpur - RSPCB Bharatpur
+412 Pratap Nagar, Bhilwara - RSPCB Bhilwara
+413 RIICO Ind. Area III, Bhiwadi - RSPCB Bhiwadi
+414 Vasundhara Nagar_UIT, Bhiwadi - RSPCB Bhiwadi
+415 MM Ground, Bikaner - RSPCB Bikaner
+416 New Colony, Bundi - RSPCB Bundi
+417 Shastri Nagar, Chittorgarh - RSPCB Chittorgarh
+418 Subash Chowk, Churu - RSPCB Churu
+419 Khatikan Mohalla, Dausa - RSPCB Dausa
+420 Raja Ganj, Dholpur - RSPCB Dholpur
+421 Bhoiwada, Dungarpur - RSPCB Dungarpur
+422 Housing Board, Hanumangarh - RSPCB Hanumangarh
+423 Adarsh Nagar, Jaipur - RSPCB Jaipur
+424 Mansarovar Sector-12, Jaipur - RSPCB Jaipur
+425 Police Commissionerate, Jaipur - RSPCB Jaipur
+426 RIICO Sitapura, Jaipur - RSPCB Jaipur
+427 Sector-2 Murlipura, Jaipur - RSPCB Jaipur
+428 Shastri Nagar, Jaipur - RSPCB Jaipur
+429 Sadar Bazar, Jaisalmer - RSPCB Jaisalmer
+430 Mudtra Sili, Jalore - RSPCB Jalore
+431 Rajlaxmi Nagar, Jhalawar - RSPCB Jhalawar
+432 Indra Nagar, Jhunjhunu - RSPCB Jhunjhunu
+433 Collectorate, Jodhpur - RSPCB Jodhpur
+434 Digari Kalan, Jodhpur - RSPCB Jodhpur
+435 Jhalamand, Jodhpur - RSPCB Jodhpur
+436 Mandor, Jodhpur - RSPCB Jodhpur
+437 Samrat Ashok Udhyan, Jodhpur - RSPCB Jodhpur
+438 Satyawati Vihar, Karauli - RSPCB Karauli
+439 Dhanmandi, Kota - RSPCB Kota
+440 Nayapura, Kota - RSPCB Kota
+441 Shrinath Puram, Kota - RSPCB Kota
+442 Karni Colony, Nagaur - RSPCB Nagaur
+443 Indira Colony Vistar, Pali - RSPCB Pali
+444 Pragati Nagar, Pratapgarh - RSPCB Pratapgarh
+445 Dhoinda, Rajsamand - RSPCB Rajsamand
+446 Sahu Nagar, Sawai Madhopur - RSPCB Sawai Madhopur
+447 Radhakishan Pura, Sikar - RSPCB Sikar
+448 Vedhaynath Colony, Sirohi - RSPCB Sirohi
+449 Old City, Sri Ganganagar - RSPCB Sri Ganganagar
+450 Shastri Nagar, Tonk - RSPCB Tonk
+451 Ashok Nagar, Udaipur - RSPCB Udaipur
+----- PAGE 14 -----
+Total Stations 46
+Sikkim
+S. No. Station Name City
+452 Zero Point GICI, Gangtok - SSPCB Gangtok
+Total Stations 1
+Tamil Nadu
+S. No. Station Name City
+453 Keelapalur, Ariyalur - TNPCB Ariyalur
+454 Crescent University, Chengalpattu - TNPCB Chengalpattu
+455 Alandur Bus Depot, Chennai - CPCB Chennai
+456 Arumbakkam, Chennai - TNPCB Chennai
+457 Gandhi Nagar_Ennore, Chennai - TNPCB Chennai
+458 Kodungaiyur, Chennai - TNPCB Chennai
+459 Manali Village, Chennai - TNPCB Chennai
+460 Manali, Chennai - CPCB Chennai
+461 Perungudi, Chennai - TNPCB Chennai
+462 Royapuram, Chennai - TNPCB Chennai
+463 Velachery Res. Area, Chennai - CPCB Chennai
+464 PSG College of Arts and Science, Coimbatore - TNPCB Coimbatore
+465 SIDCO Kurichi, Coimbatore - TNPCB Coimbatore
+466 Kudikadu, Cuddalore - TNPCB Cuddalore
+467 Semmandalam, Cuddalore - TNPCB Cuddalore
+468 Mendonsa Colony, Dindigul - TNPCB Dindigul
+469 Anthoni Pillai Nagar, Gummidipoondi - TNPCB Gummidipoondi
+470 SIPCOT Phase-1, Hosur - TNPCB Hosur
+471 Kilambi, Kanchipuram - TNPCB Kanchipuram
+472 Kamadenu Nagar, Karur - TNPCB Karur
+473 Uchapatti, Madurai - TNPCB Madurai
+474 Velippalayam, Nagapattinam - TNPCB Nagapattinam
+475 Ponnusamy Nagar, Namakkal - TNPCB Namakkal
+476 Bombay Castel, Ooty - TNPCB Ooty
+477 Bharathidasan University, Palkalaiperur - TNPCB Palkalaiperur
+478 SIPCOT Industrial Park, Perundurai - TNPCB Perundurai
+479 SIPCOT Nathampannai, Pudukottai - TNPCB Pudukottai
+480 Chalai Bazaar, Ramanathapuram - TNPCB Ramanathapuram
+481 VOC Nagar_SIPCOT, Ranipet - TNPCB Ranipet
+482 Sona College of Technology, Salem - TNPCB Salem
+483 Parisutham Nagar, Thanjavur - TNPCB Thanjavur
+484 Meelavittan, Thoothukudi - TNPCB Thoothukudi
+485 St Joseph College, Tiruchirappalli - TNPCB Tiruchirappalli
+486 Municipal Corporation Office, Tirunelveli - TNPCB Tirunelveli
+----- PAGE 15 -----
+487 Kumaran College, Tirupur - TNPCB Tirupur
+488 Vasanthapuram, Vellore - TNPCB Vellore
+489 Collectorate Office, Virudhunagar - TNPCB Virudhunagar
+Total Stations 37
+Telangana
+S. No. Station Name City
+490 Bollaram Industrial Area, Hyderabad - TSPCB Hyderabad
+491 Central University, Hyderabad - TSPCB Hyderabad
+492 ECIL Kapra, Hyderabad - TSPCB Hyderabad
+493 ICRISAT Patancheru, Hyderabad - TSPCB Hyderabad
+494 IDA Pashamylaram, Hyderabad - TSPCB Hyderabad
+495 IITH Kandi, Hyderabad - TSPCB Hyderabad
+496 Kokapet, Hyderabad - TSPCB Hyderabad
+497 Kompally Municipal Office, Hyderabad - TSPCB Hyderabad
+498 Nacharam_TSIIC IALA, Hyderabad - TSPCB Hyderabad
+499 New Malakpet, Hyderabad - TSPCB Hyderabad
+500 Ramachandrapuram, Hyderabad - TSPCB Hyderabad
+501 Sanathnagar, Hyderabad - TSPCB Hyderabad
+502 Somajiguda, Hyderabad - TSPCB Hyderabad
+503 Zoo Park, Hyderabad - TSPCB Hyderabad
+Total Stations 14
+Tripura
+S. No. Station Name City
+504 Bardowali, Agartala - Tripura SPCB Agartala
+505 Kunjaban, Agartala - Tripura SPCB Agartala
+Total Stations 2
+Uttar Pradesh
+S. No. Station Name City
+506 Manoharpur, Agra - UPPCB Agra
+507 Rohta, Agra - UPPCB Agra
+508 Sanjay Palace, Agra - UPPCB Agra
+509 Sector-3B Avas Vikas Colony, Agra - UPPCB Agra
+510 Shahjahan Garden, Agra - UPPCB Agra
+511 Shastripuram, Agra - UPPCB Agra
+512 New Collectorate, Baghpat - UPPCB Baghpat
+513 Sardar Patel Inter College, Baghpat - UPPCB Baghpat
+514 Civil Lines, Bareilly - UPPCB Bareilly
+515 Rajendra Nagar, Bareilly - UPPCB Bareilly
+516 Yamunapuram, Bulandshahr - UPPCB Bulandshahr
+----- PAGE 16 -----
+517 Nagla Bhau, Firozabad - UPPCB Firozabad
+518 Vibhab Nagar, Firozabad - UPPCB Firozabad
+519 Indirapuram, Ghaziabad - UPPCB Ghaziabad
+520 Loni, Ghaziabad - UPPCB Ghaziabad
+521 Sanjay Nagar, Ghaziabad - UPPCB Ghaziabad
+522 Vasundhara, Ghaziabad - UPPCB Ghaziabad
+523 Madan Mohan Malaviya University of Technology, Gorakhpur
+- UPPCB
+Gorakhpur
+524 Knowledge Park - III, Greater Noida - UPPCB Greater Noida
+525 Knowledge Park - V, Greater Noida - UPPCB Greater Noida
+526 Anand Vihar, Hapur - UPPCB Hapur
+527 Shivaji Nagar, Jhansi - UPPCB Jhansi
+528 FTI Kidwai Nagar, Kanpur - UPPCB Kanpur
+529 IITK, Kanpur - IITK Kanpur
+530 NSI Kalyanpur, Kanpur - UPPCB Kanpur
+531 Nehru Nagar, Kanpur - UPPCB Kanpur
+532 Kalindi Kunj, Khurja - UPPCB Khurja
+533 B R Ambedkar University, Lucknow - UPPCB Lucknow
+534 Gomti Nagar, Lucknow - UPPCB Lucknow
+535 Kendriya Vidyalaya, Lucknow - CPCB Lucknow
+536 Kukrail Picnic Spot-1, Lucknow - UPPCB Lucknow
+537 Lalbagh, Lucknow - CPCB Lucknow
+538 Nishant Ganj, Lucknow - UPPCB Lucknow
+539 Talkatora District Industries Center, Lucknow - CPCB Lucknow
+540 Ganga Nagar, Meerut - UPPCB Meerut
+541 Jai Bhim Nagar, Meerut - UPPCB Meerut
+542 Pallavpuram Phase 2, Meerut - UPPCB Meerut
+543 Buddhi Vihar, Moradabad - UPPCB Moradabad
+544 Eco Herbal Park, Moradabad - UPPCB Moradabad
+545 Employment Office, Moradabad - UPPCB Moradabad
+546 Jigar Colony, Moradabad - UPPCB Moradabad
+547 Kashiram Nagar, Moradabad - UPPCB Moradabad
+548 Lajpat Nagar, Moradabad - UPPCB Moradabad
+549 Transport Nagar, Moradabad - UPPCB Moradabad
+550 New Mandi, Muzaffarnagar - UPPCB Muzaffarnagar
+551 Sector - 125, Noida - UPPCB Noida
+552 Sector - 62, Noida - IMD Noida
+553 Sector-1, Noida - UPPCB Noida
+554 Sector-116, Noida - UPPCB Noida
+555 Jhunsi, Prayagraj - UPPCB Prayagraj
+556 Motilal Nehru NIT, Prayagraj - UPPCB Prayagraj
+557 Nagar Nigam, Prayagraj - UPPCB Prayagraj
+558 Indira Nagar, Raebareli - NTPC Unchahar Raebareli
+559 Ardhali Bazar, Varanasi - UPPCB Varanasi
+----- PAGE 17 -----
+560 Bhelupur, Varanasi - UPPCB Varanasi
+561 IESD Banaras Hindu University, Varanasi - UPPCB Varanasi
+562 Maldahiya, Varanasi - UPPCB Varanasi
+563 Omex Eternity, Vrindavan - UPPCB Vrindavan
+Total Stations 58
+Uttarakhand
+S. No. Station Name City
+564 Doon University, Dehradun - UKPCB Dehradun
+565 Govt. Girls Inter College, Kashipur - UKPCB Kashipur
+566 Shivaji Nagar, Rishikesh - UKPCB Rishikesh
+Total Stations 3
+West Bengal
+S. No. Station Name City
+567 Asansol Court Area, Asansol - WBPCB Asansol
+568 Evelyn Lodge, Asansol - WBPCB Asansol
+569 Mahabir Colliery, Asansol - WBPCB Asansol
+570 Trivenidevi Bhalotia College, Asansol - WBPCB Asansol
+571 SVSPA Campus, Barrackpore - WBPCB Barrackpore
+572 Mahishkapur Road_B-Zone, Durgapur - WBPCB Durgapur
+573 PCBL Residential Complex, Durgapur - WBPCB Durgapur
+574 Womens College_City Center, Durgapur - WBPCB Durgapur
+575 Priyambada Housing Estate, Haldia - WBPCB Haldia
+576 Belur Math, Howrah - WBPCB Howrah
+577 Botanical Garden, Howrah - WBPCB Howrah
+578 Dasnagar, Howrah - WBPCB Howrah
+579 Ghusuri, Howrah - WBPCB Howrah
+580 Padmapukur, Howrah - WBPCB Howrah
+581 Ballygunge, Kolkata - WBPCB Kolkata
+582 Bidhannagar, Kolkata - WBPCB Kolkata
+583 Fort William, Kolkata - WBPCB Kolkata
+584 Jadavpur, Kolkata - WBPCB Kolkata
+585 Rabindra Bharati University, Kolkata - WBPCB Kolkata
+586 Rabindra Sarobar, Kolkata - WBPCB Kolkata
+587 Victoria, Kolkata - WBPCB Kolkata
+588 Ward-32 Bapupara, Siliguri - WBPCB Siliguri
+Total Stations 22

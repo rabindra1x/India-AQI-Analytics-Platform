@@ -1,0 +1,582 @@
+station_id,station_name,state,city,latitude,longitude,n_pollutants_reported,last_update
+"15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB","15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB",Meghalaya,Byrnihat,26.079047,91.875185,7,07-12-2026 20:00:00
+"32Bungalows, Bhilai - CECB","32Bungalows, Bhilai - CECB",Chhattisgarh,Bhilai,21.194815,81.31477,7,07-12-2026 20:00:00
+"AIIMS, Raipur - CECB","AIIMS, Raipur - CECB",Chhattisgarh,Raipur,21.258815,81.578979,7,07-12-2026 20:00:00
+"ATP Colony, Anpara - UPPCB","ATP Colony, Anpara - UPPCB",Uttar Pradesh,Anpara,24.206626,82.775274,7,07-12-2026 20:00:00
+"Adarsh Nagar, Jaipur - RSPCB","Adarsh Nagar, Jaipur - RSPCB",Rajasthan,Jaipur,26.902909,75.836858,7,07-12-2026 20:00:00
+"Airport Area, Indore - IMC","Airport Area, Indore - IMC",Madhya Pradesh,Indore,22.7289,75.8076,7,07-12-2026 20:00:00
+"Alipur, Delhi - DPCC","Alipur, Delhi - DPCC",Delhi,Delhi,28.815329,77.15301,7,07-12-2026 20:00:00
+"Ambazari, Nagpur - MPCB","Ambazari, Nagpur - MPCB",Maharashtra,Nagpur,21.121801,79.04952,7,07-12-2026 20:00:00
+"Ambedkar Nagar, Nellore - APPCB","Ambedkar Nagar, Nellore - APPCB",Andhra Pradesh,Nellore,14.438164,79.966814,7,07-12-2026 20:00:00
+"Amity University, Panchgaon - IITM","Amity University, Panchgaon - IITM",Haryana,Panchgaon,28.3153,76.9143,7,07-12-2026 20:00:00
+"Anand Kala Kshetram, Rajamahendravaram - APPCB","Anand Kala Kshetram, Rajamahendravaram - APPCB",Andhra Pradesh,Rajamahendravaram,16.9872867,81.7363176,7,07-12-2026 20:00:00
+"Anand Nagar, Raebareli - UPPCB","Anand Nagar, Raebareli - UPPCB",Uttar Pradesh,Raebareli,26.219512,81.237648,7,07-12-2026 20:00:00
+"Anand Vihar, Delhi - DPCC","Anand Vihar, Delhi - DPCC",Delhi,Delhi,28.647622,77.315809,7,07-12-2026 20:00:00
+"Anand Vihar, Hapur - UPPCB","Anand Vihar, Hapur - UPPCB",Uttar Pradesh,Hapur,28.725645,77.749675,7,07-12-2026 20:00:00
+"Anthoni Pillai Nagar, Gummidipoondi - TNPCB","Anthoni Pillai Nagar, Gummidipoondi - TNPCB",Tamil Nadu,Gummidipoondi,13.4127,80.1081,7,07-12-2026 20:00:00
+"Ardhali Bazar, Varanasi - UPPCB","Ardhali Bazar, Varanasi - UPPCB",Uttar Pradesh,Varanasi,25.3505986,82.9083074,7,07-12-2026 20:00:00
+"Arumbakkam, Chennai - TNPCB","Arumbakkam, Chennai - TNPCB",Tamil Nadu,Chennai,13.0664,80.2112,7,07-12-2026 20:00:00
+"Arya Nagar, Bahadurgarh - HSPCB","Arya Nagar, Bahadurgarh - HSPCB",Haryana,Bahadurgarh,28.6701,76.9254,7,07-12-2026 20:00:00
+"Asansol Court Area, Asansol - WBPCB","Asansol Court Area, Asansol - WBPCB",West Bengal,Asansol,23.685297,86.945968,7,07-12-2026 20:00:00
+"Ashok Nagar, Udaipur - RSPCB","Ashok Nagar, Udaipur - RSPCB",Rajasthan,Udaipur,24.5886166,73.6321397,7,07-12-2026 20:00:00
+"Ashok Vihar, Delhi - DPCC","Ashok Vihar, Delhi - DPCC",Delhi,Delhi,28.695381,77.181665,7,07-12-2026 20:00:00
+"Ashta Vinayak Nagar, Hingoli - MPCB","Ashta Vinayak Nagar, Hingoli - MPCB",Maharashtra,Hingoli,19.710842,77.151824,7,07-12-2026 20:00:00
+"Aya Nagar, Delhi - IITM","Aya Nagar, Delhi - IITM",Delhi,Delhi,28.4706914,77.1099364,7,07-12-2026 20:00:00
+"B R Ambedkar University, Lucknow - UPPCB","B R Ambedkar University, Lucknow - UPPCB",Uttar Pradesh,Lucknow,26.766433,80.927299,7,07-12-2026 20:00:00
+"BTM Layout, Bengaluru - CPCB","BTM Layout, Bengaluru - CPCB",Karnataka,Bengaluru,12.9135218,77.5950804,7,07-12-2026 20:00:00
+"Badarpur, Delhi-DPCC","Badarpur, Delhi-DPCC",Delhi,Delhi,28.513305,77.32634,7,07-12-2026 20:00:00
+"Ballygunge, Kolkata - WBPCB","Ballygunge, Kolkata - WBPCB",West Bengal,Kolkata,22.5367507,88.3638022,7,07-12-2026 20:00:00
+"Bamboliya, Baran - RSPCB","Bamboliya, Baran - RSPCB",Rajasthan,Baran,25.106006,76.469948,7,07-12-2026 20:00:00
+"Bandhavgar Colony, Satna - Birla Cement","Bandhavgar Colony, Satna - Birla Cement",Madhya Pradesh,Satna,24.58434363,80.8549414,7,07-12-2026 20:00:00
+"Bandra Kurla Complex, Mumbai - IITM","Bandra Kurla Complex, Mumbai - IITM",Maharashtra,Mumbai,19.053536,72.84643,7,07-12-2026 20:00:00
+"Bandra Kurla Complex, Mumbai - MPCB","Bandra Kurla Complex, Mumbai - MPCB",Maharashtra,Mumbai,19.065931,72.862131,7,07-12-2026 20:00:00
+"Bapuji Nagar, Bengaluru - KSPCB","Bapuji Nagar, Bengaluru - KSPCB",Karnataka,Bengaluru,12.951913,77.539784,7,07-12-2026 20:00:00
+"Bapunagar, Vadodara - Nexteng Enviro","Bapunagar, Vadodara - Nexteng Enviro",Gujarat,Vadodara,22.320153,73.216285,7,07-12-2026 20:00:00
+"Bardowali, Agartala - Tripura SPCB","Bardowali, Agartala - Tripura SPCB",Tripura,Agartala,23.8175497,91.2726974,7,07-12-2026 20:00:00
+"Barsua Iron Ore Mines, Tensa - OSPCB","Barsua Iron Ore Mines, Tensa - OSPCB",Odisha,Tensa,21.869985,85.167016,7,07-12-2026 20:00:00
+"Bata Chowk, Nalbari - PCBA","Bata Chowk, Nalbari - PCBA",Assam,Nalbari,26.446912,91.439057,7,07-12-2026 20:00:00
+"Bawana, Delhi - DPCC","Bawana, Delhi - DPCC",Delhi,Delhi,28.7762,77.051074,7,07-12-2026 20:00:00
+"Behror Mobile Van, Neemrana - RSPCB","Behror Mobile Van, Neemrana - RSPCB",Rajasthan,Neemrana,27.980991,76.398084,7,07-12-2026 20:00:00
+"Belur Math, Howrah - WBPCB","Belur Math, Howrah - WBPCB",West Bengal,Howrah,22.629801,88.352017,7,07-12-2026 20:00:00
+"Bhatagaon New ISBT, Raipur - CECB","Bhatagaon New ISBT, Raipur - CECB",Chhattisgarh,Raipur,21.219665,81.630094,7,07-12-2026 20:00:00
+"Bhayandar East, Mira-Bhayandar-MPCB","Bhayandar East, Mira-Bhayandar-MPCB",Maharashtra,Mira-Bhayandar,19.316194,72.857997,7,07-12-2026 20:00:00
+"Bhayandar West, Mira-Bhayandar - MPCB","Bhayandar West, Mira-Bhayandar - MPCB",Maharashtra,Mira-Bhayandar,19.296481,72.840923,7,07-12-2026 20:00:00
+"Bhelupur, Varanasi - UPPCB","Bhelupur, Varanasi - UPPCB",Uttar Pradesh,Varanasi,25.301778,82.996789,7,07-12-2026 20:00:00
+"Bhoiwada, Dungarpur - RSPCB","Bhoiwada, Dungarpur - RSPCB",Rajasthan,Dungarpur,23.837789,73.714926,7,07-12-2026 20:00:00
+"Bhoop Narayan Singh Colony, Madhubani - BSPCB","Bhoop Narayan Singh Colony, Madhubani - BSPCB",Bihar,Madhubani,26.336563,86.073658,7,07-12-2026 20:00:00
+"Bhopal Chauraha, Dewas - MPPCB","Bhopal Chauraha, Dewas - MPPCB",Madhya Pradesh,Dewas,22.9682591,76.064118,7,07-12-2026 20:00:00
+"Bhosari, Pimpri-Chinchwad - IITM","Bhosari, Pimpri-Chinchwad - IITM",Maharashtra,Pimpri-Chinchwad,18.640051,73.848956,7,07-12-2026 20:00:00
+"Bhumkar Nagar, Pimpri-Chinchwad - IITM","Bhumkar Nagar, Pimpri-Chinchwad - IITM",Maharashtra,Pimpri-Chinchwad,18.60577,73.749976,7,07-12-2026 20:00:00
+"Bidhannagar, Kolkata - WBPCB","Bidhannagar, Kolkata - WBPCB",West Bengal,Kolkata,22.58157048,88.41002457,7,07-12-2026 20:00:00
+"Bir, Beed - MPCB","Bir, Beed - MPCB",Maharashtra,Beed,18.988474,75.753873,7,07-12-2026 20:00:00
+"Bolinj, Vasai-Virar - MPCB","Bolinj, Vasai-Virar - MPCB",Maharashtra,Vasai-Virar,19.445821,72.7988231,7,07-12-2026 20:00:00
+"Bollaram Industrial Area, Hyderabad - TSPCB","Bollaram Industrial Area, Hyderabad - TSPCB",Telangana,Hyderabad,17.518,78.383,7,07-12-2026 20:00:00
+"Borivali East, Mumbai - IITM","Borivali East, Mumbai - IITM",Maharashtra,Mumbai,19.23241,72.86895,7,07-12-2026 20:00:00
+"Borivali East, Mumbai - MPCB","Borivali East, Mumbai - MPCB",Maharashtra,Mumbai,19.2243333,72.8658113,7,07-12-2026 20:00:00
+"Botanical Garden, Howrah - WBPCB","Botanical Garden, Howrah - WBPCB",West Bengal,Howrah,22.554954,88.292568,7,07-12-2026 20:00:00
+"Brahmagiri, Udupi - KSPCB","Brahmagiri, Udupi - KSPCB",Karnataka,Udupi,13.34194444,74.74694444,7,07-12-2026 20:00:00
+"Buddha Colony, Muzaffarpur - BSPCB","Buddha Colony, Muzaffarpur - BSPCB",Bihar,Muzaffarpur,26.11442,85.39813,7,07-12-2026 20:00:00
+"Buddhi Vihar, Moradabad - UPPCB","Buddhi Vihar, Moradabad - UPPCB",Uttar Pradesh,Moradabad,28.83526,78.7446,7,07-12-2026 20:00:00
+"Budhana Mod Khanjahanpur, Muzaffarnagar-UPPCB","Budhana Mod Khanjahanpur, Muzaffarnagar-UPPCB",Uttar Pradesh,Muzaffarnagar,29.468867,77.668417,7,07-12-2026 20:00:00
+"Burari Crossing, Delhi - IITM","Burari Crossing, Delhi - IITM",Delhi,Delhi,28.7256504,77.2011573,7,07-12-2026 20:00:00
+"Burari, Delhi-DPCC","Burari, Delhi-DPCC",Delhi,Delhi,28.769667,77.206805,7,07-12-2026 20:00:00
+"Byculla, Mumbai - BMC","Byculla, Mumbai - BMC",Maharashtra,Mumbai,18.9767,72.838,7,07-12-2026 20:00:00
+"CBD Belapur, Belapur - MPCB","CBD Belapur, Belapur - MPCB",Maharashtra,Belapur,19.0243902,73.0406721,7,07-12-2026 20:00:00
+"CDA Area, Cuttack - OSPCB","CDA Area, Cuttack - OSPCB",Odisha,Cuttack,20.48891,85.84768,7,07-12-2026 20:00:00
+"CRRI Mathura Road, Delhi - IITM","CRRI Mathura Road, Delhi - IITM",Delhi,Delhi,28.5512005,77.2735737,7,07-12-2026 20:00:00
+"Cantonment Area, Delhi - DPCC","Cantonment Area, Delhi - DPCC",Delhi,Delhi,28.594169,77.1251,7,07-12-2026 20:00:00
+"Central Academy for SFS, Byrnihat - PCBA","Central Academy for SFS, Byrnihat - PCBA",Assam,Byrnihat,26.071318,91.87488,7,07-12-2026 20:00:00
+"Central University, Hyderabad - TSPCB","Central University, Hyderabad - TSPCB",Telangana,Hyderabad,17.460103,78.334361,7,07-12-2026 20:00:00
+"Chakala-Andheri East, Mumbai - IITM","Chakala-Andheri East, Mumbai - IITM",Maharashtra,Mumbai,19.11074,72.86084,7,07-12-2026 20:00:00
+"Chandkheda, Ahmedabad - IITM","Chandkheda, Ahmedabad - IITM",Gujarat,Ahmedabad,23.107969,72.574648,7,07-12-2026 20:00:00
+"Chandni Chowk, Delhi - IITM","Chandni Chowk, Delhi - IITM",Delhi,Delhi,28.656756,77.227234,7,07-12-2026 20:00:00
+"Charitra Van, Buxar - BSPCB","Charitra Van, Buxar - BSPCB",Bihar,Buxar,25.56752,83.966379,7,07-12-2026 20:00:00
+"Chauhan Colony, Chandrapur - MPCB","Chauhan Colony, Chandrapur - MPCB",Maharashtra,Chandrapur,19.9629,79.298714,7,07-12-2026 20:00:00
+"Chembur, Mumbai - MPCB","Chembur, Mumbai - MPCB",Maharashtra,Mumbai,19.0364585,72.8954371,7,07-12-2026 20:00:00
+"Chendhare, Alibag-MPCB","Chendhare, Alibag-MPCB",Maharashtra,Alibaug,18.6497809,72.8793921,7,07-12-2026 20:00:00
+"Chhatikara, Vrindavan - UPPCB","Chhatikara, Vrindavan - UPPCB",Uttar Pradesh,Vrindavan,27.57194,77.62346,7,07-12-2026 20:00:00
+"Chhawla, Delhi-DPCC","Chhawla, Delhi-DPCC",Delhi,Delhi,28.553573,76.993845,7,07-12-2026 20:00:00
+"Chhoti Gwaltoli, Indore - MPPCB","Chhoti Gwaltoli, Indore - MPPCB",Madhya Pradesh,Indore,22.431,75.5213,7,07-12-2026 20:00:00
+"Chikkaballapur Rural, Chikkaballapur - KSPCB","Chikkaballapur Rural, Chikkaballapur - KSPCB",Karnataka,Chikkaballapur,13.428828,77.731418,7,07-12-2026 20:00:00
+"Chinchpada, Ambernath - MPCB","Chinchpada, Ambernath - MPCB",Maharashtra,Ambernath,19.215784,73.199781,7,07-12-2026 20:00:00
+"Chitragupta Nagar, Siwan - BSPCB","Chitragupta Nagar, Siwan - BSPCB",Bihar,Siwan,26.2271665,84.3570427,7,07-12-2026 20:00:00
+"Christianpatty, Nagaon - PCBA","Christianpatty, Nagaon - PCBA",Assam,Nagaon,26.349082,92.68449,7,07-12-2026 20:00:00
+"City Center, Gwalior - MPPCB","City Center, Gwalior - MPPCB",Madhya Pradesh,Gwalior,26.203442,78.193251,7,07-12-2026 20:00:00
+"City Railway Station, Bengaluru - KSPCB","City Railway Station, Bengaluru - KSPCB",Karnataka,Bengaluru,12.9756843,77.5660749,7,07-12-2026 20:00:00
+"Civil Line, Jalandhar - PPCB","Civil Line, Jalandhar - PPCB",Punjab,Jalandhar,31.321907,75.578914,7,07-12-2026 20:00:00
+"Civil Lines,  Ajmer - RSPCB","Civil Lines,  Ajmer - RSPCB",Rajasthan,Ajmer,26.470859,74.646594,7,07-12-2026 20:00:00
+"Civil Lines, Bareilly - UPPCB","Civil Lines, Bareilly - UPPCB",Uttar Pradesh,Bareilly,28.359581,79.414455,7,07-12-2026 20:00:00
+"Civil Lines, Sagar - MPPCB","Civil Lines, Sagar - MPPCB",Madhya Pradesh,Sagar,23.838586,78.759431,7,07-12-2026 20:00:00
+"Colaba, Mumbai - MPCB","Colaba, Mumbai - MPCB",Maharashtra,Mumbai,18.91,72.82,7,07-12-2026 20:00:00
+"Collector Office, Yadgir - KSPCB","Collector Office, Yadgir - KSPCB",Karnataka,Yadgir,16.7602,77.1428,7,07-12-2026 20:00:00
+"Collectorate Building, Sheohar-BSPCB","Collectorate Building, Sheohar-BSPCB",Bihar,Sheohar,26.5092218,85.3019818,7,07-12-2026 20:00:00
+"Collectorate, Gaya - BSPCB","Collectorate, Gaya - BSPCB",Bihar,Gaya,24.7955,84.9994,7,07-12-2026 20:00:00
+"Collectorate, Jodhpur - RSPCB","Collectorate, Jodhpur - RSPCB",Rajasthan,Jodhpur,26.268249,73.0193853,5,07-12-2026 20:00:00
+"Commonwealth Sports Complex, Delhi - DPCC","Commonwealth Sports Complex, Delhi - DPCC",Delhi,Delhi,28.615828,77.271992,7,07-12-2026 20:00:00
+"Corporation Ground, Thrissur - Kerala PCB","Corporation Ground, Thrissur - Kerala PCB",Kerala,Thrissur,10.5324,76.2159,7,07-12-2026 20:00:00
+"D M Colony, Bihar Sharif - BSPCB","D M Colony, Bihar Sharif - BSPCB",Bihar,Bihar Sharif,25.204762,85.51496,7,07-12-2026 20:00:00
+"DFO Office Campus , Jamui - BSPCB","DFO Office Campus , Jamui - BSPCB",Bihar,Jamui,24.929349,86.230977,7,07-12-2026 20:00:00
+"DM Office_Kachari Chowk, Bhagalpur - BSPCB","DM Office_Kachari Chowk, Bhagalpur - BSPCB",Bihar,Bhagalpur,25.251013,86.989001,7,07-12-2026 20:00:00
+"DM Office_Kasipur, Samastipur - BSPCB","DM Office_Kasipur, Samastipur - BSPCB",Bihar,Samastipur,25.859655,85.77944,7,07-12-2026 20:00:00
+"DRM Office Danapur, Patna - BSPCB","DRM Office Danapur, Patna - BSPCB",Bihar,Patna,25.586562,85.043586,7,07-12-2026 20:00:00
+"DTU, Delhi - CPCB","DTU, Delhi - CPCB",Delhi,Delhi,28.7500499,77.1112615,7,07-12-2026 20:00:00
+"Dabuna, Nayagarh - OSPCB","Dabuna, Nayagarh - OSPCB",Odisha,Nayagarh,21.847279,85.416905,7,07-12-2026 20:00:00
+"Dada Peer, Sasaram - BSPCB","Dada Peer, Sasaram - BSPCB",Bihar,Sasaram,24.952822,84.002396,7,07-12-2026 20:00:00
+"Dadupura, Fatehpur Sikri - UPPCB","Dadupura, Fatehpur Sikri - UPPCB",Uttar Pradesh,Fatehpur Sikri,27.097694,77.671335,7,07-12-2026 20:00:00
+"Dangi Tola, Rajgir - BSPCB","Dangi Tola, Rajgir - BSPCB",Bihar,Rajgir,25.0328,85.41948,7,07-12-2026 20:00:00
+"Darshan Nagar, Chhapra - BSPCB","Darshan Nagar, Chhapra - BSPCB",Bihar,Chhapra,25.7808257,84.7446768,7,07-12-2026 20:00:00
+"Dasna Dehat, Ghaziabad-UPPCB","Dasna Dehat, Ghaziabad-UPPCB",Uttar Pradesh,Ghaziabad,28.684514,77.536291,7,07-12-2026 20:00:00
+"Dasnagar, Howrah - WBPCB","Dasnagar, Howrah - WBPCB",West Bengal,Howrah,22.6025571,88.3105664,7,07-12-2026 20:00:00
+"Deen Dayal Nagar, Gwalior - MPPCB","Deen Dayal Nagar, Gwalior - MPPCB",Madhya Pradesh,Gwalior,26.259242,78.216432,7,07-12-2026 20:00:00
+"Deen Dayal Nagar, Sagar - MPPCB","Deen Dayal Nagar, Sagar - MPPCB",Madhya Pradesh,Sagar,23.8640158,78.80289321,7,07-12-2026 20:00:00
+"Deonar, Mumbai - IITM","Deonar, Mumbai - IITM",Maharashtra,Mumbai,19.04946,72.923,7,07-12-2026 20:00:00
+"Deopur, Dhule - MPCB","Deopur, Dhule - MPCB",Maharashtra,Dhule,20.918946,74.776388,7,07-12-2026 20:00:00
+"Devaraj Urs Badavane, Davanagere - KSPCB","Devaraj Urs Badavane, Davanagere - KSPCB",Karnataka,Davanagere,14.4758,75.9052,7,07-12-2026 20:00:00
+"Dhankawadi, Pune - IITM","Dhankawadi, Pune - IITM",Maharashtra,Pune,18.459883,73.852193,7,07-12-2026 20:00:00
+"Dhanmandi, Kota - RSPCB","Dhanmandi, Kota - RSPCB",Rajasthan,Kota,25.16409,75.858137,7,07-12-2026 20:00:00
+"Dhoinda, Rajsamand - RSPCB","Dhoinda, Rajsamand - RSPCB",Rajasthan,Rajsamand,25.03636,73.883502,7,07-12-2026 20:00:00
+"Digari Kalan, Jodhpur - RSPCB","Digari Kalan, Jodhpur - RSPCB",Rajasthan,Jodhpur,26.29581,73.082283,5,07-12-2026 20:00:00
+"District Court, Eluru - APPCB","District Court, Eluru - APPCB",Andhra Pradesh,Eluru,16.711754,81.092095,7,07-12-2026 20:00:00
+"Divisional Forest Office, Rairangpur - OSPCB","Divisional Forest Office, Rairangpur - OSPCB",Odisha,Rairangpur,22.265816,86.174829,7,07-12-2026 20:00:00
+"Diwator Nagar, Koppal - KSPCB","Diwator Nagar, Koppal - KSPCB",Karnataka,Koppal,15.34763,76.181767,7,07-12-2026 20:00:00
+"Dnyaneshwar Nagar, Solapur - MPCB","Dnyaneshwar Nagar, Solapur - MPCB",Maharashtra,Solapur,17.6336264,75.9132495,7,07-12-2026 20:00:00
+"Doon University, Dehradun - UKPCB","Doon University, Dehradun - UKPCB",Uttarakhand,Dehradun,30.269444,78.044167,7,07-12-2026 20:00:00
+"Dr. Karni Singh Shooting Range, Delhi - DPCC","Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,Delhi,28.498571,77.26484,7,07-12-2026 20:00:00
+"Dumra, Sitamardhi - BSPCB","Dumra, Sitamardhi - BSPCB",Bihar,Sitamarhi,26.568547,85.517364,7,07-12-2026 20:00:00
+"Dwarka-Sector 8, Delhi - DPCC","Dwarka-Sector 8, Delhi - DPCC",Delhi,Delhi,28.5710274,77.0719006,7,07-12-2026 20:00:00
+"ECIL Kapra, Hyderabad - TSPCB","ECIL Kapra, Hyderabad - TSPCB",Telangana,Hyderabad,17.470431,78.566959,7,07-12-2026 20:00:00
+"East Gandhi Maidan, Jehanabad-BSPCB","East Gandhi Maidan, Jehanabad-BSPCB",Bihar,Jehanabad,25.203095,84.990592,7,07-12-2026 20:00:00
+"Eco Herbal Park, Moradabad - UPPCB","Eco Herbal Park, Moradabad - UPPCB",Uttar Pradesh,Moradabad,28.840739,78.697531,7,07-12-2026 20:00:00
+"Employment Office, Moradabad - UPPCB","Employment Office, Moradabad - UPPCB",Uttar Pradesh,Moradabad,28.88528,78.7388,7,07-12-2026 20:00:00
+"Evelyn Lodge, Asansol - WBPCB","Evelyn Lodge, Asansol - WBPCB",West Bengal,Asansol,23.697936,86.944395,7,07-12-2026 20:00:00
+"F-Block, Sirsa - HSPCB","F-Block, Sirsa - HSPCB",Haryana,Sirsa,29.5364,75.0158,7,07-12-2026 20:00:00
+"FTI Kidwai Nagar, Kanpur - UPPCB","FTI Kidwai Nagar, Kanpur - UPPCB",Uttar Pradesh,Kanpur,26.428282,80.327067,7,07-12-2026 20:00:00
+"Ferro Chrome Colony, Byasanagar - OSPCB","Ferro Chrome Colony, Byasanagar - OSPCB",Odisha,Byasanagar,20.94185,86.1151,7,07-12-2026 20:00:00
+"Fertilizer Township, Rourkela - OSPCB","Fertilizer Township, Rourkela - OSPCB",Odisha,Rourkela,22.18972222,84.86277778,7,07-12-2026 20:00:00
+"Forest Office , Kiul - BSPCB","Forest Office , Kiul - BSPCB",Bihar,Kiul,25.149489,86.092345,7,07-12-2026 20:00:00
+"Forest Office, Barbil - OSPCB","Forest Office, Barbil - OSPCB",Odisha,Barbil,22.1166054,85.3945546,7,07-12-2026 20:00:00
+"Forest Rest House, Manguraha - BSPCB","Forest Rest House, Manguraha - BSPCB",Bihar,Manguraha,27.308328,84.531742,7,07-12-2026 20:00:00
+"Fort William, Kolkata - WBPCB","Fort William, Kolkata - WBPCB",West Bengal,Kolkata,22.55664,88.342674,7,07-12-2026 20:00:00
+"GIDC, Ankleshwar - GPCB","GIDC, Ankleshwar - GPCB",Gujarat,Ankleshwar,21.613267,73.010555,7,07-12-2026 20:00:00
+"GIFT City, Gandhinagar - IITM","GIFT City, Gandhinagar - IITM",Gujarat,Gandhinagar,23.163798,72.677768,7,07-12-2026 20:00:00
+"GM Office, Brajrajnagar - OSPCB","GM Office, Brajrajnagar - OSPCB",Odisha,Brajrajnagar,21.8004996,83.8396977,7,07-12-2026 20:00:00
+"GVM Corporation, Visakhapatnam - APPCB","GVM Corporation, Visakhapatnam - APPCB",Andhra Pradesh,Visakhapatnam,17.72,83.3,7,07-12-2026 20:00:00
+"Gandak Colony, Motihari - BSPCB","Gandak Colony, Motihari - BSPCB",Bihar,Motihari,26.63086,84.90051,7,07-12-2026 20:00:00
+"Gandhi Nagar, Jaipur-RSPCB","Gandhi Nagar, Jaipur-RSPCB",Rajasthan,Jaipur,26.883708,75.802868,6,07-12-2026 20:00:00
+"Ganga Nagar, Meerut - UPPCB","Ganga Nagar, Meerut - UPPCB",Uttar Pradesh,Meerut,28.999264,77.7590354,7,07-12-2026 20:00:00
+"Gangapur Road, Nashik - MPCB","Gangapur Road, Nashik - MPCB",Maharashtra,Nashik,20.0073285,73.7762427,7,07-12-2026 20:00:00
+"Gangineni Cheruvu, Chittoor - APPCB","Gangineni Cheruvu, Chittoor - APPCB",Andhra Pradesh,Chittoor,13.20488,79.097889,7,07-12-2026 20:00:00
+"Gaur Yamuna City, Greater Noida-UPPCB","Gaur Yamuna City, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,28.303897,77.562774,7,07-12-2026 20:00:00
+"Gautam Buddha University, Greater Noida-UPPCB","Gautam Buddha University, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,28.4165,77.52034,7,07-12-2026 20:00:00
+"Gavalinagar, Pimpri Chinchwad - MPCB","Gavalinagar, Pimpri Chinchwad - MPCB",Maharashtra,Pimpri-Chinchwad,18.63673,73.82487,7,07-12-2026 20:00:00
+"General Hospital, Mandikhera(Nuh) - HSPCB","General Hospital, Mandikhera(Nuh) - HSPCB",Haryana,Mandikhera,27.9002,76.9938,7,07-12-2026 20:00:00
+"Ghatkopar, Mumbai - BMC","Ghatkopar, Mumbai - BMC",Maharashtra,Mumbai,19.083694,72.920967,7,07-12-2026 20:00:00
+"Ghodi Bachheda, Greater Noida-UPPCB","Ghodi Bachheda, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,28.472822,77.588066,7,07-12-2026 20:00:00
+"Ghoga, Delhi-DPCC","Ghoga, Delhi-DPCC",Delhi,Delhi,28.818435,77.057932,7,07-12-2026 20:00:00
+"Ghummanhera, Delhi-DPCC","Ghummanhera, Delhi-DPCC",Delhi,Delhi,28.534762,76.91609,7,07-12-2026 20:00:00
+"Ghusuri, Howrah - WBPCB","Ghusuri, Howrah - WBPCB",West Bengal,Howrah,22.611968,88.347422,7,07-12-2026 20:00:00
+"Girls College, Sivasagar - PCBA","Girls College, Sivasagar - PCBA",Assam,Sivasagar,26.987634,94.636574,7,07-12-2026 20:00:00
+"Gobind Pura, Yamuna Nagar - HSPCB","Gobind Pura, Yamuna Nagar - HSPCB",Haryana,Yamuna Nagar,30.1480566,77.2893471,7,07-12-2026 20:00:00
+"Gokul Nagar, Bhiwandi - MPCB","Gokul Nagar, Bhiwandi - MPCB",Maharashtra,Bhiwandi,19.309073,73.057223,7,07-12-2026 20:00:00
+"Golani Naka, Vasai-Virar - MPCB","Golani Naka, Vasai-Virar - MPCB",Maharashtra,Vasai-Virar,19.409313,72.86661,7,07-12-2026 20:00:00
+"Golden Temple, Amritsar - PPCB","Golden Temple, Amritsar - PPCB",Punjab,Amritsar,31.62,74.876512,7,07-12-2026 20:00:00
+"Gole Bazar, Katni - MPPCB","Gole Bazar, Katni - MPPCB",Madhya Pradesh,Katni,23.50016,80.23284,7,07-12-2026 20:00:00
+"Gomti Nagar, Lucknow - UPPCB","Gomti Nagar, Lucknow - UPPCB",Uttar Pradesh,Lucknow,26.86812,81.005119,7,07-12-2026 20:00:00
+"Govindh Bhavan Colony, Jabalpur - JMC","Govindh Bhavan Colony, Jabalpur - JMC",Madhya Pradesh,Jabalpur,23.163174,79.973061,7,07-12-2026 20:00:00
+"Govindpuram, Ghaziabad - UPPCB","Govindpuram, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,28.694528,77.494705,7,07-12-2026 20:00:00
+"Govt ITI, Kotputli-RSPCB","Govt ITI, Kotputli-RSPCB",Rajasthan,Kotputli,27.701529,76.20681,7,07-12-2026 20:00:00
+"Govt. Girls Inter College, Kashipur - UKPCB","Govt. Girls Inter College, Kashipur - UKPCB",Uttarakhand,Kashipur,29.2124114,78.9611753,7,07-12-2026 20:00:00
+"Govt. High School Shikarpur, Patna - BSPCB","Govt. High School Shikarpur, Patna - BSPCB",Bihar,Patna,25.592539,85.227158,7,07-12-2026 20:00:00
+"Govt. Higher Secondary School, Milupara - CECB","Govt. Higher Secondary School, Milupara - CECB",Chhattisgarh,Milupara,22.1910172,83.5197009,7,07-12-2026 20:00:00
+"Gulzarpet, Anantapur - APPCB","Gulzarpet, Anantapur - APPCB",Andhra Pradesh,Anantapur,14.675886,77.593027,7,07-12-2026 20:00:00
+"Gupteshwar, Jabalpur - JMC","Gupteshwar, Jabalpur - JMC",Madhya Pradesh,Jabalpur,23.142888,79.916147,7,07-12-2026 20:00:00
+"Gurdeo Nagar, Aurangabad - BSPCB","Gurdeo Nagar, Aurangabad - BSPCB",Bihar,Aurangabad,24.75746,84.366208,7,07-12-2026 20:00:00
+"Gyaspur, Ahmedabad - IITM","Gyaspur, Ahmedabad - IITM",Gujarat,Ahmedabad,22.977134,72.553024,7,07-12-2026 20:00:00
+"H.B. Colony, Bhiwani - HSPCB","H.B. Colony, Bhiwani - HSPCB",Haryana,Bhiwani,28.806223,76.141105,7,07-12-2026 20:00:00
+"HB Colony, Vijayawada - APPCB","HB Colony, Vijayawada - APPCB",Andhra Pradesh,Vijayawada,16.536107,80.594233,7,07-12-2026 20:00:00
+"HIMUDA Complex Phase-1, Baddi - HPPCB","HIMUDA Complex Phase-1, Baddi - HPPCB",Himachal Pradesh,Baddi,30.943887,76.801991,7,07-12-2026 20:00:00
+"Hadapsar, Pune - IITM","Hadapsar, Pune - IITM",Maharashtra,Pune,18.501793,73.927532,7,07-12-2026 20:00:00
+"Hakimapada, Angul - OSPCB","Hakimapada, Angul - OSPCB",Odisha,Angul,20.832874,85.104082,7,07-12-2026 20:00:00
+"Hathkhoj, Bhilai - CECB","Hathkhoj, Bhilai - CECB",Chhattisgarh,Bhilai,21.224231,81.40835,7,07-12-2026 20:00:00
+"Hebbal 1st Stage, Mysuru - KSPCB","Hebbal 1st Stage, Mysuru - KSPCB",Karnataka,Mysuru,12.21041,76.37376,7,07-12-2026 20:00:00
+"Hebbal, Bengaluru - KSPCB","Hebbal, Bengaluru - KSPCB",Karnataka,Bengaluru,13.029152,77.585901,7,07-12-2026 20:00:00
+"Hirawadi, Nashik - MPCB","Hirawadi, Nashik - MPCB",Maharashtra,Nashik,20.021503,73.813844,7,07-12-2026 20:00:00
+"Housing Board, Hanumangarh - RSPCB","Housing Board, Hanumangarh - RSPCB",Rajasthan,Hanumangarh,29.61075,74.283608,6,07-12-2026 20:00:00
+"Huda Sector, Fatehabad - HSPCB","Huda Sector, Fatehabad - HSPCB",Haryana,Fatehabad,29.503664,75.467934,7,07-12-2026 20:00:00
+"ICRISAT Patancheru, Hyderabad - TSPCB","ICRISAT Patancheru, Hyderabad - TSPCB",Telangana,Hyderabad,17.5184,78.278777,7,07-12-2026 20:00:00
+"IDA Pashamylaram, Hyderabad - TSPCB","IDA Pashamylaram, Hyderabad - TSPCB",Telangana,Hyderabad,17.5316895,78.218939,7,07-12-2026 20:00:00
+"IESD Banaras Hindu University, Varanasi - UPPCB","IESD Banaras Hindu University, Varanasi - UPPCB",Uttar Pradesh,Varanasi,25.262326,82.995408,7,07-12-2026 20:00:00
+"IGI Airport (T3), Delhi - IITM","IGI Airport (T3), Delhi - IITM",Delhi,Delhi,28.5627763,77.1180053,7,07-12-2026 20:00:00
+"IGNOU_Maidan Garhi, Delhi - DPCC","IGNOU_Maidan Garhi, Delhi - DPCC",Delhi,Delhi,28.493624,77.201159,7,07-12-2026 20:00:00
+"IGSC Planetarium Complex, Patna - BSPCB","IGSC Planetarium Complex, Patna - BSPCB",Bihar,Patna,25.610369,85.132568,7,07-12-2026 20:00:00
+"IHBAS, Dilshad Garden, Delhi - CPCB","IHBAS, Dilshad Garden, Delhi - CPCB",Delhi,Delhi,28.6811736,77.3025234,7,07-12-2026 20:00:00
+"IIPHG Lekawada, Gandhinagar - IITM","IIPHG Lekawada, Gandhinagar - IITM",Gujarat,Gandhinagar,23.243639,72.68994,7,07-12-2026 20:00:00
+"IIT Delhi, Delhi - IITM","IIT Delhi, Delhi - IITM",Delhi,Delhi,28.54246,77.191651,7,07-12-2026 20:00:00
+"IITG, Guwahati - PCBA","IITG, Guwahati - PCBA",Assam,Guwahati,26.2028636,91.70046436,7,07-12-2026 20:00:00
+"IITH Kandi, Hyderabad - TSPCB","IITH Kandi, Hyderabad - TSPCB",Telangana,Hyderabad,17.585705,78.126199,7,07-12-2026 20:00:00
+"IMD Lodhi Road, Delhi - IITM","IMD Lodhi Road, Delhi - IITM",Delhi,Delhi,28.595528,77.225749,7,07-12-2026 20:00:00
+"ITO, Delhi - CPCB","ITO, Delhi - CPCB",Delhi,Delhi,28.628624,77.24106,7,07-12-2026 20:00:00
+"Idgah Hills, Bhopal - MPPCB","Idgah Hills, Bhopal - MPPCB",Madhya Pradesh,Bhopal,23.264759,77.381568,7,07-12-2026 20:00:00
+"Indira Colony Vistar, Pali - RSPCB","Indira Colony Vistar, Pali - RSPCB",Rajasthan,Pali,25.771061,73.340227,7,07-12-2026 20:00:00
+"Indira Nagar, Raebareli - NTPC Unchahar","Indira Nagar, Raebareli - NTPC Unchahar",Uttar Pradesh,Raebareli,26.207781,81.245571,7,07-12-2026 20:00:00
+"Indirapuram, Ghaziabad - UPPCB","Indirapuram, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,28.646233,77.358075,7,07-12-2026 20:00:00
+"Indra Nagar, Jhunjhunu - RSPCB","Indra Nagar, Jhunjhunu - RSPCB",Rajasthan,Jhunjhunu,28.108988,75.386577,5,07-12-2026 20:00:00
+"Industrial Area, Hajipur - BSPCB","Industrial Area, Hajipur - BSPCB",Bihar,Hajipur,25.697189,85.2459,7,07-12-2026 20:00:00
+"JN Stadium, Shillong - Meghalaya PCB","JN Stadium, Shillong - Meghalaya PCB",Meghalaya,Shillong,25.5803419,91.8942571,7,07-12-2026 20:00:00
+"JNU, Delhi - DPCC","JNU, Delhi - DPCC",Delhi,Delhi,28.540721,77.168544,7,07-12-2026 20:00:00
+"Jadavpur, Kolkata - WBPCB","Jadavpur, Kolkata - WBPCB",West Bengal,Kolkata,22.49929,88.36917,7,07-12-2026 20:00:00
+"Jagamohanpur, Keonjhar - OSPCB","Jagamohanpur, Keonjhar - OSPCB",Odisha,Keonjhar,21.6439,85.599355,7,07-12-2026 20:00:00
+"Jahangirpuri, Delhi - DPCC","Jahangirpuri, Delhi - DPCC",Delhi,Delhi,28.73282,77.170633,7,07-12-2026 20:00:00
+"Jai Bhim Nagar, Meerut - UPPCB","Jai Bhim Nagar, Meerut - UPPCB",Uttar Pradesh,Meerut,28.9535882,77.7622941,7,07-12-2026 20:00:00
+"Jakrama Nagar, Ongole - APPCB","Jakrama Nagar, Ongole - APPCB",Andhra Pradesh,Ongole,15.499868,80.046599,7,07-12-2026 20:00:00
+"Jandaha Magrahi, Ramgarh-BSPCB","Jandaha Magrahi, Ramgarh-BSPCB",Bihar,Ramgarh,25.3279034,83.6062017,7,07-12-2026 20:00:00
+"Jawahar Nagar, Puducherry - PPCC","Jawahar Nagar, Puducherry - PPCC",Puducherry,Puducherry,11.9309,79.8027,7,07-12-2026 20:00:00
+"Jawaharlal Nehru Stadium, Delhi - DPCC","Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi,Delhi,28.58028,77.233829,7,07-12-2026 20:00:00
+"Jayanagar 5th Block, Bengaluru - KSPCB","Jayanagar 5th Block, Bengaluru - KSPCB",Karnataka,Bengaluru,12.920984,77.584908,7,07-12-2026 20:00:00
+"Jhalamand, Jodhpur - RSPCB","Jhalamand, Jodhpur - RSPCB",Rajasthan,Jodhpur,26.215415,73.070156,7,07-12-2026 20:00:00
+"Jharoda Kalan, Delhi-DPCC","Jharoda Kalan, Delhi-DPCC",Delhi,Delhi,28.645274,76.956375,7,07-12-2026 20:00:00
+"Jhunsi, Prayagraj - UPPCB","Jhunsi, Prayagraj - UPPCB",Uttar Pradesh,Prayagraj,25.425602,81.917152,7,07-12-2026 20:00:00
+"Jigar Colony, Moradabad - UPPCB","Jigar Colony, Moradabad - UPPCB",Uttar Pradesh,Moradabad,28.856664,78.772638,7,07-12-2026 20:00:00
+"KHB Colony, Karwar - KSPCB","KHB Colony, Karwar - KSPCB",Karnataka,Karwar,14.816666,74.141003,7,07-12-2026 20:00:00
+"Kalabhavan, Dharwad - KSPCB","Kalabhavan, Dharwad - KSPCB",Karnataka,Dharwad,15.459706,75.008381,7,07-12-2026 20:00:00
+"Kalal Majra, Khanna - PPCB","Kalal Majra, Khanna - PPCB",Punjab,Khanna,30.736056,76.209694,7,07-12-2026 20:00:00
+"Kalidaspur, Balasore - OSPCB","Kalidaspur, Balasore - OSPCB",Odisha,Balasore,21.51161,86.89088,7,07-12-2026 20:00:00
+"Kalindi Kunj, Khurja - UPPCB","Kalindi Kunj, Khurja - UPPCB",Uttar Pradesh,Khurja,28.2348927,77.8683002,7,07-12-2026 20:00:00
+"Kalu Nagar, Dombivli - MPCB","Kalu Nagar, Dombivli - MPCB",Maharashtra,Dombivli,19.2268427,73.0788456,7,07-12-2026 20:00:00
+"Kalyana Nagara, Chikkamagaluru - KSPCB","Kalyana Nagara, Chikkamagaluru - KSPCB",Karnataka,Chikkamagaluru,13.328028,75.797056,7,07-12-2026 20:00:00
+"Kamalnath Nagar, Bettiah - BSPCB","Kamalnath Nagar, Bettiah - BSPCB",Bihar,Bettiah,26.80365,84.51954,7,07-12-2026 20:00:00
+"Kamble Tarf Birwadi, Mahad - MPCB","Kamble Tarf Birwadi, Mahad - MPCB",Maharashtra,Mahad,18.1023399,73.4783687,7,07-12-2026 20:00:00
+"Kandivali West, Mumbai - BMC","Kandivali West, Mumbai - BMC",Maharashtra,Mumbai,19.215859,72.831718,7,07-12-2026 20:00:00
+"Karala, Delhi-DPCC","Karala, Delhi-DPCC",Delhi,Delhi,28.7313303,77.0402585,7,07-12-2026 20:00:00
+"Kareemganj, Gaya - BSPCB","Kareemganj, Gaya - BSPCB",Bihar,Gaya,24.792403,84.992416,7,07-12-2026 20:00:00
+"Kariavattom, Thiruvananthapuram - Kerala PCB","Kariavattom, Thiruvananthapuram - Kerala PCB",Kerala,Thiruvananthapuram,8.5637,76.8865,7,07-12-2026 20:00:00
+"Karni Colony, Nagaur - RSPCB","Karni Colony, Nagaur - RSPCB",Rajasthan,Nagaur,27.213494,73.734444,7,07-12-2026 20:00:00
+"Kasarvadavali, Thane - MPCB","Kasarvadavali, Thane - MPCB",Maharashtra,Thane,19.26777,72.97182,7,07-12-2026 20:00:00
+"Kashiram Nagar, Moradabad - UPPCB","Kashiram Nagar, Moradabad - UPPCB",Uttar Pradesh,Moradabad,28.849399,78.742362,7,07-12-2026 20:00:00
+"Katargam, Surat - Nexteng Enviro","Katargam, Surat - Nexteng Enviro",Gujarat,Surat,21.217779,72.834787,7,07-12-2026 20:00:00
+"Katraj Dairy, Pune - MPCB","Katraj Dairy, Pune - MPCB",Maharashtra,Pune,18.45445,73.854155,7,07-12-2026 20:00:00
+"Katrap, Badlapur - MPCB","Katrap, Badlapur - MPCB",Maharashtra,Badlapur,19.16485,73.23409,7,07-12-2026 20:00:00
+"Kendriya Vidyalaya, Lucknow - CPCB","Kendriya Vidyalaya, Lucknow - CPCB",Uttar Pradesh,Lucknow,26.906111,80.948222,7,07-12-2026 20:00:00
+"Khadakpada, Kalyan - MPCB","Khadakpada, Kalyan - MPCB",Maharashtra,Kalyan,19.25292,73.142019,7,07-12-2026 20:00:00
+"Khaira, Boisar - MPCB","Khaira, Boisar - MPCB",Maharashtra,Boisar,19.786089,72.757971,7,07-12-2026 20:00:00
+"Kharahiya Basti, Araria - BSPCB","Kharahiya Basti, Araria - BSPCB",Bihar,Araria,26.146529,87.454184,7,07-12-2026 20:00:00
+"Khatikan Mohalla, Dausa - RSPCB","Khatikan Mohalla, Dausa - RSPCB",Rajasthan,Dausa,26.895552,76.334753,7,07-12-2026 20:00:00
+"Kherwadi_Bandra East, Mumbai - MPCB","Kherwadi_Bandra East, Mumbai - MPCB",Maharashtra,Mumbai,19.0632143,72.8456324,7,07-12-2026 20:00:00
+"Khindipada-Bhandup West, Mumbai - IITM","Khindipada-Bhandup West, Mumbai - IITM",Maharashtra,Mumbai,19.1653323,72.922099,7,07-12-2026 20:00:00
+"Khrew, Pampore - JKPCC","Khrew, Pampore - JKPCC",Jammu and Kashmir,Pampore,34.031606,75.009712,7,07-12-2026 20:00:00
+"Khunmoh, Srinagar - JKPCC","Khunmoh, Srinagar - JKPCC",Jammu and Kashmir,Srinagar,34.06313,74.96017,7,07-12-2026 20:00:00
+"Knowledge Park - V, Greater Noida - UPPCB","Knowledge Park - V, Greater Noida - UPPCB",Uttar Pradesh,Greater Noida,28.557054,77.453663,7,07-12-2026 20:00:00
+"Knowledge Park-III, Greater Noida - UPPCB","Knowledge Park-III, Greater Noida - UPPCB",Uttar Pradesh,Greater Noida,28.47272,77.482,7,07-12-2026 20:00:00
+"Kodungaiyur, Chennai - TNPCB","Kodungaiyur, Chennai - TNPCB",Tamil Nadu,Chennai,13.1278,80.2642,7,07-12-2026 20:00:00
+"Kokapet, Hyderabad - TSPCB","Kokapet, Hyderabad - TSPCB",Telangana,Hyderabad,17.393559,78.339194,7,07-12-2026 20:00:00
+"Kompally Municipal Office, Hyderabad - TSPCB","Kompally Municipal Office, Hyderabad - TSPCB",Telangana,Hyderabad,17.544899,78.486949,7,07-12-2026 20:00:00
+"Kopripada-Vashi, Navi Mumbai - MPCB","Kopripada-Vashi, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,19.090337,73.014232,7,07-12-2026 20:00:00
+"Koyana Nagar, Satara - MPCB","Koyana Nagar, Satara - MPCB",Maharashtra,Satara,17.696651,74.003387,7,07-12-2026 20:00:00
+"Krishak Nagar, Raipur - CECB","Krishak Nagar, Raipur - CECB",Chhattisgarh,Raipur,21.237755,81.705301,7,07-12-2026 20:00:00
+"Krishna Nagar, Bharatpur - RSPCB","Krishna Nagar, Bharatpur - RSPCB",Rajasthan,Bharatpur,27.215415,77.50873,7,07-12-2026 20:00:00
+"Kukrail Picnic Spot-1, Lucknow - UPPCB","Kukrail Picnic Spot-1, Lucknow - UPPCB",Uttar Pradesh,Lucknow,26.90723,80.98579,7,07-12-2026 20:00:00
+"Kurla, Mumbai - MPCB","Kurla, Mumbai - MPCB",Maharashtra,Mumbai,19.0863,72.8888,7,07-12-2026 20:00:00
+"LGBI Airport, Guwahati - PCBA","LGBI Airport, Guwahati - PCBA",Assam,Guwahati,26.10887,91.589544,7,07-12-2026 20:00:00
+"Lalbagh, Lucknow - CPCB","Lalbagh, Lucknow - CPCB",Uttar Pradesh,Lucknow,26.8458805,80.9365541,7,07-12-2026 20:00:00
+"Lingaraj Nagar, Hubballi - KSPCB","Lingaraj Nagar, Hubballi - KSPCB",Karnataka,Hubballi,15.3714823,75.1160168,7,07-12-2026 20:00:00
+"Lingraj Mandir, Bhubaneswar - OSPCB","Lingraj Mandir, Bhubaneswar - OSPCB",Odisha,Bhubaneswar,20.24079,85.836784,7,07-12-2026 20:00:00
+"Lodhi Road, Delhi - IITM","Lodhi Road, Delhi - IITM",Delhi,Delhi,28.588333,77.221667,7,07-12-2026 20:00:00
+"Lohiyanagar, Begusarai - BSPCB","Lohiyanagar, Begusarai - BSPCB",Bihar,Begusarai,25.42742023,86.13886079,7,07-12-2026 20:00:00
+"Loni, Ghaziabad - UPPCB","Loni, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,28.757294,77.278792,7,07-12-2026 20:00:00
+"Lumpyngngad, Shillong - Meghalaya PCB","Lumpyngngad, Shillong - Meghalaya PCB",Meghalaya,Shillong,25.5586,91.8985,7,07-12-2026 20:00:00
+"MD University, Rohtak - HSPCB","MD University, Rohtak - HSPCB",Haryana,Rohtak,28.52123,76.37138,7,07-12-2026 20:00:00
+"MIDC Ambad, Nashik - MPCB","MIDC Ambad, Nashik - MPCB",Maharashtra,Nashik,19.95022,73.73148,7,07-12-2026 20:00:00
+"MIDC Chilkalthana, Aurangabad - MPCB","MIDC Chilkalthana, Aurangabad - MPCB",Maharashtra,Aurangabad,19.87562,75.38731,7,07-12-2026 20:00:00
+"MIDC Khutala, Chandrapur - MPCB","MIDC Khutala, Chandrapur - MPCB",Maharashtra,Chandrapur,19.9775302,79.2337086,7,07-12-2026 20:00:00
+"MIET College, Meerut - UPPCB","MIET College, Meerut - UPPCB",Uttar Pradesh,Meerut,28.972677,77.641018,7,07-12-2026 20:00:00
+"MIT-Daudpur Kothi, Muzaffarpur - BSPCB","MIT-Daudpur Kothi, Muzaffarpur - BSPCB",Bihar,Muzaffarpur,26.1403345,85.3650192,7,07-12-2026 20:00:00
+"MM Ground, Bikaner - RSPCB","MM Ground, Bikaner - RSPCB",Rajasthan,Bikaner,28.018792,73.292658,7,07-12-2026 20:00:00
+"Madan Mohan Malaviya University of Technology, Gorakhpur - UPPCB","Madan Mohan Malaviya University of Technology, Gorakhpur - UPPCB",Uttar Pradesh,Gorakhpur,26.730136,83.433859,7,07-12-2026 20:00:00
+"Maguda Nagar, Indore - IMC","Maguda Nagar, Indore - IMC",Madhya Pradesh,Indore,22.7524,75.8872,7,07-12-2026 20:00:00
+"Mahabir Colliery, Asansol - WBPCB","Mahabir Colliery, Asansol - WBPCB",West Bengal,Asansol,23.618183,87.105718,7,07-12-2026 20:00:00
+"Mahal, Nagpur - MPCB","Mahal, Nagpur - MPCB",Maharashtra,Nagpur,21.14472,79.107595,7,07-12-2026 20:00:00
+"Mahape, Navi Mumbai - MPCB","Mahape, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,19.1135051,73.008978,7,07-12-2026 20:00:00
+"Maharaj Bada, Gwalior - MPPCB","Maharaj Bada, Gwalior - MPPCB",Madhya Pradesh,Gwalior,26.200388,78.147714,7,07-12-2026 20:00:00
+"Mahashweta Nagar, Ujjain - MPPCB","Mahashweta Nagar, Ujjain - MPPCB",Madhya Pradesh,Ujjain,23.1633321,75.800225,7,07-12-2026 20:00:00
+"Mahatma Basaveswar Colony, Kalaburgi - KSPCB","Mahatma Basaveswar Colony, Kalaburgi - KSPCB",Karnataka,Kalaburagi,17.336318,76.847397,7,07-12-2026 20:00:00
+"Mahesh Nagar, Malegaon - MPCB","Mahesh Nagar, Malegaon - MPCB",Maharashtra,Malegaon,20.555712,74.529236,7,07-12-2026 20:00:00
+"Mahishkapur Road_B-Zone, Durgapur - WBPCB","Mahishkapur Road_B-Zone, Durgapur - WBPCB",West Bengal,Durgapur,23.567923,87.306843,7,07-12-2026 20:00:00
+"Maidan Garhi, Delhi-DPCC","Maidan Garhi, Delhi-DPCC",Delhi,Delhi,28.475672,77.213538,7,07-12-2026 20:00:00
+"Major Dhyan Chand National Stadium, Delhi - DPCC","Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi,Delhi,28.611281,77.237738,7,07-12-2026 20:00:00
+"Malad West, Mumbai - IITM","Malad West, Mumbai - IITM",Maharashtra,Mumbai,19.19709,72.82204,7,07-12-2026 20:00:00
+"Maldahiya, Varanasi - UPPCB","Maldahiya, Varanasi - UPPCB",Uttar Pradesh,Varanasi,25.32393,82.99687,7,07-12-2026 20:00:00
+"Malkapuram, Visakhapatnam-Port Authority","Malkapuram, Visakhapatnam-Port Authority",Andhra Pradesh,Visakhapatnam,17.696098,83.27331,7,07-12-2026 20:00:00
+"Mallicktola, Banka-BSPCB","Mallicktola, Banka-BSPCB",Bihar,Banka,24.884014,86.924091,7,07-12-2026 20:00:00
+"Manali Village, Chennai - TNPCB","Manali Village, Chennai - TNPCB",Tamil Nadu,Chennai,13.1662,80.2584,7,07-12-2026 20:00:00
+"Manali, Chennai - CPCB","Manali, Chennai - CPCB",Tamil Nadu,Chennai,13.164544,80.26285,7,07-12-2026 20:00:00
+"Mandir Marg, Delhi - DPCC","Mandir Marg, Delhi - DPCC",Delhi,Delhi,28.636429,77.201067,7,07-12-2026 20:00:00
+"Mandor, Jodhpur - RSPCB","Mandor, Jodhpur - RSPCB",Rajasthan,Jodhpur,26.358805,73.047444,6,07-12-2026 20:00:00
+"Mangala, Bilaspur - NTPC","Mangala, Bilaspur - NTPC",Chhattisgarh,Bilaspur,22.08815,82.13737,7,07-12-2026 20:00:00
+"Maninagar, Ahmedabad - GPCB","Maninagar, Ahmedabad - GPCB",Gujarat,Ahmedabad,23.002657,72.591912,7,07-12-2026 20:00:00
+"Manoharpur, Agra - UPPCB","Manoharpur, Agra - UPPCB",Uttar Pradesh,Agra,27.23711,78.01936,7,07-12-2026 20:00:00
+"Mansarovar Sector-12, Jaipur - RSPCB","Mansarovar Sector-12, Jaipur - RSPCB",Rajasthan,Jaipur,26.843698,75.766894,6,07-12-2026 20:00:00
+"Marhatal, Jabalpur - MPPCB","Marhatal, Jabalpur - MPPCB",Madhya Pradesh,Jabalpur,23.168606,79.932247,7,07-12-2026 20:00:00
+"Mariam Nagar, Purnia - BSPCB","Mariam Nagar, Purnia - BSPCB",Bihar,Purnia,25.366336,87.117468,7,07-12-2026 20:00:00
+"Masoom Colony, Parbhani - MPCB","Masoom Colony, Parbhani - MPCB",Maharashtra,Parbhani,19.265594,76.761463,7,07-12-2026 20:00:00
+"Mavdi, Rajkot - Nexteng Enviro","Mavdi, Rajkot - Nexteng Enviro",Gujarat,Rajkot,22.248853,70.776774,7,07-12-2026 20:00:00
+"Mayaganj, Bhagalpur - BSPCB","Mayaganj, Bhagalpur - BSPCB",Bihar,Bhagalpur,25.265194,87.012947,7,07-12-2026 20:00:00
+"Mazgaon, Mumbai - IITM","Mazgaon, Mumbai - IITM",Maharashtra,Mumbai,18.96702,72.84214,7,07-12-2026 20:00:00
+"Meelavittan, Thoothukudi - TNPCB","Meelavittan, Thoothukudi - TNPCB",Tamil Nadu,Thoothukudi,8.816428,78.099039,7,07-12-2026 20:00:00
+"Meher Colony, Baripada - OSPCB","Meher Colony, Baripada - OSPCB",Odisha,Baripada,21.941841,86.728318,7,07-12-2026 20:00:00
+"Mhada Colony, Pune - IITM","Mhada Colony, Pune - IITM",Maharashtra,Pune,18.57304,73.927715,7,07-12-2026 20:00:00
+"Mindspace-Malad West, Mumbai - MPCB","Mindspace-Malad West, Mumbai - MPCB",Maharashtra,Mumbai,19.1878657,72.8304069,7,07-12-2026 20:00:00
+"Mini Secretariat, Charkhi Dadri - HSPCB","Mini Secretariat, Charkhi Dadri - HSPCB",Haryana,Charkhi Dadri,28.593883,76.270653,7,07-12-2026 20:00:00
+"Mirchaibari, Katihar - BSPCB","Mirchaibari, Katihar - BSPCB",Bihar,Katihar,25.560083,87.553265,7,07-12-2026 20:00:00
+"Model Town, Patiala - PPCB","Model Town, Patiala - PPCB",Punjab,Patiala,30.349388,76.366642,7,07-12-2026 20:00:00
+"More Chowk Waluj, Aurangabad - MPCB","More Chowk Waluj, Aurangabad - MPCB",Maharashtra,Aurangabad,19.8389439,75.244448,7,07-12-2026 20:00:00
+"Moti Doongri, Alwar - RSPCB","Moti Doongri, Alwar - RSPCB",Rajasthan,Alwar,27.554793,76.611536,7,07-12-2026 20:00:00
+"Motilal Nehru NIT, Prayagraj - UPPCB","Motilal Nehru NIT, Prayagraj - UPPCB",Uttar Pradesh,Prayagraj,25.494,81.863,7,07-12-2026 20:00:00
+"Mudtra Sili, Jalore - RSPCB","Mudtra Sili, Jalore - RSPCB",Rajasthan,Jalore,25.344694,72.626208,4,07-12-2026 20:00:00
+"Mulgaon, Vasai-Virar - MPCB","Mulgaon, Vasai-Virar - MPCB",Maharashtra,Vasai-Virar,19.348465,72.811098,7,07-12-2026 20:00:00
+"Mulund West, Mumbai - MPCB","Mulund West, Mumbai - MPCB",Maharashtra,Mumbai,19.175,72.9419,7,07-12-2026 20:00:00
+"Mundka, Delhi - DPCC","Mundka, Delhi - DPCC",Delhi,Delhi,28.684678,77.076574,7,07-12-2026 20:00:00
+"Municipal Corporation Office, Dharuhera -  HSPCB","Municipal Corporation Office, Dharuhera -  HSPCB",Haryana,Dharuhera,28.2068,76.7997,7,07-12-2026 20:00:00
+"Muradpur, Patna - BSPCB","Muradpur, Patna - BSPCB",Bihar,Patna,25.619651,85.147382,7,07-12-2026 20:00:00
+"Murthal, Sonipat - HSPCB","Murthal, Sonipat - HSPCB",Haryana,Sonipat,29.0272,77.0621,7,07-12-2026 20:00:00
+"Muzaffarpur Collectorate, Muzaffarpur - BSPCB","Muzaffarpur Collectorate, Muzaffarpur - BSPCB",Bihar,Muzaffarpur,26.1209,85.3647,7,07-12-2026 20:00:00
+"NIH Narela, Delhi - DPCC","NIH Narela, Delhi - DPCC",Delhi,Delhi,28.858447,77.095248,7,07-12-2026 20:00:00
+"NISE Gwal Pahari, Gurugram - IITM","NISE Gwal Pahari, Gurugram - IITM",Haryana,Gurugram,28.426243,77.160376,7,07-12-2026 20:00:00
+"NSI Kalyanpur, Kanpur - UPPCB","NSI Kalyanpur, Kanpur - UPPCB",Uttar Pradesh,Kanpur,26.509954,80.249612,7,07-12-2026 20:00:00
+"NSIT Dwarka, Delhi - CPCB","NSIT Dwarka, Delhi - CPCB",Delhi,Delhi,28.60909,77.0325413,7,07-12-2026 20:00:00
+"NSUT Jaffarpur, Delhi - DPCC","NSUT Jaffarpur, Delhi - DPCC",Delhi,Delhi,28.594004,76.909423,7,07-12-2026 20:00:00
+"Nacharam_TSIIC IALA, Hyderabad - TSPCB","Nacharam_TSIIC IALA, Hyderabad - TSPCB",Telangana,Hyderabad,17.429398,78.569354,7,07-12-2026 20:00:00
+"Nagar Nigam, Prayagraj - UPPCB","Nagar Nigam, Prayagraj - UPPCB",Uttar Pradesh,Prayagraj,25.44919916,81.82735986,7,07-12-2026 20:00:00
+"Nagar Palika Parishad, Baraut - UPPCB","Nagar Palika Parishad, Baraut - UPPCB",Uttar Pradesh,Baraut,29.09956,77.26235,7,07-12-2026 20:00:00
+"Nagla Bhau, Firozabad - UPPCB","Nagla Bhau, Firozabad - UPPCB",Uttar Pradesh,Firozabad,27.168897,78.37696,7,07-12-2026 20:00:00
+"Naharlagun, Naharlagun - APSPCB","Naharlagun, Naharlagun - APSPCB",Arunachal Pradesh,Naharlagun,27.103358,93.679645,7,07-12-2026 20:00:00
+"Najafgarh, Delhi - DPCC","Najafgarh, Delhi - DPCC",Delhi,Delhi,28.570173,76.933762,7,07-12-2026 20:00:00
+"Nangloi, Delhi-DPCC","Nangloi, Delhi-DPCC",Delhi,Delhi,28.6835525,77.0742812,7,07-12-2026 20:00:00
+"Narela, Delhi - DPCC","Narela, Delhi - DPCC",Delhi,Delhi,28.822836,77.101981,7,07-12-2026 20:00:00
+"Nathu Colony, Ballabgarh - HSPCB","Nathu Colony, Ballabgarh - HSPCB",Haryana,Ballabgarh,28.3419248,77.319699,7,07-12-2026 20:00:00
+"Navy Nagar-Colaba, Mumbai - IITM","Navy Nagar-Colaba, Mumbai - IITM",Maharashtra,Mumbai,18.897756,72.81332,7,07-12-2026 20:00:00
+"Nawapara SECL Colony, Chhal - CECB","Nawapara SECL Colony, Chhal - CECB",Chhattisgarh,Chhal,22.118125,83.140608,7,07-12-2026 20:00:00
+"Nayapura, Kota - RSPCB","Nayapura, Kota - RSPCB",Rajasthan,Kota,25.196024,75.855668,7,07-12-2026 20:00:00
+"Nehru Nagar, Delhi - DPCC","Nehru Nagar, Delhi - DPCC",Delhi,Delhi,28.56789,77.250515,7,07-12-2026 20:00:00
+"Nehru Nagar, Kanpur - UPPCB","Nehru Nagar, Kanpur - UPPCB",Uttar Pradesh,Kanpur,26.4703136,80.3229863,7,07-12-2026 20:00:00
+"Nerul, Navi Mumbai - MPCB","Nerul, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,19.008751,73.01662,7,07-12-2026 20:00:00
+"New Anaj Mandi, Khairthal - RSPCB","New Anaj Mandi, Khairthal - RSPCB",Rajasthan,Khairthal,27.8015617,76.6365217,7,07-12-2026 20:00:00
+"New Colony, Bundi - RSPCB","New Colony, Bundi - RSPCB",Rajasthan,Bundi,25.435774,75.644272,7,07-12-2026 20:00:00
+"New DM Office, Arrah - BSPCB","New DM Office, Arrah - BSPCB",Bihar,Arrah,25.5626095,84.663264,7,07-12-2026 20:00:00
+"New Industrial Town, Faridabad - HSPCB","New Industrial Town, Faridabad - HSPCB",Haryana,Faridabad,28.39072,77.30059,7,07-12-2026 20:00:00
+"New Malakpet, Hyderabad - TSPCB","New Malakpet, Hyderabad - TSPCB",Telangana,Hyderabad,17.37206,78.50864,7,07-12-2026 20:00:00
+"New Mandi, Muzaffarnagar - UPPCB","New Mandi, Muzaffarnagar - UPPCB",Uttar Pradesh,Muzaffarnagar,29.4723508,77.7194031,7,07-12-2026 20:00:00
+"New Tehsil, Shamli - UPPCB","New Tehsil, Shamli - UPPCB",Uttar Pradesh,Shamli,29.4603683,77.3410291,7,07-12-2026 20:00:00
+"New Tehsil-Loni, Ghaziabad-UPPCB","New Tehsil-Loni, Ghaziabad-UPPCB",Uttar Pradesh,Ghaziabad,28.737621,77.311662,7,07-12-2026 20:00:00
+"North Campus, DU, Delhi - IITM","North Campus, DU, Delhi - IITM",Delhi,Delhi,28.689924,77.214261,7,07-12-2026 20:00:00
+"Nua Sandhakuda, Paradeep - OSPCB","Nua Sandhakuda, Paradeep - OSPCB",Odisha,Paradeep,20.258828,86.665185,7,07-12-2026 20:00:00
+"OMC Colony, Suakati - OSPCB","OMC Colony, Suakati - OSPCB",Odisha,Suakati,21.606865,85.510538,7,07-12-2026 20:00:00
+"OP Jindal Industrial Park, Tumidih - CECB","OP Jindal Industrial Park, Tumidih - CECB",Chhattisgarh,Tumidih,22.06631475,83.33820077,7,07-12-2026 20:00:00
+"OP Jindal School, Kunjemura - CECB","OP Jindal School, Kunjemura - CECB",Chhattisgarh,Kunjemura,22.12665,83.483212,7,07-12-2026 20:00:00
+"Okhla Phase-2, Delhi - DPCC","Okhla Phase-2, Delhi - DPCC",Delhi,Delhi,28.530785,77.271255,7,07-12-2026 20:00:00
+"Old City, Sri Ganganagar - RSPCB","Old City, Sri Ganganagar - RSPCB",Rajasthan,Sri Ganganagar,29.931624,73.864511,7,07-12-2026 20:00:00
+"Old MIDC, Jalna - MPCB","Old MIDC, Jalna - MPCB",Maharashtra,Jalna,19.854616,75.905894,7,07-12-2026 20:00:00
+"Omex Eternity, Vrindavan - UPPCB","Omex Eternity, Vrindavan - UPPCB",Uttar Pradesh,Vrindavan,27.571409,77.655757,7,07-12-2026 20:00:00
+"Opp GPO Civil Lines, Nagpur - MPCB","Opp GPO Civil Lines, Nagpur - MPCB",Maharashtra,Nagpur,21.152875,79.0517531,7,07-12-2026 20:00:00
+"PCBL Residential Complex, Durgapur - WBPCB","PCBL Residential Complex, Durgapur - WBPCB",West Bengal,Durgapur,23.508764,87.35444,7,07-12-2026 20:00:00
+"PWD Junction, Kohima - NPCB","PWD Junction, Kohima - NPCB",Nagaland,Kohima,25.6635413,94.0989878,7,07-12-2026 20:00:00
+"Padmapukur, Howrah - WBPCB","Padmapukur, Howrah - WBPCB",West Bengal,Howrah,22.5687319,88.2797276,7,07-12-2026 20:00:00
+"Pali Dungra, Mathura - UPPCB","Pali Dungra, Mathura - UPPCB",Uttar Pradesh,Mathura,27.410954,77.550619,7,07-12-2026 20:00:00
+"Pallavpuram Phase 2, Meerut - UPPCB","Pallavpuram Phase 2, Meerut - UPPCB",Uttar Pradesh,Meerut,29.06351,77.709723,7,07-12-2026 20:00:00
+"Pan Bazaar, Guwahati - PCBA","Pan Bazaar, Guwahati - PCBA",Assam,Guwahati,26.1875,91.744194,7,07-12-2026 20:00:00
+"Panchawati_Pashan, Pune - IITM","Panchawati_Pashan, Pune - IITM",Maharashtra,Pune,18.536457,73.805454,7,07-12-2026 20:00:00
+"Pandav Nagari, Nashik - MPCB","Pandav Nagari, Nashik - MPCB",Maharashtra,Nashik,19.9591346,73.7788008,7,07-12-2026 20:00:00
+"Pandurangapuram, Visakhapatnam-APPCB","Pandurangapuram, Visakhapatnam-APPCB",Andhra Pradesh,Visakhapatnam,17.717901,83.317924,7,07-12-2026 20:00:00
+"Park Street Wakad, Pimpri Chinchwad - MPCB","Park Street Wakad, Pimpri Chinchwad - MPCB",Maharashtra,Pimpri-Chinchwad,18.59051,73.77946,7,07-12-2026 20:00:00
+"Paryavaran Parisar, Bhopal - MPPCB","Paryavaran Parisar, Bhopal - MPPCB",Madhya Pradesh,Bhopal,23.210494,77.425409,7,07-12-2026 20:00:00
+"Patia, Bhubaneswar - OSPCB","Patia, Bhubaneswar - OSPCB",Odisha,Bhubaneswar,20.34652,85.8163,7,07-12-2026 20:00:00
+"Patparganj, Delhi - DPCC","Patparganj, Delhi - DPCC",Delhi,Delhi,28.623763,77.287209,7,07-12-2026 20:00:00
+"Patti Mehar, Ambala - HSPCB","Patti Mehar, Ambala - HSPCB",Haryana,Ambala,30.379589,76.778328,7,07-12-2026 20:00:00
+"Peenya, Bengaluru - CPCB","Peenya, Bengaluru - CPCB",Karnataka,Bengaluru,13.0270199,77.494094,7,07-12-2026 20:00:00
+"Perungudi, Chennai - TNPCB","Perungudi, Chennai - TNPCB",Tamil Nadu,Chennai,12.9533,80.2357,7,07-12-2026 20:00:00
+"Phase-1 GIDC, Vapi - GPCB","Phase-1 GIDC, Vapi - GPCB",Gujarat,Vapi,20.362421,72.918013,7,07-12-2026 20:00:00
+"Phase-4 GIDC, Vatva - GPCB","Phase-4 GIDC, Vatva - GPCB",Gujarat,Vatva,22.969611,72.6435,7,07-12-2026 20:00:00
+"Pimpleshwar Mandir, Kalyan - MPCB","Pimpleshwar Mandir, Kalyan - MPCB",Maharashtra,Kalyan,19.192056,72.9585188,7,07-12-2026 20:00:00
+"Plammoodu, Thiruvananthapuram - Kerala PCB","Plammoodu, Thiruvananthapuram - Kerala PCB",Kerala,Thiruvananthapuram,8.5149093,76.9435879,7,07-12-2026 20:00:00
+"Police Commissionerate, Jaipur - RSPCB","Police Commissionerate, Jaipur - RSPCB",Rajasthan,Jaipur,26.9164092,75.7994901,6,07-12-2026 20:00:00
+"Police Line, Saharsa - BSPCB","Police Line, Saharsa - BSPCB",Bihar,Saharsa,25.892357,86.590325,7,07-12-2026 20:00:00
+"Police Lines, Jind - HSPCB","Police Lines, Jind - HSPCB",Haryana,Jind,29.307814,76.337619,7,07-12-2026 20:00:00
+"Powai, Mumbai - MPCB","Powai, Mumbai - MPCB",Maharashtra,Mumbai,19.1375,72.915056,7,07-12-2026 20:00:00
+"Prabhat Colony, Jalgaon - MPCB","Prabhat Colony, Jalgaon - MPCB",Maharashtra,Jalgaon,21.001264,75.565602,7,07-12-2026 20:00:00
+"Pragati Nagar, Pratapgarh - RSPCB","Pragati Nagar, Pratapgarh - RSPCB",Rajasthan,Pratapgarh,24.041198,74.780702,7,07-12-2026 20:00:00
+"Prashant Garden, Khora - UPPCB","Prashant Garden, Khora - UPPCB",Uttar Pradesh,Khora,28.61119,77.34206,7,07-12-2026 20:00:00
+"Pratap Nagar, Bhilwara - RSPCB","Pratap Nagar, Bhilwara - RSPCB",Rajasthan,Bhilwara,25.339605,74.618883,7,07-12-2026 20:00:00
+"Priyambada Housing Estate, Haldia - WBPCB","Priyambada Housing Estate, Haldia - WBPCB",West Bengal,Haldia,22.06047,88.109737,7,07-12-2026 20:00:00
+"Punjab Agricultural University, Ludhiana - PPCB","Punjab Agricultural University, Ludhiana - PPCB",Punjab,Ludhiana,30.9028,75.8086,7,07-12-2026 20:00:00
+"Punjabi Bagh, Delhi - DPCC","Punjabi Bagh, Delhi - DPCC",Delhi,Delhi,28.674045,77.131023,7,07-12-2026 20:00:00
+"Pusa, Delhi - DPCC","Pusa, Delhi - DPCC",Delhi,Delhi,28.636818,77.173597,7,07-12-2026 20:00:00
+"Pusa, Delhi - IITM","Pusa, Delhi - IITM",Delhi,Delhi,28.63611,77.173332,7,07-12-2026 20:00:00
+"R K Puram, Delhi - DPCC","R K Puram, Delhi - DPCC",Delhi,Delhi,28.563262,77.186937,7,07-12-2026 20:00:00
+"RIICO Ind. Area III, Bhiwadi - RSPCB","RIICO Ind. Area III, Bhiwadi - RSPCB",Rajasthan,Bhiwadi,28.194909,76.862296,7,07-12-2026 20:00:00
+"RIICO Sitapura, Jaipur - RSPCB","RIICO Sitapura, Jaipur - RSPCB",Rajasthan,Jaipur,26.786682,75.827928,7,07-12-2026 20:00:00
+"RIMT University, Mandi Gobindgarh - PPCB","RIMT University, Mandi Gobindgarh - PPCB",Punjab,Mandi Gobindgarh,30.649961,76.331442,7,07-12-2026 20:00:00
+"RVCE-Mailasandra, Bengaluru - KSPCB","RVCE-Mailasandra, Bengaluru - KSPCB",Karnataka,Bengaluru,12.921418,77.502466,7,07-12-2026 20:00:00
+"Rabindra Bharati University, Kolkata - WBPCB","Rabindra Bharati University, Kolkata - WBPCB",West Bengal,Kolkata,22.627847,88.380669,7,07-12-2026 20:00:00
+"Rabindra Sarobar, Kolkata - WBPCB","Rabindra Sarobar, Kolkata - WBPCB",West Bengal,Kolkata,22.51106,88.35142,7,07-12-2026 20:00:00
+"Rachnakar Colony, Aurangabad - MPCB","Rachnakar Colony, Aurangabad - MPCB",Maharashtra,Aurangabad,19.863756,75.321188,7,07-12-2026 20:00:00
+"Radhakishan Pura, Sikar - RSPCB","Radhakishan Pura, Sikar - RSPCB",Rajasthan,Sikar,27.608912,75.153302,7,07-12-2026 20:00:00
+"Raghunathpali, Rourkela - OSPCB","Raghunathpali, Rourkela - OSPCB",Odisha,Rourkela,22.220833,84.809444,7,07-12-2026 20:00:00
+"Raikhad, Ahmedabad - IITM","Raikhad, Ahmedabad - IITM",Gujarat,Ahmedabad,23.020509,72.579261,7,07-12-2026 20:00:00
+"Railway Colony, Barmer - RSPCB","Railway Colony, Barmer - RSPCB",Rajasthan,Barmer,25.747299,71.393989,7,07-12-2026 20:00:00
+"Railway Colony, Guwahati - PCBA","Railway Colony, Guwahati - PCBA",Assam,Guwahati,26.181742,91.78063,7,07-12-2026 20:00:00
+"Railway Lines, Solapur - MPCB (Formerly know as Solapur, Solapur - MPCB)","Railway Lines, Solapur - MPCB (Formerly know as Solapur, Solapur - MPCB)",Maharashtra,Solapur,17.668924,75.901173,7,07-12-2026 20:00:00
+"Raja Ganj, Dholpur - RSPCB","Raja Ganj, Dholpur - RSPCB",Rajasthan,Dholpur,26.699557,77.898881,6,07-12-2026 20:00:00
+"Rajanpur, Gajraula - UPPCB","Rajanpur, Gajraula - UPPCB",Uttar Pradesh,Gajraula,28.829109,78.248796,7,07-12-2026 20:00:00
+"Rajbagh, Srinagar - JKPCC","Rajbagh, Srinagar - JKPCC",Jammu and Kashmir,Srinagar,34.066206,74.81982,7,07-12-2026 20:00:00
+"Rajbansi Nagar, Patna - BSPCB","Rajbansi Nagar, Patna - BSPCB",Bihar,Patna,25.599486,85.113666,7,07-12-2026 20:00:00
+"Rajendra Nagar North, Guntur - APPCB","Rajendra Nagar North, Guntur - APPCB",Andhra Pradesh,Guntur,16.316553,80.413302,7,07-12-2026 20:00:00
+"Rajendra Nagar, Bareilly - UPPCB","Rajendra Nagar, Bareilly - UPPCB",Uttar Pradesh,Bareilly,28.38910936,79.42963708,7,07-12-2026 20:00:00
+"Rajiv Gandhi Park, Vijayawada - APPCB","Rajiv Gandhi Park, Vijayawada - APPCB",Andhra Pradesh,Vijayawada,16.509717,80.612222,7,07-12-2026 20:00:00
+"Rajiv Nagar, Vijayawada - APPCB","Rajiv Nagar, Vijayawada - APPCB",Andhra Pradesh,Vijayawada,16.554731,80.64911,7,07-12-2026 20:00:00
+"Rajlaxmi Nagar, Jhalawar - RSPCB","Rajlaxmi Nagar, Jhalawar - RSPCB",Rajasthan,Jhalawar,24.588397,76.172782,6,07-12-2026 20:00:00
+"Rakhial, Ahmedabad - IITM","Rakhial, Ahmedabad - IITM",Gujarat,Ahmedabad,23.016834,72.625775,7,07-12-2026 20:00:00
+"Ram Nagar, Nagpur - MPCB","Ram Nagar, Nagpur - MPCB",Maharashtra,Nagpur,21.143383,79.048912,7,07-12-2026 20:00:00
+"Rama Rao Peta, Kakinada - APPCB","Rama Rao Peta, Kakinada - APPCB",Andhra Pradesh,Kakinada,16.962488,82.229513,7,07-12-2026 20:00:00
+"Ramachandrapuram, Hyderabad - TSPCB","Ramachandrapuram, Hyderabad - TSPCB",Telangana,Hyderabad,17.528544,78.286195,7,07-12-2026 20:00:00
+"Ramdaspeth, Akola - MPCB","Ramdaspeth, Akola - MPCB",Maharashtra,Akola,20.719516,77.000253,7,07-12-2026 20:00:00
+"Rampur, Korba - CECB","Rampur, Korba - CECB",Chhattisgarh,Korba,22.368195,82.746431,7,07-12-2026 20:00:00
+"Ramteerth Nagar, Belgaum - KSPCB","Ramteerth Nagar, Belgaum - KSPCB",Karnataka,Belgaum,15.888653,74.541751,7,07-12-2026 20:00:00
+"Ratandeep Housing Society, Solapur - MPCB","Ratandeep Housing Society, Solapur - MPCB",Maharashtra,Solapur,17.65439,75.90649,7,07-12-2026 20:00:00
+"Ratanpura, Rupnagar - Ambuja Cements","Ratanpura, Rupnagar - Ambuja Cements",Punjab,Rupnagar,31.0325454,76.5623046,7,07-12-2026 20:00:00
+"Rati Talai, Banswara - RSPCB","Rati Talai, Banswara - RSPCB",Rajasthan,Banswara,23.55519,74.44001,7,07-12-2026 20:00:00
+"Rauni, Greater Noida-UPPCB","Rauni, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,28.415872,77.616979,7,07-12-2026 20:00:00
+"Regional Park, Indore - IMC","Regional Park, Indore - IMC",Madhya Pradesh,Indore,22.678,75.8559,7,07-12-2026 20:00:00
+"Residency Area, Indore - IMC","Residency Area, Indore - IMC",Madhya Pradesh,Indore,22.7084,75.8815,7,07-12-2026 20:00:00
+"Revenue Colony-Shivajinagar, Pune - IITM","Revenue Colony-Shivajinagar, Pune - IITM",Maharashtra,Pune,18.530085,73.849598,7,07-12-2026 20:00:00
+"Rishi Nagar, Kaithal - HSPCB","Rishi Nagar, Kaithal - HSPCB",Haryana,Kaithal,29.8006,76.4155,7,07-12-2026 20:00:00
+"Rohini, Delhi - DPCC","Rohini, Delhi - DPCC",Delhi,Delhi,28.732528,77.11992,7,07-12-2026 20:00:00
+"Rohta, Agra - UPPCB","Rohta, Agra - UPPCB",Uttar Pradesh,Agra,27.106972,78.000111,7,07-12-2026 20:00:00
+"Royapuram, Chennai - TNPCB","Royapuram, Chennai - TNPCB",Tamil Nadu,Chennai,13.1036,80.2909,7,07-12-2026 20:00:00
+"SAC ISRO Bopal, Ahmedabad - IITM","SAC ISRO Bopal, Ahmedabad - IITM",Gujarat,Ahmedabad,23.041137,72.456691,7,07-12-2026 20:00:00
+"SAC ISRO Satellite, Ahmedabad - IITM","SAC ISRO Satellite, Ahmedabad - IITM",Gujarat,Ahmedabad,23.023389,72.515201,7,07-12-2026 20:00:00
+"SDM Office_Khagra, Kishanganj - BSPCB","SDM Office_Khagra, Kishanganj - BSPCB",Bihar,Kishanganj,26.0881305,87.93840336,7,07-12-2026 20:00:00
+"SFTI Kusdihra, Gaya - BSPCB","SFTI Kusdihra, Gaya - BSPCB",Bihar,Gaya,24.762518,84.982348,7,07-12-2026 20:00:00
+"SIDCO Kurichi, Coimbatore - TNPCB","SIDCO Kurichi, Coimbatore - TNPCB",Tamil Nadu,Coimbatore,10.942451,76.978996,7,07-12-2026 20:00:00
+"SIPCOT Industrial Park, Perundurai - TNPCB","SIPCOT Industrial Park, Perundurai - TNPCB",Tamil Nadu,Perundurai,11.258242,77.552761,7,07-12-2026 20:00:00
+"SRM University, Modinagar - UPPCB","SRM University, Modinagar - UPPCB",Uttar Pradesh,Modinagar,28.798171,77.540243,7,07-12-2026 20:00:00
+"SVPI Airport Hansol, Ahmedabad - IITM","SVPI Airport Hansol, Ahmedabad - IITM",Gujarat,Ahmedabad,23.076793,72.627874,7,07-12-2026 20:00:00
+"SVSPA Campus, Barrackpore - WBPCB","SVSPA Campus, Barrackpore - WBPCB",West Bengal,Barrackpore,22.7605581,88.3617589,7,07-12-2026 20:00:00
+"Sadanand Nagar, Mehsana - Nexteng Enviro","Sadanand Nagar, Mehsana - Nexteng Enviro",Gujarat,Mehsana,23.59315,72.372792,7,07-12-2026 20:00:00
+"Sadar Bazar, Jaisalmer - RSPCB","Sadar Bazar, Jaisalmer - RSPCB",Rajasthan,Jaisalmer,26.912329,70.909168,6,07-12-2026 20:00:00
+"Sahilara, Maihar - KJS Cements","Sahilara, Maihar - KJS Cements",Madhya Pradesh,Maihar,24.2613009,80.7231783,7,07-12-2026 20:00:00
+"Sahu Nagar, Sawai Madhopur - RSPCB","Sahu Nagar, Sawai Madhopur - RSPCB",Rajasthan,Sawai Madhopur,26.031443,76.359327,7,07-12-2026 20:00:00
+"Samanpura, Patna - BSPCB","Samanpura, Patna - BSPCB",Bihar,Patna,25.596727,85.085624,7,07-12-2026 20:00:00
+"Samrat Ashok Nagar, Gopalganj-BSPCB","Samrat Ashok Nagar, Gopalganj-BSPCB",Bihar,Gopalganj,26.4690863,84.4480745,7,07-12-2026 20:00:00
+"Samrat Ashok Udhyan, Jodhpur - RSPCB","Samrat Ashok Udhyan, Jodhpur - RSPCB",Rajasthan,Jodhpur,26.253384,72.976571,7,07-12-2026 20:00:00
+"Sanathnagar, Hyderabad - TSPCB","Sanathnagar, Hyderabad - TSPCB",Telangana,Hyderabad,17.4559458,78.4332152,7,07-12-2026 20:00:00
+"Sanjay Nagar, Ghaziabad - UPPCB","Sanjay Nagar, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,28.685382,77.453839,7,07-12-2026 20:00:00
+"Sanjay Palace, Agra - UPPCB","Sanjay Palace, Agra - UPPCB",Uttar Pradesh,Agra,27.19865833,78.00598056,7,07-12-2026 20:00:00
+"Sanpada, Navi Mumbai - MPCB","Sanpada, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,19.0575752,73.0151367,7,07-12-2026 20:00:00
+"Sardar Patel Inter College, Baghpat - UPPCB","Sardar Patel Inter College, Baghpat - UPPCB",Uttar Pradesh,Baghpat,28.964949,77.278761,7,07-12-2026 20:00:00
+"Sardar Patel Nagar, Dhanbad - JSPCB","Sardar Patel Nagar, Dhanbad - JSPCB",Jharkhand,Dhanbad,23.80569,86.44268,7,07-12-2026 20:00:00
+"Satyawati Vihar, Karauli - RSPCB","Satyawati Vihar, Karauli - RSPCB",Rajasthan,Karauli,26.506177,77.025989,7,07-12-2026 20:00:00
+"Savitribai Phule Pune University, Pune - MPCB","Savitribai Phule Pune University, Pune - MPCB",Maharashtra,Pune,18.547056,73.826908,7,07-12-2026 20:00:00
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM","Savta Mali Nagar, Pimpri-Chinchwad - IITM",Maharashtra,Pimpri-Chinchwad,18.614767,73.799516,7,07-12-2026 20:00:00
+"Sawe Wadi, Latur - MPCB","Sawe Wadi, Latur - MPCB",Maharashtra,Latur,18.39963,76.57452,7,07-12-2026 20:00:00
+"Science Center, Surat - SMC","Science Center, Surat - SMC",Gujarat,Surat,21.170046,72.795405,7,07-12-2026 20:00:00
+"Secretariat, Amaravati - APPCB","Secretariat, Amaravati - APPCB",Andhra Pradesh,Amaravati,16.5150833,80.5181667,7,07-12-2026 20:00:00
+"Sector 11, Faridabad - HSPCB","Sector 11, Faridabad - HSPCB",Haryana,Faridabad,28.376058,77.315741,7,07-12-2026 20:00:00
+"Sector 22, Chandigarh - CPCC","Sector 22, Chandigarh - CPCC",Chandigarh,Chandigarh,30.735567,76.775714,7,07-12-2026 20:00:00
+"Sector 30, Faridabad - HSPCB","Sector 30, Faridabad - HSPCB",Haryana,Faridabad,28.4417,77.3217,7,07-12-2026 20:00:00
+"Sector-1, Noida - UPPCB","Sector-1, Noida - UPPCB",Uttar Pradesh,Noida,28.5898,77.3101,7,07-12-2026 20:00:00
+"Sector-10, Gandhinagar - GPCB","Sector-10, Gandhinagar - GPCB",Gujarat,Gandhinagar,23.221714,72.654328,7,07-12-2026 20:00:00
+"Sector-110, Noida-UPPCB","Sector-110, Noida-UPPCB",Uttar Pradesh,Noida,28.538314,77.377366,7,07-12-2026 20:00:00
+"Sector-116, Noida - UPPCB","Sector-116, Noida - UPPCB",Uttar Pradesh,Noida,28.56923,77.393848,7,07-12-2026 20:00:00
+"Sector-12, Karnal - HSPCB","Sector-12, Karnal - HSPCB",Haryana,Karnal,29.6953,77.0027,7,07-12-2026 20:00:00
+"Sector-125, Noida - UPPCB","Sector-125, Noida - UPPCB",Uttar Pradesh,Noida,28.5447608,77.3231257,7,07-12-2026 20:00:00
+"Sector-143, Noida-UPPCB","Sector-143, Noida-UPPCB",Uttar Pradesh,Noida,28.505678,77.426785,7,07-12-2026 20:00:00
+"Sector-150, Noida-UPPCB","Sector-150, Noida-UPPCB",Uttar Pradesh,Noida,28.433336,77.479508,7,07-12-2026 20:00:00
+"Sector-18, Panipat - HSPCB","Sector-18, Panipat - HSPCB",Haryana,Panipat,29.432304,76.972765,7,07-12-2026 20:00:00
+"Sector-2 IMT, Manesar - HSPCB","Sector-2 IMT, Manesar - HSPCB",Haryana,Manesar,28.360699,76.93609,7,07-12-2026 20:00:00
+"Sector-2 Industrial Area, Pithampur - MPPCB","Sector-2 Industrial Area, Pithampur - MPPCB",Madhya Pradesh,Pithampur,22.624758,75.675238,7,07-12-2026 20:00:00
+"Sector-2 Murlipura, Jaipur - RSPCB","Sector-2 Murlipura, Jaipur - RSPCB",Rajasthan,Jaipur,26.960669,75.771817,7,07-12-2026 20:00:00
+"Sector-2, Rourkela - OSPCB","Sector-2, Rourkela - OSPCB",Odisha,Rourkela,22.245,84.88111111,7,07-12-2026 20:00:00
+"Sector-25, Chandigarh - CPCC","Sector-25, Chandigarh - CPCC",Chandigarh,Chandigarh,30.751462,76.762879,7,07-12-2026 20:00:00
+"Sector-2E Kalamboli, Navi Mumbai - MPCB","Sector-2E Kalamboli, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,19.02579,73.10297,7,07-12-2026 20:00:00
+"Sector-39, Noida-UPPCB","Sector-39, Noida-UPPCB",Uttar Pradesh,Noida,28.5721609,77.355669,7,07-12-2026 20:00:00
+"Sector-3B Avas Vikas Colony, Agra - UPPCB","Sector-3B Avas Vikas Colony, Agra - UPPCB",Uttar Pradesh,Agra,27.19412,77.96237,7,07-12-2026 20:00:00
+"Sector-4C Shatabdi Nagar, Meerut-UPPCB","Sector-4C Shatabdi Nagar, Meerut-UPPCB",Uttar Pradesh,Meerut,28.917088,77.664015,7,07-12-2026 20:00:00
+"Sector-51, Gurugram - HSPCB","Sector-51, Gurugram - HSPCB",Haryana,Gurugram,28.4227,77.0667,7,07-12-2026 20:00:00
+"Sector-6, Panchkula - HSPCB","Sector-6, Panchkula - HSPCB",Haryana,Panchkula,30.7057778,76.8531805555555,7,07-12-2026 20:00:00
+"Sector-62, Noida - IITM","Sector-62, Noida - IITM",Uttar Pradesh,Noida,28.625115,77.360097,7,07-12-2026 20:00:00
+"Sector-7, Kurukshetra - HSPCB","Sector-7, Kurukshetra - HSPCB",Haryana,Kurukshetra,29.966942,76.875879,7,07-12-2026 20:00:00
+"Sector-D Industrial Area, Mandideep - MPPCB","Sector-D Industrial Area, Mandideep - MPPCB",Madhya Pradesh,Mandideep,23.10844,77.511428,7,07-12-2026 20:00:00
+"Semmandalam, Cuddalore - TNPCB","Semmandalam, Cuddalore - TNPCB",Tamil Nadu,Cuddalore,11.7637683,79.7499835,7,07-12-2026 20:00:00
+"Sewri, Mumbai - BMC","Sewri, Mumbai - BMC",Maharashtra,Mumbai,19.000084,72.85673,7,07-12-2026 20:00:00
+"Shadipur, Delhi - CPCB","Shadipur, Delhi - CPCB",Delhi,Delhi,28.6514781,77.1473105,7,07-12-2026 20:00:00
+"Shahjahan Garden, Agra - UPPCB","Shahjahan Garden, Agra - UPPCB",Uttar Pradesh,Agra,27.169338,78.03582,7,07-12-2026 20:00:00
+"Shasthri Nagar, Ratlam - IPCA Lab","Shasthri Nagar, Ratlam - IPCA Lab",Madhya Pradesh,Ratlam,23.331731,75.045981,7,07-12-2026 20:00:00
+"Shastri Nagar, Chittorgarh - RSPCB","Shastri Nagar, Chittorgarh - RSPCB",Rajasthan,Chittorgarh,24.892047,74.623527,7,07-12-2026 20:00:00
+"Shastri Nagar, Jaipur - RSPCB","Shastri Nagar, Jaipur - RSPCB",Rajasthan,Jaipur,26.9502929,75.730943,6,07-12-2026 20:00:00
+"Shastri Nagar, Narnaul - HSPCB","Shastri Nagar, Narnaul - HSPCB",Haryana,Narnaul,28.060249,76.113115,7,07-12-2026 20:00:00
+"Shastri Nagar, Tonk - RSPCB","Shastri Nagar, Tonk - RSPCB",Rajasthan,Tonk,26.159933,75.780517,7,07-12-2026 20:00:00
+"Shastripuram, Agra - UPPCB","Shastripuram, Agra - UPPCB",Uttar Pradesh,Agra,27.19862,77.92066,7,07-12-2026 20:00:00
+"Shiv Nadar University, Greater Noida-UPPCB","Shiv Nadar University, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,28.524866,77.576516,7,07-12-2026 20:00:00
+"Shivaji Nagar, Jhansi - UPPCB","Shivaji Nagar, Jhansi - UPPCB",Uttar Pradesh,Jhansi,25.4547,78.6039,7,07-12-2026 20:00:00
+"Shivaji Nagar, Mumbai - BMC","Shivaji Nagar, Mumbai - BMC",Maharashtra,Mumbai,19.060498,72.923356,7,07-12-2026 20:00:00
+"Shivaji Nagar, Rishikesh - UKPCB","Shivaji Nagar, Rishikesh - UKPCB",Uttarakhand,Rishikesh,30.075911,78.2859547,7,07-12-2026 20:00:00
+"Shivaji University, Kolhapur - MPCB","Shivaji University, Kolhapur - MPCB",Maharashtra,Kolhapur,16.6870449,74.2505872,7,07-12-2026 20:00:00
+"Shivapura_Peenya, Bengaluru - KSPCB","Shivapura_Peenya, Bengaluru - KSPCB",Karnataka,Bengaluru,13.0246342,77.5080115,7,07-12-2026 20:00:00
+"Shivneri Colony, Amravati - MPCB","Shivneri Colony, Amravati - MPCB",Maharashtra,Amravati,20.9402359,77.7895248,7,07-12-2026 20:00:00
+"Shri Shivaji Science College, Amravati - MPCB","Shri Shivaji Science College, Amravati - MPCB",Maharashtra,Amravati,20.939198,77.765701,7,07-12-2026 20:00:00
+"Shrinath Puram, Kota - RSPCB","Shrinath Puram, Kota - RSPCB",Rajasthan,Kota,25.14389,75.821256,7,07-12-2026 20:00:00
+"Shrivastav Colony, Damoh - MPPCB","Shrivastav Colony, Damoh - MPPCB",Madhya Pradesh,Damoh,23.81748678,79.446246,7,07-12-2026 20:00:00
+"Shyam Nagar, Palwal - HSPCB","Shyam Nagar, Palwal - HSPCB",Haryana,Palwal,28.1485564,77.3320667,7,07-12-2026 20:00:00
+"Shyopura, Deeg-RSPCB","Shyopura, Deeg-RSPCB",Rajasthan,Deeg,27.46701,77.30081,7,07-12-2026 20:00:00
+"Siddharth Nagar-Worli, Mumbai - IITM","Siddharth Nagar-Worli, Mumbai - IITM",Maharashtra,Mumbai,19.000083,72.813993,7,07-12-2026 20:00:00
+"Sidhi Vinayak Nagar, Ulhasnagar - MPCB","Sidhi Vinayak Nagar, Ulhasnagar - MPCB",Maharashtra,Ulhasnagar,19.235581,73.159121,7,07-12-2026 20:00:00
+"Sikulpuikawn, Aizawl - Mizoram PCB","Sikulpuikawn, Aizawl - Mizoram PCB",Mizoram,Aizawl,23.7176342,92.7192841,7,07-12-2026 20:00:00
+"Silk Board, Bengaluru - KSPCB","Silk Board, Bengaluru - KSPCB",Karnataka,Bengaluru,12.917348,77.622813,7,07-12-2026 20:00:00
+"Siltara Phase-II, Raipur - CECB","Siltara Phase-II, Raipur - CECB",Chhattisgarh,Raipur,21.371751,81.664929,7,07-12-2026 20:00:00
+"Sinchan Bhavan, Kolhapur - MPCB","Sinchan Bhavan, Kolhapur - MPCB",Maharashtra,Kolhapur,16.7143745,74.2426398,7,07-12-2026 20:00:00
+"Sion, Mumbai - MPCB","Sion, Mumbai - MPCB",Maharashtra,Mumbai,19.047,72.8746,7,07-12-2026 20:00:00
+"Sirifort, Delhi - CPCB","Sirifort, Delhi - CPCB",Delhi,Delhi,28.5504249,77.2159377,7,07-12-2026 20:00:00
+"Sita Rama Nagar, Kurnool - APPCB","Sita Rama Nagar, Kurnool - APPCB",Andhra Pradesh,Kurnool,15.83411,78.028546,7,07-12-2026 20:00:00
+"Skara Yokma, Leh - LPCC","Skara Yokma, Leh - LPCC",Ladakh,Leh,34.147096,77.55709,7,07-12-2026 20:00:00
+"Sneh Nagar, Nanded - MPCB","Sneh Nagar, Nanded - MPCB",Maharashtra,Nanded,19.173852,77.296291,7,07-12-2026 20:00:00
+"Somajiguda, Hyderabad - TSPCB","Somajiguda, Hyderabad - TSPCB",Telangana,Hyderabad,17.417094,78.457437,7,07-12-2026 20:00:00
+"Sonia Vihar, Delhi - DPCC","Sonia Vihar, Delhi - DPCC",Delhi,Delhi,28.710508,77.249485,7,07-12-2026 20:00:00
+"Sri Aurobindo Marg, Delhi - DPCC","Sri Aurobindo Marg, Delhi - DPCC",Delhi,Delhi,28.531346,77.190156,7,07-12-2026 20:00:00
+"Srinivas Nagar Colony, Machilipatnam - APPCB","Srinivas Nagar Colony, Machilipatnam - APPCB",Andhra Pradesh,Machilipatnam,16.186555,81.13219,7,07-12-2026 20:00:00
+"Stuart Hill, Madikeri - KSPCB","Stuart Hill, Madikeri - KSPCB",Karnataka,Madikeri,12.415911,75.73505,7,07-12-2026 20:00:00
+"Subash Chowk, Churu - RSPCB","Subash Chowk, Churu - RSPCB",Rajasthan,Churu,28.296139,74.961696,7,07-12-2026 20:00:00
+"Suhagi, Jabalpur - JMC","Suhagi, Jabalpur - JMC",Madhya Pradesh,Jabalpur,23.218135,79.95777,7,07-12-2026 20:00:00
+"Suryakiran Bhawan NCL, Singrauli - MPPCB","Suryakiran Bhawan NCL, Singrauli - MPPCB",Madhya Pradesh,Singrauli,24.10897,82.64558,7,07-12-2026 20:00:00
+"T T Nagar, Bhopal - MPPCB","T T Nagar, Bhopal - MPPCB",Madhya Pradesh,Bhopal,23.233584,77.400574,7,07-12-2026 20:00:00
+"Talkatora District Industries Center, Lucknow - CPCB","Talkatora District Industries Center, Lucknow - CPCB",Uttar Pradesh,Lucknow,26.83399722,80.8917361,7,07-12-2026 20:00:00
+"Talkatora Garden, Delhi - DPCC","Talkatora Garden, Delhi - DPCC",Delhi,Delhi,28.62181,77.1944633,7,07-12-2026 20:00:00
+"Tamaka Ind. Area, Kolar - KSPCB","Tamaka Ind. Area, Kolar - KSPCB",Karnataka,Kolar,13.1276288,78.1570122,7,07-12-2026 20:00:00
+"Tarakpur, Ahmednagar - MPCB","Tarakpur, Ahmednagar - MPCB",Maharashtra,Ahmednagar,19.10122,74.73339,7,07-12-2026 20:00:00
+"Tarapur, Silchar - PCBA","Tarapur, Silchar - PCBA",Assam,Silchar,24.82827,92.79525,7,07-12-2026 20:00:00
+"Tata Stadium, Jorapokhar - JSPCB","Tata Stadium, Jorapokhar - JSPCB",Jharkhand,Jorapokhar,23.707909,86.41467,7,07-12-2026 20:00:00
+"Tata Township, Bileipada - OSPCB","Tata Township, Bileipada - OSPCB",Odisha,Bileipada,22.06156703,85.47409613,7,07-12-2026 20:00:00
+"Teri Gram, Gurugram - HSPCB","Teri Gram, Gurugram - HSPCB",Haryana,Gurugram,28.4275,77.1465,7,07-12-2026 20:00:00
+"Thavakkara, Kannur - Kerala PCB","Thavakkara, Kannur - Kerala PCB",Kerala,Kannur,11.875,75.3732,7,07-12-2026 20:00:00
+"Thergaon, Pimpri Chinchwad - MPCB","Thergaon, Pimpri Chinchwad - MPCB",Maharashtra,Pimpri-Chinchwad,18.616318,73.765797,7,07-12-2026 20:00:00
+"Thimmalapura, Tumakuru - KSPCB","Thimmalapura, Tumakuru - KSPCB",Karnataka,Tumakuru,13.377516,77.099072,7,07-12-2026 20:00:00
+"Tikri Kalan, Delhi-DPCC","Tikri Kalan, Delhi-DPCC",Delhi,Delhi,28.67518,76.980506,7,07-12-2026 20:00:00
+"Tilak Nagar, Kalyan-MPCB","Tilak Nagar, Kalyan-MPCB",Maharashtra,Kalyan,19.247433,73.120761,7,07-12-2026 20:00:00
+"Toll Gate, Tirumala - APPCB","Toll Gate, Tirumala - APPCB",Andhra Pradesh,Tirumala,13.67,79.35,7,07-12-2026 20:00:00
+"Tondare-Taloja, Navi Mumbai - MPCB","Tondare-Taloja, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,19.063,73.1209,7,07-12-2026 20:00:00
+"Town Hall - Lal Bagh, Darbhanga - BSPCB","Town Hall - Lal Bagh, Darbhanga - BSPCB",Bihar,Darbhanga,26.112777,85.902825,7,07-12-2026 20:00:00
+"Town Hall, Munger - BSPCB","Town Hall, Munger - BSPCB",Bihar,Munger,25.376776,86.471523,7,07-12-2026 20:00:00
+"Transport Nagar, Moradabad - UPPCB","Transport Nagar, Moradabad - UPPCB",Uttar Pradesh,Moradabad,28.802625,78.753728,7,07-12-2026 20:00:00
+"Transport Nagar-Nigdi, Pimpri-Chinchwad - IITM","Transport Nagar-Nigdi, Pimpri-Chinchwad - IITM",Maharashtra,Pimpri-Chinchwad,18.664282,73.763966,7,07-12-2026 20:00:00
+"Trivenidevi Bhalotia College, Asansol - WBPCB","Trivenidevi Bhalotia College, Asansol - WBPCB",West Bengal,Asansol,23.616515,87.119133,7,07-12-2026 20:00:00
+"Udyogamandal, Eloor - Kerala PCB","Udyogamandal, Eloor - Kerala PCB",Kerala,Eloor,10.073232,76.302765,7,07-12-2026 20:00:00
+"Upvan Fort, Thane - MPCB","Upvan Fort, Thane - MPCB",Maharashtra,Thane,19.222279,72.957979,7,07-12-2026 20:00:00
+"Urban Estate-II, Hisar - HSPCB","Urban Estate-II, Hisar - HSPCB",Haryana,Hisar,29.14056,75.744941,7,07-12-2026 20:00:00
+"Urban, Chamarajanagar - KSPCB","Urban, Chamarajanagar - KSPCB",Karnataka,Chamarajanagar,11.55358,76.55521,7,07-12-2026 20:00:00
+"Urja Nagar, Korba - CECB","Urja Nagar, Korba - CECB",Chhattisgarh,Korba,22.348441,82.549611,7,07-12-2026 20:00:00
+"Uttam Nagar, Delhi-DPCC","Uttam Nagar, Delhi-DPCC",Delhi,Delhi,28.6375265,77.0571176,7,07-12-2026 20:00:00
+"Vaikuntapuram, Tirupati - APPCB","Vaikuntapuram, Tirupati - APPCB",Andhra Pradesh,Tirupati,13.615387,79.40923,7,07-12-2026 20:00:00
+"Vasundhara Enclave, Delhi - DPCC","Vasundhara Enclave, Delhi - DPCC",Delhi,Delhi,28.603699,77.321644,7,07-12-2026 20:00:00
+"Vasundhara Nagar_UIT, Bhiwadi - RSPCB","Vasundhara Nagar_UIT, Bhiwadi - RSPCB",Rajasthan,Bhiwadi,28.207266,76.829265,7,07-12-2026 20:00:00
+"Vasundhara, Ghaziabad - UPPCB","Vasundhara, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,28.6603346,77.3572563,7,07-12-2026 20:00:00
+"Ved Vihar-Loni, Ghaziabad - UPPCB","Ved Vihar-Loni, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,28.739153,77.273668,7,07-12-2026 20:00:00
+"Vedhaynath Colony, Sirohi - RSPCB","Vedhaynath Colony, Sirohi - RSPCB",Rajasthan,Sirohi,24.885261,72.857549,7,07-12-2026 20:00:00
+"Velachery Res. Area, Chennai - CPCB","Velachery Res. Area, Chennai - CPCB",Tamil Nadu,Chennai,13.0052189,80.2398125,7,07-12-2026 20:00:00
+"Vibhab Nagar, Firozabad - UPPCB","Vibhab Nagar, Firozabad - UPPCB",Uttar Pradesh,Firozabad,27.1594,78.3953,7,07-12-2026 20:00:00
+"Victoria, Kolkata - WBPCB","Victoria, Kolkata - WBPCB",West Bengal,Kolkata,22.5448082,88.3403691,7,07-12-2026 20:00:00
+"Vidayagiri, Bagalkot - KSPCB","Vidayagiri, Bagalkot - KSPCB",Karnataka,Bagalkot,16.172806,75.659694,7,07-12-2026 20:00:00
+"Vidhyanagar, Bhavnagar - Nexteng Enviro","Vidhyanagar, Bhavnagar - Nexteng Enviro",Gujarat,Bhavnagar,21.755417,72.139056,7,07-12-2026 20:00:00
+"Vigyan Nagar, Alwar - RSPCB","Vigyan Nagar, Alwar - RSPCB",Rajasthan,Alwar,27.598796,76.63861,7,07-12-2026 20:00:00
+"Vijay Nagar, Ramanagara - KSPCB","Vijay Nagar, Ramanagara - KSPCB",Karnataka,Ramanagara,12.733409,77.298051,7,07-12-2026 20:00:00
+"Vijay Nagar, Sangli - MPCB","Vijay Nagar, Sangli - MPCB",Maharashtra,Sangli,16.5038,74.3623,7,07-12-2026 20:00:00
+"Vikas Sadan, Gurugram - HSPCB","Vikas Sadan, Gurugram - HSPCB",Haryana,Gurugram,28.4501238,77.0263051,7,07-12-2026 20:00:00
+"Vinoba Nagara, Shivamogga - KSPCB","Vinoba Nagara, Shivamogga - KSPCB",Karnataka,Shivamogga,13.94,75.555917,7,07-12-2026 20:00:00
+"Vithalwadi, Ulhasnagar - MPCB","Vithalwadi, Ulhasnagar - MPCB",Maharashtra,Ulhasnagar,19.2307571,73.155192,7,07-12-2026 20:00:00
+"Vivek Vihar, Delhi - DPCC","Vivek Vihar, Delhi - DPCC",Delhi,Delhi,28.672342,77.31526,7,07-12-2026 20:00:00
+"Ward-32 Bapupara, Siliguri - WBPCB","Ward-32 Bapupara, Siliguri - WBPCB",West Bengal,Siliguri,26.6879226,88.4152495,7,07-12-2026 20:00:00
+"Wave City, Ghaziabad - UPPCB","Wave City, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,28.646675,77.489049,7,07-12-2026 20:00:00
+"Wazirpur, Delhi - DPCC","Wazirpur, Delhi - DPCC",Delhi,Delhi,28.699793,77.165453,7,07-12-2026 20:00:00
+"Womens College_City Center, Durgapur - WBPCB","Womens College_City Center, Durgapur - WBPCB",West Bengal,Durgapur,23.549395,87.300496,7,07-12-2026 20:00:00
+"Worli, Mumbai - MPCB","Worli, Mumbai - MPCB",Maharashtra,Mumbai,18.9936162,72.8128113,7,07-12-2026 20:00:00
+"Yamunapuram, Bulandshahr - UPPCB","Yamunapuram, Bulandshahr - UPPCB",Uttar Pradesh,Bulandshahr,28.406963,77.849831,7,07-12-2026 20:00:00
+"Yerramukkapalli, Kadapa - APPCB","Yerramukkapalli, Kadapa - APPCB",Andhra Pradesh,Kadapa,14.465052,78.824187,7,07-12-2026 20:00:00
+"Zero Point GICI, Gangtok - SSPCB","Zero Point GICI, Gangtok - SSPCB",Sikkim,Gangtok,27.33853,88.614099,7,07-12-2026 20:00:00
+"Zoo Park, Hyderabad - TSPCB","Zoo Park, Hyderabad - TSPCB",Telangana,Hyderabad,17.349694,78.451437,7,07-12-2026 20:00:00

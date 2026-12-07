@@ -1,0 +1,582 @@
+station,state,city,n_pollutants,has_pm25_or_pm10,meets_pollutant_minimum,aqi_data_sufficient,overall_aqi
+"15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB",Meghalaya,Byrnihat,5,True,True,False,135.32
+"32Bungalows, Bhilai - CECB",Chhattisgarh,Bhilai,7,True,True,False,86.93
+"AIIMS, Raipur - CECB",Chhattisgarh,Raipur,7,True,True,False,51.98
+"ATP Colony, Anpara - UPPCB",Uttar Pradesh,Anpara,7,True,True,False,406.94
+"Adarsh Nagar, Jaipur - RSPCB",Rajasthan,Jaipur,7,True,True,False,207.6
+"Airport Area, Indore - IMC",Madhya Pradesh,Indore,5,False,False,False,
+"Alipur, Delhi - DPCC",Delhi,Delhi,7,True,True,False,253.8
+"Ambazari, Nagpur - MPCB",Maharashtra,Nagpur,7,True,True,False,335.27
+"Ambedkar Nagar, Nellore - APPCB",Andhra Pradesh,Nellore,7,True,True,False,114.2
+"Amity University, Panchgaon - IITM",Haryana,Panchgaon,6,True,True,False,369.54
+"Anand Kala Kshetram, Rajamahendravaram - APPCB",Andhra Pradesh,Rajamahendravaram,2,False,False,False,
+"Anand Nagar, Raebareli - UPPCB",Uttar Pradesh,Raebareli,6,True,True,False,329.94
+"Anand Vihar, Delhi - DPCC",Delhi,Delhi,7,True,True,False,263.7
+"Anand Vihar, Hapur - UPPCB",Uttar Pradesh,Hapur,7,True,True,False,120.8
+"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",Tamil Nadu,Gummidipoondi,5,True,True,False,361.92
+"Ardhali Bazar, Varanasi - UPPCB",Uttar Pradesh,Varanasi,6,True,True,False,276.9
+"Arumbakkam, Chennai - TNPCB",Tamil Nadu,Chennai,5,True,True,False,280.2
+"Arya Nagar, Bahadurgarh - HSPCB",Haryana,Bahadurgarh,7,True,True,False,323.85
+"Asansol Court Area, Asansol - WBPCB",West Bengal,Asansol,7,True,True,False,341.36
+"Ashok Nagar, Udaipur - RSPCB",Rajasthan,Udaipur,4,True,True,False,311.66
+"Ashok Vihar, Delhi - DPCC",Delhi,Delhi,7,True,True,False,276.9
+"Ashta Vinayak Nagar, Hingoli - MPCB",Maharashtra,Hingoli,7,True,True,False,118.47
+"Aya Nagar, Delhi - IITM",Delhi,Delhi,5,True,True,False,363.45
+"B R Ambedkar University, Lucknow - UPPCB",Uttar Pradesh,Lucknow,7,True,True,False,98.37
+"BTM Layout, Bengaluru - CPCB",Karnataka,Bengaluru,6,True,True,False,120.8
+"Badarpur, Delhi-DPCC",Delhi,Delhi,7,True,True,False,313.18
+"Ballygunge, Kolkata - WBPCB",West Bengal,Kolkata,7,True,True,False,260.4
+"Bamboliya, Baran - RSPCB",Rajasthan,Baran,7,True,True,False,167.0
+"Bandhavgar Colony, Satna - Birla Cement",Madhya Pradesh,Satna,2,False,False,False,
+"Bandra Kurla Complex, Mumbai - IITM",Maharashtra,Mumbai,7,True,True,False,353.55
+"Bandra Kurla Complex, Mumbai - MPCB",Maharashtra,Mumbai,7,True,True,False,253.8
+"Bapuji Nagar, Bengaluru - KSPCB",Karnataka,Bengaluru,5,False,False,False,
+"Bapunagar, Vadodara - Nexteng Enviro",Gujarat,Vadodara,7,True,True,False,303.28
+"Bardowali, Agartala - Tripura SPCB",Tripura,Agartala,7,True,True,False,276.9
+"Barsua Iron Ore Mines, Tensa - OSPCB",Odisha,Tensa,7,True,True,False,180.2
+"Bata Chowk, Nalbari - PCBA",Assam,Nalbari,7,True,True,False,328.42
+"Bawana, Delhi - DPCC",Delhi,Delhi,7,True,True,False,307.09
+"Behror Mobile Van, Neemrana - RSPCB",Rajasthan,Neemrana,7,True,True,False,300.0
+"Belur Math, Howrah - WBPCB",West Bengal,Howrah,7,True,True,False,393.15
+"Bhatagaon New ISBT, Raipur - CECB",Chhattisgarh,Raipur,7,True,True,False,81.38
+"Bhayandar East, Mira-Bhayandar-MPCB",Maharashtra,Mira-Bhayandar,7,True,True,False,250.5
+"Bhayandar West, Mira-Bhayandar - MPCB",Maharashtra,Mira-Bhayandar,7,True,True,False,224.1
+"Bhelupur, Varanasi - UPPCB",Uttar Pradesh,Varanasi,7,True,True,False,112.88
+"Bhoiwada, Dungarpur - RSPCB",Rajasthan,Dungarpur,7,True,True,False,104.3
+"Bhoop Narayan Singh Colony, Madhubani - BSPCB",Bihar,Madhubani,5,False,False,False,
+"Bhopal Chauraha, Dewas - MPPCB",Madhya Pradesh,Dewas,7,True,True,False,240.6
+"Bhosari, Pimpri-Chinchwad - IITM",Maharashtra,Pimpri-Chinchwad,5,True,True,False,371.82
+"Bhumkar Nagar, Pimpri-Chinchwad - IITM",Maharashtra,Pimpri-Chinchwad,5,True,True,False,358.12
+"Bidhannagar, Kolkata - WBPCB",West Bengal,Kolkata,7,True,True,False,270.3
+"Bir, Beed - MPCB",Maharashtra,Beed,7,True,True,False,120.8
+"Bolinj, Vasai-Virar - MPCB",Maharashtra,Vasai-Virar,7,True,True,False,100.0
+"Bollaram Industrial Area, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,93.47
+"Borivali East, Mumbai - IITM",Maharashtra,Mumbai,6,True,True,False,227.4
+"Borivali East, Mumbai - MPCB",Maharashtra,Mumbai,6,True,True,False,107.6
+"Botanical Garden, Howrah - WBPCB",West Bengal,Howrah,7,True,True,False,296.7
+"Brahmagiri, Udupi - KSPCB",Karnataka,Udupi,7,True,True,False,68.97
+"Buddha Colony, Muzaffarpur - BSPCB",Bihar,Muzaffarpur,7,True,True,False,316.99
+"Buddhi Vihar, Moradabad - UPPCB",Uttar Pradesh,Moradabad,7,True,True,False,93.47
+"Budhana Mod Khanjahanpur, Muzaffarnagar-UPPCB",Uttar Pradesh,Muzaffarnagar,6,True,True,False,86.93
+"Burari Crossing, Delhi - IITM",Delhi,Delhi,5,True,True,False,316.23
+"Burari, Delhi-DPCC",Delhi,Delhi,7,True,True,False,193.4
+"Byculla, Mumbai - BMC",Maharashtra,Mumbai,7,True,True,False,309.38
+"CBD Belapur, Belapur - MPCB",Maharashtra,Belapur,7,True,True,False,227.4
+"CDA Area, Cuttack - OSPCB",Odisha,Cuttack,7,True,True,False,150.5
+"CRRI Mathura Road, Delhi - IITM",Delhi,Delhi,5,True,True,False,337.55
+"Cantonment Area, Delhi - DPCC",Delhi,Delhi,7,True,True,False,323.85
+"Central Academy for SFS, Byrnihat - PCBA",Assam,Byrnihat,7,True,True,False,400.0
+"Central University, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,96.73
+"Chakala-Andheri East, Mumbai - IITM",Maharashtra,Mumbai,7,True,True,False,316.23
+"Chandkheda, Ahmedabad - IITM",Gujarat,Ahmedabad,7,True,True,False,143.9
+"Chandni Chowk, Delhi - IITM",Delhi,Delhi,7,True,True,False,330.7
+"Charitra Van, Buxar - BSPCB",Bihar,Buxar,7,True,True,False,309.38
+"Chauhan Colony, Chandrapur - MPCB",Maharashtra,Chandrapur,7,True,True,False,362.68
+"Chembur, Mumbai - MPCB",Maharashtra,Mumbai,7,True,True,False,127.4
+"Chendhare, Alibag-MPCB",Maharashtra,Alibaug,7,True,True,False,207.6
+"Chhatikara, Vrindavan - UPPCB",Uttar Pradesh,Vrindavan,7,True,True,False,183.5
+"Chhawla, Delhi-DPCC",Delhi,Delhi,7,True,True,False,307.85
+"Chhoti Gwaltoli, Indore - MPPCB",Madhya Pradesh,Indore,7,True,True,False,370.3
+"Chikkaballapur Rural, Chikkaballapur - KSPCB",Karnataka,Chikkaballapur,7,True,True,False,237.3
+"Chinchpada, Ambernath - MPCB",Maharashtra,Ambernath,7,True,True,False,104.3
+"Chitragupta Nagar, Siwan - BSPCB",Bihar,Siwan,2,False,False,False,
+"Christianpatty, Nagaon - PCBA",Assam,Nagaon,7,True,True,False,147.2
+"City Center, Gwalior - MPPCB",Madhya Pradesh,Gwalior,7,True,True,False,302.52
+"City Railway Station, Bengaluru - KSPCB",Karnataka,Bengaluru,3,True,True,False,97.06
+"Civil Line, Jalandhar - PPCB",Punjab,Jalandhar,7,True,True,False,307.09
+"Civil Lines,  Ajmer - RSPCB",Rajasthan,Ajmer,7,True,True,False,327.65
+"Civil Lines, Bareilly - UPPCB",Uttar Pradesh,Bareilly,7,True,True,False,82.03
+"Civil Lines, Sagar - MPPCB",Madhya Pradesh,Sagar,7,True,True,False,190.1
+"Colaba, Mumbai - MPCB",Maharashtra,Mumbai,5,True,True,False,157.1
+"Collector Office, Yadgir - KSPCB",Karnataka,Yadgir,7,True,True,False,170.3
+"Collectorate Building, Sheohar-BSPCB",Bihar,Sheohar,2,False,False,False,
+"Collectorate, Gaya - BSPCB",Bihar,Gaya,2,False,False,False,
+"Collectorate, Jodhpur - RSPCB",Rajasthan,Jodhpur,5,True,True,False,167.0
+"Commonwealth Sports Complex, Delhi - DPCC",Delhi,Delhi,7,True,True,False,314.71
+"Corporation Ground, Thrissur - Kerala PCB",Kerala,Thrissur,2,False,False,False,
+"D M Colony, Bihar Sharif - BSPCB",Bihar,Bihar Sharif,7,True,True,False,302.52
+"DFO Office Campus , Jamui - BSPCB",Bihar,Jamui,7,True,True,False,312.42
+"DM Office_Kachari Chowk, Bhagalpur - BSPCB",Bihar,Bhagalpur,7,True,True,False,301.76
+"DM Office_Kasipur, Samastipur - BSPCB",Bihar,Samastipur,7,True,True,False,140.6
+"DRM Office Danapur, Patna - BSPCB",Bihar,Patna,7,True,True,False,250.5
+"DTU, Delhi - CPCB",Delhi,Delhi,7,True,True,False,352.02
+"Dabuna, Nayagarh - OSPCB",Odisha,Nayagarh,7,True,True,False,319.28
+"Dada Peer, Sasaram - BSPCB",Bihar,Sasaram,4,False,False,False,
+"Dadupura, Fatehpur Sikri - UPPCB",Uttar Pradesh,Fatehpur Sikri,7,True,True,False,309.38
+"Dangi Tola, Rajgir - BSPCB",Bihar,Rajgir,7,True,True,False,267.0
+"Darshan Nagar, Chhapra - BSPCB",Bihar,Chhapra,2,False,False,False,
+"Dasna Dehat, Ghaziabad-UPPCB",Uttar Pradesh,Ghaziabad,4,True,True,False,290.1
+"Dasnagar, Howrah - WBPCB",West Bengal,Howrah,7,True,True,False,234.0
+"Deen Dayal Nagar, Gwalior - MPPCB",Madhya Pradesh,Gwalior,7,True,True,False,336.03
+"Deen Dayal Nagar, Sagar - MPPCB",Madhya Pradesh,Sagar,5,True,True,False,150.5
+"Deonar, Mumbai - IITM",Maharashtra,Mumbai,7,True,True,False,302.52
+"Deopur, Dhule - MPCB",Maharashtra,Dhule,2,False,False,False,
+"Devaraj Urs Badavane, Davanagere - KSPCB",Karnataka,Davanagere,2,False,False,False,
+"Dhankawadi, Pune - IITM",Maharashtra,Pune,4,True,True,False,303.28
+"Dhanmandi, Kota - RSPCB",Rajasthan,Kota,7,True,True,False,303.28
+"Dhoinda, Rajsamand - RSPCB",Rajasthan,Rajsamand,7,True,True,False,224.1
+"Digari Kalan, Jodhpur - RSPCB",Rajasthan,Jodhpur,5,True,True,False,380.96
+"District Court, Eluru - APPCB",Andhra Pradesh,Eluru,7,True,True,False,120.8
+"Divisional Forest Office, Rairangpur - OSPCB",Odisha,Rairangpur,7,True,True,False,193.4
+"Diwator Nagar, Koppal - KSPCB",Karnataka,Koppal,7,True,True,False,110.9
+"Dnyaneshwar Nagar, Solapur - MPCB",Maharashtra,Solapur,7,True,True,False,114.86
+"Doon University, Dehradun - UKPCB",Uttarakhand,Dehradun,6,True,True,False,153.8
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",Delhi,Delhi,7,True,True,False,315.47
+"Dumra, Sitamardhi - BSPCB",Bihar,Sitamarhi,7,True,True,False,348.98
+"Dwarka-Sector 8, Delhi - DPCC",Delhi,Delhi,7,True,True,False,319.28
+"ECIL Kapra, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,176.9
+"East Gandhi Maidan, Jehanabad-BSPCB",Bihar,Jehanabad,5,True,True,False,150.5
+"Eco Herbal Park, Moradabad - UPPCB",Uttar Pradesh,Moradabad,7,True,True,False,276.9
+"Employment Office, Moradabad - UPPCB",Uttar Pradesh,Moradabad,7,True,True,False,107.6
+"Evelyn Lodge, Asansol - WBPCB",West Bengal,Asansol,7,True,True,False,365.73
+"F-Block, Sirsa - HSPCB",Haryana,Sirsa,7,True,True,False,200.0
+"FTI Kidwai Nagar, Kanpur - UPPCB",Uttar Pradesh,Kanpur,7,True,True,False,150.5
+"Ferro Chrome Colony, Byasanagar - OSPCB",Odisha,Byasanagar,7,True,True,False,217.5
+"Fertilizer Township, Rourkela - OSPCB",Odisha,Rourkela,5,True,True,False,160.4
+"Forest Office , Kiul - BSPCB",Bihar,Kiul,6,True,True,False,143.9
+"Forest Office, Barbil - OSPCB",Odisha,Barbil,7,True,True,False,170.3
+"Forest Rest House, Manguraha - BSPCB",Bihar,Manguraha,7,True,True,False,224.1
+"Fort William, Kolkata - WBPCB",West Bengal,Kolkata,7,True,True,False,308.62
+"GIDC, Ankleshwar - GPCB",Gujarat,Ankleshwar,6,True,True,False,332.22
+"GIFT City, Gandhinagar - IITM",Gujarat,Gandhinagar,7,True,True,False,163.7
+"GM Office, Brajrajnagar - OSPCB",Odisha,Brajrajnagar,6,True,True,False,157.1
+"GVM Corporation, Visakhapatnam - APPCB",Andhra Pradesh,Visakhapatnam,7,True,True,False,358.12
+"Gandak Colony, Motihari - BSPCB",Bihar,Motihari,7,True,True,False,370.3
+"Gandhi Nagar, Jaipur-RSPCB",Rajasthan,Jaipur,6,True,True,False,150.5
+"Ganga Nagar, Meerut - UPPCB",Uttar Pradesh,Meerut,7,True,True,False,314.2
+"Gangapur Road, Nashik - MPCB",Maharashtra,Nashik,7,True,True,False,157.1
+"Gangineni Cheruvu, Chittoor - APPCB",Andhra Pradesh,Chittoor,7,True,True,False,134.0
+"Gaur Yamuna City, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,7,True,True,False,310.9
+"Gautam Buddha University, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,7,True,True,False,319.28
+"Gavalinagar, Pimpri Chinchwad - MPCB",Maharashtra,Pimpri-Chinchwad,7,True,True,False,276.9
+"General Hospital, Mandikhera(Nuh) - HSPCB",Haryana,Mandikhera,2,False,False,False,
+"Ghatkopar, Mumbai - BMC",Maharashtra,Mumbai,7,True,True,False,303.28
+"Ghodi Bachheda, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,7,True,True,False,237.3
+"Ghoga, Delhi-DPCC",Delhi,Delhi,7,True,True,False,250.5
+"Ghummanhera, Delhi-DPCC",Delhi,Delhi,7,True,True,False,348.22
+"Ghusuri, Howrah - WBPCB",West Bengal,Howrah,7,True,True,False,406.15
+"Girls College, Sivasagar - PCBA",Assam,Sivasagar,7,True,True,False,62.43
+"Gobind Pura, Yamuna Nagar - HSPCB",Haryana,Yamuna Nagar,7,True,True,False,83.67
+"Gokul Nagar, Bhiwandi - MPCB",Maharashtra,Bhiwandi,7,True,True,False,190.1
+"Golani Naka, Vasai-Virar - MPCB",Maharashtra,Vasai-Virar,6,True,True,False,114.2
+"Golden Temple, Amritsar - PPCB",Punjab,Amritsar,7,True,True,False,342.12
+"Gole Bazar, Katni - MPPCB",Madhya Pradesh,Katni,7,True,True,False,273.6
+"Gomti Nagar, Lucknow - UPPCB",Uttar Pradesh,Lucknow,6,True,True,False,150.5
+"Govindh Bhavan Colony, Jabalpur - JMC",Madhya Pradesh,Jabalpur,7,True,True,False,82.03
+"Govindpuram, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,5,False,False,False,
+"Govt ITI, Kotputli-RSPCB",Rajasthan,Kotputli,7,True,True,False,134.66
+"Govt. Girls Inter College, Kashipur - UKPCB",Uttarakhand,Kashipur,1,False,False,False,
+"Govt. High School Shikarpur, Patna - BSPCB",Bihar,Patna,7,True,True,False,150.5
+"Govt. Higher Secondary School, Milupara - CECB",Chhattisgarh,Milupara,7,True,True,False,82.03
+"Gulzarpet, Anantapur - APPCB",Andhra Pradesh,Anantapur,7,True,True,False,157.1
+"Gupteshwar, Jabalpur - JMC",Madhya Pradesh,Jabalpur,7,True,True,False,127.4
+"Gurdeo Nagar, Aurangabad - BSPCB",Bihar,Aurangabad,7,True,True,False,307.85
+"Gyaspur, Ahmedabad - IITM",Gujarat,Ahmedabad,7,True,True,False,167.0
+"H.B. Colony, Bhiwani - HSPCB",Haryana,Bhiwani,7,True,True,False,372.58
+"HB Colony, Vijayawada - APPCB",Andhra Pradesh,Vijayawada,7,True,True,False,157.1
+"HIMUDA Complex Phase-1, Baddi - HPPCB",Himachal Pradesh,Baddi,6,True,True,False,357.35
+"Hadapsar, Pune - IITM",Maharashtra,Pune,5,True,True,False,399.24
+"Hakimapada, Angul - OSPCB",Odisha,Angul,7,True,True,False,170.3
+"Hathkhoj, Bhilai - CECB",Chhattisgarh,Bhilai,7,True,True,False,114.2
+"Hebbal 1st Stage, Mysuru - KSPCB",Karnataka,Mysuru,7,True,True,False,257.1
+"Hebbal, Bengaluru - KSPCB",Karnataka,Bengaluru,5,True,True,False,147.2
+"Hirawadi, Nashik - MPCB",Maharashtra,Nashik,7,True,True,False,204.3
+"Housing Board, Hanumangarh - RSPCB",Rajasthan,Hanumangarh,6,True,True,False,120.14
+"Huda Sector, Fatehabad - HSPCB",Haryana,Fatehabad,5,False,False,False,
+"ICRISAT Patancheru, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,167.0
+"IDA Pashamylaram, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,98.37
+"IESD Banaras Hindu University, Varanasi - UPPCB",Uttar Pradesh,Varanasi,7,True,True,False,104.96
+"IGI Airport (T3), Delhi - IITM",Delhi,Delhi,5,True,True,False,257.1
+"IGNOU_Maidan Garhi, Delhi - DPCC",Delhi,Delhi,7,True,True,False,320.8
+"IGSC Planetarium Complex, Patna - BSPCB",Bihar,Patna,2,False,False,False,
+"IHBAS, Dilshad Garden, Delhi - CPCB",Delhi,Delhi,2,False,False,False,
+"IIPHG Lekawada, Gandhinagar - IITM",Gujarat,Gandhinagar,5,False,False,False,
+"IIT Delhi, Delhi - IITM",Delhi,Delhi,5,True,True,False,341.36
+"IITG, Guwahati - PCBA",Assam,Guwahati,6,True,True,False,43.75
+"IITH Kandi, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,70.6
+"IMD Lodhi Road, Delhi - IITM",Delhi,Delhi,5,True,True,False,319.28
+"ITO, Delhi - CPCB",Delhi,Delhi,5,False,False,False,
+"Idgah Hills, Bhopal - MPPCB",Madhya Pradesh,Bhopal,7,True,True,False,296.7
+"Indira Colony Vistar, Pali - RSPCB",Rajasthan,Pali,7,True,True,False,137.3
+"Indira Nagar, Raebareli - NTPC Unchahar",Uttar Pradesh,Raebareli,7,True,True,False,307.09
+"Indirapuram, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,7,True,True,False,150.5
+"Indra Nagar, Jhunjhunu - RSPCB",Rajasthan,Jhunjhunu,5,True,True,False,355.83
+"Industrial Area, Hajipur - BSPCB",Bihar,Hajipur,7,True,True,False,330.7
+"JN Stadium, Shillong - Meghalaya PCB",Meghalaya,Shillong,5,False,False,False,
+"JNU, Delhi - DPCC",Delhi,Delhi,7,True,True,False,307.85
+"Jadavpur, Kolkata - WBPCB",West Bengal,Kolkata,7,True,True,False,263.7
+"Jagamohanpur, Keonjhar - OSPCB",Odisha,Keonjhar,7,True,True,False,102.32
+"Jahangirpuri, Delhi - DPCC",Delhi,Delhi,7,True,True,False,316.23
+"Jai Bhim Nagar, Meerut - UPPCB",Uttar Pradesh,Meerut,7,True,True,False,73.54
+"Jakrama Nagar, Ongole - APPCB",Andhra Pradesh,Ongole,7,True,True,False,64.07
+"Jandaha Magrahi, Ramgarh-BSPCB",Bihar,Ramgarh,7,True,True,False,336.03
+"Jawahar Nagar, Puducherry - PPCC",Puducherry,Puducherry,7,True,True,False,237.3
+"Jawaharlal Nehru Stadium, Delhi - DPCC",Delhi,Delhi,7,True,True,False,316.23
+"Jayanagar 5th Block, Bengaluru - KSPCB",Karnataka,Bengaluru,7,True,True,False,317.75
+"Jhalamand, Jodhpur - RSPCB",Rajasthan,Jodhpur,7,True,True,False,353.55
+"Jharoda Kalan, Delhi-DPCC",Delhi,Delhi,7,True,True,False,420.4
+"Jhunsi, Prayagraj - UPPCB",Uttar Pradesh,Prayagraj,7,True,True,False,167.0
+"Jigar Colony, Moradabad - UPPCB",Uttar Pradesh,Moradabad,7,True,True,False,103.64
+"KHB Colony, Karwar - KSPCB",Karnataka,Karwar,4,True,True,False,143.9
+"Kalabhavan, Dharwad - KSPCB",Karnataka,Dharwad,2,False,False,False,
+"Kalal Majra, Khanna - PPCB",Punjab,Khanna,7,True,True,False,273.6
+"Kalidaspur, Balasore - OSPCB",Odisha,Balasore,7,True,True,False,286.8
+"Kalindi Kunj, Khurja - UPPCB",Uttar Pradesh,Khurja,7,True,True,False,270.3
+"Kalu Nagar, Dombivli - MPCB",Maharashtra,Dombivli,7,True,True,False,186.8
+"Kalyana Nagara, Chikkamagaluru - KSPCB",Karnataka,Chikkamagaluru,7,True,True,False,65.7
+"Kamalnath Nagar, Bettiah - BSPCB",Bihar,Bettiah,7,True,True,False,280.2
+"Kamble Tarf Birwadi, Mahad - MPCB",Maharashtra,Mahad,7,True,True,False,210.9
+"Kandivali West, Mumbai - BMC",Maharashtra,Mumbai,7,True,True,False,214.2
+"Karala, Delhi-DPCC",Delhi,Delhi,7,True,True,False,263.7
+"Kareemganj, Gaya - BSPCB",Bihar,Gaya,7,True,True,False,227.4
+"Kariavattom, Thiruvananthapuram - Kerala PCB",Kerala,Thiruvananthapuram,7,True,True,False,72.23
+"Karni Colony, Nagaur - RSPCB",Rajasthan,Nagaur,7,True,True,False,400.0
+"Kasarvadavali, Thane - MPCB",Maharashtra,Thane,7,True,True,False,280.2
+"Kashiram Nagar, Moradabad - UPPCB",Uttar Pradesh,Moradabad,7,True,True,False,80.4
+"Katargam, Surat - Nexteng Enviro",Gujarat,Surat,7,True,True,False,150.5
+"Katraj Dairy, Pune - MPCB",Maharashtra,Pune,7,True,True,False,176.9
+"Katrap, Badlapur - MPCB",Maharashtra,Badlapur,5,True,True,False,100.0
+"Kendriya Vidyalaya, Lucknow - CPCB",Uttar Pradesh,Lucknow,7,True,True,False,234.0
+"Khadakpada, Kalyan - MPCB",Maharashtra,Kalyan,5,True,True,False,167.0
+"Khaira, Boisar - MPCB",Maharashtra,Boisar,7,True,True,False,104.3
+"Kharahiya Basti, Araria - BSPCB",Bihar,Araria,7,True,True,False,425.55
+"Khatikan Mohalla, Dausa - RSPCB",Rajasthan,Dausa,7,True,True,False,312.42
+"Kherwadi_Bandra East, Mumbai - MPCB",Maharashtra,Mumbai,7,True,True,False,337.55
+"Khindipada-Bhandup West, Mumbai - IITM",Maharashtra,Mumbai,7,True,True,False,157.1
+"Khrew, Pampore - JKPCC",Jammu and Kashmir,Pampore,3,True,True,False,30.0
+"Khunmoh, Srinagar - JKPCC",Jammu and Kashmir,Srinagar,3,True,True,False,26.67
+"Knowledge Park - V, Greater Noida - UPPCB",Uttar Pradesh,Greater Noida,6,True,True,False,283.5
+"Knowledge Park-III, Greater Noida - UPPCB",Uttar Pradesh,Greater Noida,7,True,True,False,193.4
+"Kodungaiyur, Chennai - TNPCB",Tamil Nadu,Chennai,7,True,True,False,315.47
+"Kokapet, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,93.47
+"Kompally Municipal Office, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,72.23
+"Kopripada-Vashi, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,7,True,True,False,210.9
+"Koyana Nagar, Satara - MPCB",Maharashtra,Satara,7,True,True,False,240.6
+"Krishak Nagar, Raipur - CECB",Chhattisgarh,Raipur,2,False,False,False,
+"Krishna Nagar, Bharatpur - RSPCB",Rajasthan,Bharatpur,7,True,True,False,304.81
+"Kukrail Picnic Spot-1, Lucknow - UPPCB",Uttar Pradesh,Lucknow,7,True,True,False,70.6
+"Kurla, Mumbai - MPCB",Maharashtra,Mumbai,5,True,True,False,247.2
+"LGBI Airport, Guwahati - PCBA",Assam,Guwahati,7,True,True,False,130.7
+"Lalbagh, Lucknow - CPCB",Uttar Pradesh,Lucknow,7,True,True,False,371.06
+"Lingaraj Nagar, Hubballi - KSPCB",Karnataka,Hubballi,7,True,True,False,73.87
+"Lingraj Mandir, Bhubaneswar - OSPCB",Odisha,Bhubaneswar,7,True,True,False,260.4
+"Lodhi Road, Delhi - IITM",Delhi,Delhi,4,True,True,False,273.6
+"Lohiyanagar, Begusarai - BSPCB",Bihar,Begusarai,2,False,False,False,
+"Loni, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,7,True,True,False,224.1
+"Lumpyngngad, Shillong - Meghalaya PCB",Meghalaya,Shillong,7,True,True,False,296.7
+"MD University, Rohtak - HSPCB",Haryana,Rohtak,6,True,True,False,257.1
+"MIDC Ambad, Nashik - MPCB",Maharashtra,Nashik,7,True,True,False,286.8
+"MIDC Chilkalthana, Aurangabad - MPCB",Maharashtra,Aurangabad,7,True,True,False,153.8
+"MIDC Khutala, Chandrapur - MPCB",Maharashtra,Chandrapur,5,True,True,False,364.21
+"MIET College, Meerut - UPPCB",Uttar Pradesh,Meerut,7,True,True,False,283.5
+"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",Bihar,Muzaffarpur,7,True,True,False,196.7
+"MM Ground, Bikaner - RSPCB",Rajasthan,Bikaner,7,True,True,False,420.01
+"Madan Mohan Malaviya University of Technology, Gorakhpur - UPPCB",Uttar Pradesh,Gorakhpur,7,True,True,False,167.0
+"Maguda Nagar, Indore - IMC",Madhya Pradesh,Indore,6,True,True,False,296.7
+"Mahabir Colliery, Asansol - WBPCB",West Bengal,Asansol,7,True,True,False,399.24
+"Mahal, Nagpur - MPCB",Maharashtra,Nagpur,7,True,True,False,362.68
+"Mahape, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,6,True,True,False,116.84
+"Maharaj Bada, Gwalior - MPPCB",Madhya Pradesh,Gwalior,7,True,True,False,311.66
+"Mahashweta Nagar, Ujjain - MPPCB",Madhya Pradesh,Ujjain,7,True,True,False,391.62
+"Mahatma Basaveswar Colony, Kalaburgi - KSPCB",Karnataka,Kalaburagi,7,True,True,False,41.67
+"Mahesh Nagar, Malegaon - MPCB",Maharashtra,Malegaon,7,True,True,False,300.0
+"Mahishkapur Road_B-Zone, Durgapur - WBPCB",West Bengal,Durgapur,7,True,True,False,307.85
+"Maidan Garhi, Delhi-DPCC",Delhi,Delhi,7,True,True,False,312.42
+"Major Dhyan Chand National Stadium, Delhi - DPCC",Delhi,Delhi,7,True,True,False,260.4
+"Malad West, Mumbai - IITM",Maharashtra,Mumbai,2,False,False,False,
+"Maldahiya, Varanasi - UPPCB",Uttar Pradesh,Varanasi,7,True,True,False,180.2
+"Malkapuram, Visakhapatnam-Port Authority",Andhra Pradesh,Visakhapatnam,2,False,False,False,
+"Mallicktola, Banka-BSPCB",Bihar,Banka,7,True,True,False,368.02
+"Manali Village, Chennai - TNPCB",Tamil Nadu,Chennai,7,True,True,False,183.5
+"Manali, Chennai - CPCB",Tamil Nadu,Chennai,7,True,True,False,157.1
+"Mandir Marg, Delhi - DPCC",Delhi,Delhi,7,True,True,False,286.8
+"Mandor, Jodhpur - RSPCB",Rajasthan,Jodhpur,6,True,True,False,375.63
+"Mangala, Bilaspur - NTPC",Chhattisgarh,Bilaspur,5,True,True,False,88.57
+"Maninagar, Ahmedabad - GPCB",Gujarat,Ahmedabad,6,True,True,False,303.28
+"Manoharpur, Agra - UPPCB",Uttar Pradesh,Agra,7,True,True,False,267.0
+"Mansarovar Sector-12, Jaipur - RSPCB",Rajasthan,Jaipur,6,True,True,False,345.93
+"Marhatal, Jabalpur - MPPCB",Madhya Pradesh,Jabalpur,7,True,True,False,301.76
+"Mariam Nagar, Purnia - BSPCB",Bihar,Purnia,7,True,True,False,314.71
+"Masoom Colony, Parbhani - MPCB",Maharashtra,Parbhani,7,True,True,False,167.0
+"Mavdi, Rajkot - Nexteng Enviro",Gujarat,Rajkot,7,True,True,False,308.62
+"Mayaganj, Bhagalpur - BSPCB",Bihar,Bhagalpur,7,True,True,False,325.37
+"Mazgaon, Mumbai - IITM",Maharashtra,Mumbai,7,True,True,False,234.0
+"Meelavittan, Thoothukudi - TNPCB",Tamil Nadu,Thoothukudi,5,True,True,False,83.34
+"Meher Colony, Baripada - OSPCB",Odisha,Baripada,7,True,True,False,307.85
+"Mhada Colony, Pune - IITM",Maharashtra,Pune,5,True,True,False,313.18
+"Mindspace-Malad West, Mumbai - MPCB",Maharashtra,Mumbai,7,True,True,False,230.7
+"Mini Secretariat, Charkhi Dadri - HSPCB",Haryana,Charkhi Dadri,7,True,True,False,308.62
+"Mirchaibari, Katihar - BSPCB",Bihar,Katihar,7,True,True,False,270.3
+"Model Town, Patiala - PPCB",Punjab,Patiala,7,True,True,False,97.06
+"More Chowk Waluj, Aurangabad - MPCB",Maharashtra,Aurangabad,7,True,True,False,316.99
+"Moti Doongri, Alwar - RSPCB",Rajasthan,Alwar,7,True,True,False,345.17
+"Motilal Nehru NIT, Prayagraj - UPPCB",Uttar Pradesh,Prayagraj,7,True,True,False,183.5
+"Mudtra Sili, Jalore - RSPCB",Rajasthan,Jalore,4,True,True,False,290.1
+"Mulgaon, Vasai-Virar - MPCB",Maharashtra,Vasai-Virar,6,True,True,False,217.5
+"Mulund West, Mumbai - MPCB",Maharashtra,Mumbai,4,True,True,False,186.8
+"Mundka, Delhi - DPCC",Delhi,Delhi,7,True,True,False,377.15
+"Municipal Corporation Office, Dharuhera -  HSPCB",Haryana,Dharuhera,7,True,True,False,342.12
+"Muradpur, Patna - BSPCB",Bihar,Patna,7,True,True,False,308.62
+"Murthal, Sonipat - HSPCB",Haryana,Sonipat,7,True,True,False,204.3
+"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",Bihar,Muzaffarpur,5,True,True,False,183.5
+"NIH Narela, Delhi - DPCC",Delhi,Delhi,6,True,True,False,304.05
+"NISE Gwal Pahari, Gurugram - IITM",Haryana,Gurugram,5,True,True,False,332.98
+"NSI Kalyanpur, Kanpur - UPPCB",Uttar Pradesh,Kanpur,2,False,False,False,
+"NSIT Dwarka, Delhi - CPCB",Delhi,Delhi,7,True,True,False,304.05
+"NSUT Jaffarpur, Delhi - DPCC",Delhi,Delhi,7,True,True,False,327.65
+"Nacharam_TSIIC IALA, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,72.56
+"Nagar Nigam, Prayagraj - UPPCB",Uttar Pradesh,Prayagraj,7,True,True,False,114.2
+"Nagar Palika Parishad, Baraut - UPPCB",Uttar Pradesh,Baraut,6,True,True,False,196.7
+"Nagla Bhau, Firozabad - UPPCB",Uttar Pradesh,Firozabad,6,True,True,False,314.71
+"Naharlagun, Naharlagun - APSPCB",Arunachal Pradesh,Naharlagun,7,True,True,False,55.9
+"Najafgarh, Delhi - DPCC",Delhi,Delhi,7,True,True,False,319.28
+"Nangloi, Delhi-DPCC",Delhi,Delhi,7,True,True,False,270.3
+"Narela, Delhi - DPCC",Delhi,Delhi,7,True,True,False,280.2
+"Nathu Colony, Ballabgarh - HSPCB",Haryana,Ballabgarh,7,True,True,False,207.6
+"Navy Nagar-Colaba, Mumbai - IITM",Maharashtra,Mumbai,7,True,True,False,360.4
+"Nawapara SECL Colony, Chhal - CECB",Chhattisgarh,Chhal,7,True,True,False,96.73
+"Nayapura, Kota - RSPCB",Rajasthan,Kota,7,True,True,False,302.52
+"Nehru Nagar, Delhi - DPCC",Delhi,Delhi,7,True,True,False,329.94
+"Nehru Nagar, Kanpur - UPPCB",Uttar Pradesh,Kanpur,6,True,True,False,273.6
+"Nerul, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,3,True,True,False,309.38
+"New Anaj Mandi, Khairthal - RSPCB",Rajasthan,Khairthal,7,True,True,False,411.3
+"New Colony, Bundi - RSPCB",Rajasthan,Bundi,7,True,True,False,286.8
+"New DM Office, Arrah - BSPCB",Bihar,Arrah,7,True,True,False,326.13
+"New Industrial Town, Faridabad - HSPCB",Haryana,Faridabad,7,True,True,False,260.4
+"New Malakpet, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,88.57
+"New Mandi, Muzaffarnagar - UPPCB",Uttar Pradesh,Muzaffarnagar,7,True,True,False,180.2
+"New Tehsil, Shamli - UPPCB",Uttar Pradesh,Shamli,6,True,True,False,137.3
+"New Tehsil-Loni, Ghaziabad-UPPCB",Uttar Pradesh,Ghaziabad,6,True,True,False,310.9
+"North Campus, DU, Delhi - IITM",Delhi,Delhi,5,True,True,False,355.83
+"Nua Sandhakuda, Paradeep - OSPCB",Odisha,Paradeep,7,True,True,False,419.61
+"OMC Colony, Suakati - OSPCB",Odisha,Suakati,7,True,True,False,361.92
+"OP Jindal Industrial Park, Tumidih - CECB",Chhattisgarh,Tumidih,7,True,True,False,290.1
+"OP Jindal School, Kunjemura - CECB",Chhattisgarh,Kunjemura,7,True,True,False,98.37
+"Okhla Phase-2, Delhi - DPCC",Delhi,Delhi,7,True,True,False,313.18
+"Old City, Sri Ganganagar - RSPCB",Rajasthan,Sri Ganganagar,7,True,True,False,124.76
+"Old MIDC, Jalna - MPCB",Maharashtra,Jalna,7,True,True,False,180.2
+"Omex Eternity, Vrindavan - UPPCB",Uttar Pradesh,Vrindavan,2,False,False,False,
+"Opp GPO Civil Lines, Nagpur - MPCB",Maharashtra,Nagpur,7,True,True,False,360.4
+"PCBL Residential Complex, Durgapur - WBPCB",West Bengal,Durgapur,7,True,True,False,320.04
+"PWD Junction, Kohima - NPCB",Nagaland,Kohima,5,True,True,False,84.08
+"Padmapukur, Howrah - WBPCB",West Bengal,Howrah,6,True,True,False,270.3
+"Pali Dungra, Mathura - UPPCB",Uttar Pradesh,Mathura,7,True,True,False,173.6
+"Pallavpuram Phase 2, Meerut - UPPCB",Uttar Pradesh,Meerut,7,True,True,False,80.4
+"Pan Bazaar, Guwahati - PCBA",Assam,Guwahati,6,True,True,False,385.53
+"Panchawati_Pashan, Pune - IITM",Maharashtra,Pune,5,True,True,False,257.1
+"Pandav Nagari, Nashik - MPCB",Maharashtra,Nashik,7,True,True,False,127.4
+"Pandurangapuram, Visakhapatnam-APPCB",Andhra Pradesh,Visakhapatnam,7,True,True,False,309.38
+"Park Street Wakad, Pimpri Chinchwad - MPCB",Maharashtra,Pimpri-Chinchwad,7,True,True,False,111.89
+"Paryavaran Parisar, Bhopal - MPPCB",Madhya Pradesh,Bhopal,7,True,True,False,247.2
+"Patia, Bhubaneswar - OSPCB",Odisha,Bhubaneswar,7,True,True,False,134.0
+"Patparganj, Delhi - DPCC",Delhi,Delhi,6,True,True,False,283.5
+"Patti Mehar, Ambala - HSPCB",Haryana,Ambala,7,True,True,False,157.1
+"Peenya, Bengaluru - CPCB",Karnataka,Bengaluru,6,True,True,False,130.7
+"Perungudi, Chennai - TNPCB",Tamil Nadu,Chennai,7,True,True,False,214.2
+"Phase-1 GIDC, Vapi - GPCB",Gujarat,Vapi,6,True,True,False,196.7
+"Phase-4 GIDC, Vatva - GPCB",Gujarat,Vatva,7,True,True,False,304.81
+"Pimpleshwar Mandir, Kalyan - MPCB",Maharashtra,Kalyan,7,True,True,False,127.4
+"Plammoodu, Thiruvananthapuram - Kerala PCB",Kerala,Thiruvananthapuram,7,True,True,False,61.78
+"Police Commissionerate, Jaipur - RSPCB",Rajasthan,Jaipur,6,True,True,False,339.84
+"Police Line, Saharsa - BSPCB",Bihar,Saharsa,7,True,True,False,210.9
+"Police Lines, Jind - HSPCB",Haryana,Jind,7,True,True,False,107.6
+"Powai, Mumbai - MPCB",Maharashtra,Mumbai,4,True,True,False,98.37
+"Prabhat Colony, Jalgaon - MPCB",Maharashtra,Jalgaon,7,True,True,False,243.9
+"Pragati Nagar, Pratapgarh - RSPCB",Rajasthan,Pratapgarh,7,True,True,False,214.2
+"Prashant Garden, Khora - UPPCB",Uttar Pradesh,Khora,5,True,True,False,304.05
+"Pratap Nagar, Bhilwara - RSPCB",Rajasthan,Bhilwara,7,True,True,False,351.26
+"Priyambada Housing Estate, Haldia - WBPCB",West Bengal,Haldia,7,True,True,False,290.1
+"Punjab Agricultural University, Ludhiana - PPCB",Punjab,Ludhiana,7,True,True,False,137.3
+"Punjabi Bagh, Delhi - DPCC",Delhi,Delhi,7,True,True,False,329.94
+"Pusa, Delhi - DPCC",Delhi,Delhi,7,True,True,False,308.62
+"Pusa, Delhi - IITM",Delhi,Delhi,5,True,True,False,343.65
+"R K Puram, Delhi - DPCC",Delhi,Delhi,7,True,True,False,320.04
+"RIICO Ind. Area III, Bhiwadi - RSPCB",Rajasthan,Bhiwadi,7,True,True,False,339.84
+"RIICO Sitapura, Jaipur - RSPCB",Rajasthan,Jaipur,7,True,True,False,310.14
+"RIMT University, Mandi Gobindgarh - PPCB",Punjab,Mandi Gobindgarh,7,True,True,False,354.31
+"RVCE-Mailasandra, Bengaluru - KSPCB",Karnataka,Bengaluru,5,False,False,False,
+"Rabindra Bharati University, Kolkata - WBPCB",West Bengal,Kolkata,7,True,True,False,117.5
+"Rabindra Sarobar, Kolkata - WBPCB",West Bengal,Kolkata,7,True,True,False,220.8
+"Rachnakar Colony, Aurangabad - MPCB",Maharashtra,Aurangabad,7,True,True,False,247.2
+"Radhakishan Pura, Sikar - RSPCB",Rajasthan,Sikar,6,True,True,False,379.44
+"Raghunathpali, Rourkela - OSPCB",Odisha,Rourkela,7,True,True,False,320.04
+"Raikhad, Ahmedabad - IITM",Gujarat,Ahmedabad,7,True,True,False,116.84
+"Railway Colony, Barmer - RSPCB",Rajasthan,Barmer,7,True,True,False,387.82
+"Railway Colony, Guwahati - PCBA",Assam,Guwahati,6,True,True,False,439.41
+"Railway Lines, Solapur - MPCB (Formerly know as Solapur, Solapur - MPCB)",Maharashtra,Solapur,7,True,True,False,114.2
+"Raja Ganj, Dholpur - RSPCB",Rajasthan,Dholpur,5,True,True,False,240.6
+"Rajanpur, Gajraula - UPPCB",Uttar Pradesh,Gajraula,7,True,True,False,143.9
+"Rajbagh, Srinagar - JKPCC",Jammu and Kashmir,Srinagar,6,True,True,False,80.4
+"Rajbansi Nagar, Patna - BSPCB",Bihar,Patna,7,True,True,False,321.56
+"Rajendra Nagar North, Guntur - APPCB",Andhra Pradesh,Guntur,7,True,True,False,140.6
+"Rajendra Nagar, Bareilly - UPPCB",Uttar Pradesh,Bareilly,7,True,True,False,87.26
+"Rajiv Gandhi Park, Vijayawada - APPCB",Andhra Pradesh,Vijayawada,2,False,False,False,
+"Rajiv Nagar, Vijayawada - APPCB",Andhra Pradesh,Vijayawada,7,True,True,False,95.1
+"Rajlaxmi Nagar, Jhalawar - RSPCB",Rajasthan,Jhalawar,6,True,True,False,323.85
+"Rakhial, Ahmedabad - IITM",Gujarat,Ahmedabad,7,True,True,False,163.7
+"Ram Nagar, Nagpur - MPCB",Maharashtra,Nagpur,7,True,True,False,328.42
+"Rama Rao Peta, Kakinada - APPCB",Andhra Pradesh,Kakinada,7,True,True,False,300.0
+"Ramachandrapuram, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,75.5
+"Ramdaspeth, Akola - MPCB",Maharashtra,Akola,7,True,True,False,120.8
+"Rampur, Korba - CECB",Chhattisgarh,Korba,7,True,True,False,68.97
+"Ramteerth Nagar, Belgaum - KSPCB",Karnataka,Belgaum,7,True,True,False,143.9
+"Ratandeep Housing Society, Solapur - MPCB",Maharashtra,Solapur,7,True,True,False,310.14
+"Ratanpura, Rupnagar - Ambuja Cements",Punjab,Rupnagar,5,True,True,False,50.0
+"Rati Talai, Banswara - RSPCB",Rajasthan,Banswara,7,True,True,False,92.16
+"Rauni, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,7,True,True,False,304.81
+"Regional Park, Indore - IMC",Madhya Pradesh,Indore,7,True,True,False,83.67
+"Residency Area, Indore - IMC",Madhya Pradesh,Indore,2,False,False,False,
+"Revenue Colony-Shivajinagar, Pune - IITM",Maharashtra,Pune,5,True,True,False,323.08
+"Rishi Nagar, Kaithal - HSPCB",Haryana,Kaithal,7,True,True,False,114.2
+"Rohini, Delhi - DPCC",Delhi,Delhi,7,True,True,False,305.57
+"Rohta, Agra - UPPCB",Uttar Pradesh,Agra,7,True,True,False,110.9
+"Royapuram, Chennai - TNPCB",Tamil Nadu,Chennai,7,True,True,False,243.9
+"SAC ISRO Bopal, Ahmedabad - IITM",Gujarat,Ahmedabad,7,True,True,False,147.2
+"SAC ISRO Satellite, Ahmedabad - IITM",Gujarat,Ahmedabad,7,True,True,False,130.7
+"SDM Office_Khagra, Kishanganj - BSPCB",Bihar,Kishanganj,7,True,True,False,234.0
+"SFTI Kusdihra, Gaya - BSPCB",Bihar,Gaya,7,True,True,False,253.8
+"SIDCO Kurichi, Coimbatore - TNPCB",Tamil Nadu,Coimbatore,7,True,True,False,147.2
+"SIPCOT Industrial Park, Perundurai - TNPCB",Tamil Nadu,Perundurai,7,True,True,False,85.3
+"SRM University, Modinagar - UPPCB",Uttar Pradesh,Modinagar,7,True,True,False,257.1
+"SVPI Airport Hansol, Ahmedabad - IITM",Gujarat,Ahmedabad,7,True,True,False,163.7
+"SVSPA Campus, Barrackpore - WBPCB",West Bengal,Barrackpore,7,True,True,False,319.28
+"Sadanand Nagar, Mehsana - Nexteng Enviro",Gujarat,Mehsana,7,True,True,False,95.1
+"Sadar Bazar, Jaisalmer - RSPCB",Rajasthan,Jaisalmer,5,True,True,False,390.1
+"Sahilara, Maihar - KJS Cements",Madhya Pradesh,Maihar,5,True,True,False,62.43
+"Sahu Nagar, Sawai Madhopur - RSPCB",Rajasthan,Sawai Madhopur,7,True,True,False,286.8
+"Samanpura, Patna - BSPCB",Bihar,Patna,7,True,True,False,313.18
+"Samrat Ashok Nagar, Gopalganj-BSPCB",Bihar,Gopalganj,2,False,False,False,
+"Samrat Ashok Udhyan, Jodhpur - RSPCB",Rajasthan,Jodhpur,7,True,True,False,379.44
+"Sanathnagar, Hyderabad - TSPCB",Telangana,Hyderabad,4,False,False,False,
+"Sanjay Nagar, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,7,True,True,False,120.8
+"Sanjay Palace, Agra - UPPCB",Uttar Pradesh,Agra,2,False,False,False,
+"Sanpada, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,7,True,True,False,102.32
+"Sardar Patel Inter College, Baghpat - UPPCB",Uttar Pradesh,Baghpat,7,True,True,False,114.86
+"Sardar Patel Nagar, Dhanbad - JSPCB",Jharkhand,Dhanbad,2,False,False,False,
+"Satyawati Vihar, Karauli - RSPCB",Rajasthan,Karauli,7,True,True,False,324.61
+"Savitribai Phule Pune University, Pune - MPCB",Maharashtra,Pune,7,True,True,False,176.9
+"Savta Mali Nagar, Pimpri-Chinchwad - IITM",Maharashtra,Pimpri-Chinchwad,2,False,False,False,
+"Sawe Wadi, Latur - MPCB",Maharashtra,Latur,7,True,True,False,320.8
+"Science Center, Surat - SMC",Gujarat,Surat,3,False,False,False,
+"Secretariat, Amaravati - APPCB",Andhra Pradesh,Amaravati,7,True,True,False,130.7
+"Sector 11, Faridabad - HSPCB",Haryana,Faridabad,7,True,True,False,332.22
+"Sector 22, Chandigarh - CPCC",Chandigarh,Chandigarh,7,True,True,False,96.73
+"Sector 30, Faridabad - HSPCB",Haryana,Faridabad,7,True,True,False,339.84
+"Sector-1, Noida - UPPCB",Uttar Pradesh,Noida,7,True,True,False,173.6
+"Sector-10, Gandhinagar - GPCB",Gujarat,Gandhinagar,7,True,True,False,140.6
+"Sector-110, Noida-UPPCB",Uttar Pradesh,Noida,7,True,True,False,293.4
+"Sector-116, Noida - UPPCB",Uttar Pradesh,Noida,7,True,True,False,186.8
+"Sector-12, Karnal - HSPCB",Haryana,Karnal,7,True,True,False,230.7
+"Sector-125, Noida - UPPCB",Uttar Pradesh,Noida,7,True,True,False,137.3
+"Sector-143, Noida-UPPCB",Uttar Pradesh,Noida,7,True,True,False,276.9
+"Sector-150, Noida-UPPCB",Uttar Pradesh,Noida,6,True,True,False,303.28
+"Sector-18, Panipat - HSPCB",Haryana,Panipat,7,True,True,False,75.5
+"Sector-2 IMT, Manesar - HSPCB",Haryana,Manesar,7,True,True,False,304.05
+"Sector-2 Industrial Area, Pithampur - MPPCB",Madhya Pradesh,Pithampur,7,True,True,False,375.63
+"Sector-2 Murlipura, Jaipur - RSPCB",Rajasthan,Jaipur,7,True,True,False,304.05
+"Sector-2, Rourkela - OSPCB",Odisha,Rourkela,4,True,True,False,65.7
+"Sector-25, Chandigarh - CPCC",Chandigarh,Chandigarh,7,True,True,False,64.07
+"Sector-2E Kalamboli, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,7,True,True,False,180.2
+"Sector-39, Noida-UPPCB",Uttar Pradesh,Noida,5,True,True,False,227.4
+"Sector-3B Avas Vikas Colony, Agra - UPPCB",Uttar Pradesh,Agra,6,True,True,False,114.2
+"Sector-4C Shatabdi Nagar, Meerut-UPPCB",Uttar Pradesh,Meerut,5,True,True,False,313.18
+"Sector-51, Gurugram - HSPCB",Haryana,Gurugram,7,True,True,False,312.42
+"Sector-6, Panchkula - HSPCB",Haryana,Panchkula,5,True,True,False,230.7
+"Sector-62, Noida - IITM",Uttar Pradesh,Noida,5,True,True,False,316.23
+"Sector-7, Kurukshetra - HSPCB",Haryana,Kurukshetra,7,True,True,False,220.8
+"Sector-D Industrial Area, Mandideep - MPPCB",Madhya Pradesh,Mandideep,7,True,True,False,388.58
+"Semmandalam, Cuddalore - TNPCB",Tamil Nadu,Cuddalore,3,True,True,False,97.06
+"Sewri, Mumbai - BMC",Maharashtra,Mumbai,7,True,True,False,301.76
+"Shadipur, Delhi - CPCB",Delhi,Delhi,7,True,True,False,310.9
+"Shahjahan Garden, Agra - UPPCB",Uttar Pradesh,Agra,7,True,True,False,153.8
+"Shasthri Nagar, Ratlam - IPCA Lab",Madhya Pradesh,Ratlam,4,True,True,False,147.2
+"Shastri Nagar, Chittorgarh - RSPCB",Rajasthan,Chittorgarh,7,True,True,False,340.6
+"Shastri Nagar, Jaipur - RSPCB",Rajasthan,Jaipur,6,True,True,False,381.72
+"Shastri Nagar, Narnaul - HSPCB",Haryana,Narnaul,7,True,True,False,110.9
+"Shastri Nagar, Tonk - RSPCB",Rajasthan,Tonk,7,True,True,False,413.28
+"Shastripuram, Agra - UPPCB",Uttar Pradesh,Agra,7,True,True,False,92.16
+"Shiv Nadar University, Greater Noida-UPPCB",Uttar Pradesh,Greater Noida,7,True,True,False,217.5
+"Shivaji Nagar, Jhansi - UPPCB",Uttar Pradesh,Jhansi,7,True,True,False,78.77
+"Shivaji Nagar, Mumbai - BMC",Maharashtra,Mumbai,7,True,True,False,307.09
+"Shivaji Nagar, Rishikesh - UKPCB",Uttarakhand,Rishikesh,7,True,True,False,200.0
+"Shivaji University, Kolhapur - MPCB",Maharashtra,Kolhapur,7,True,True,False,95.1
+"Shivapura_Peenya, Bengaluru - KSPCB",Karnataka,Bengaluru,6,True,True,False,94.12
+"Shivneri Colony, Amravati - MPCB",Maharashtra,Amravati,7,True,True,False,140.6
+"Shri Shivaji Science College, Amravati - MPCB",Maharashtra,Amravati,7,True,True,False,114.2
+"Shrinath Puram, Kota - RSPCB",Rajasthan,Kota,6,True,True,False,160.4
+"Shrivastav Colony, Damoh - MPPCB",Madhya Pradesh,Damoh,5,True,True,False,320.8
+"Shyam Nagar, Palwal - HSPCB",Haryana,Palwal,7,True,True,False,84.32
+"Shyopura, Deeg-RSPCB",Rajasthan,Deeg,7,True,True,False,210.9
+"Siddharth Nagar-Worli, Mumbai - IITM",Maharashtra,Mumbai,6,True,True,False,124.1
+"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",Maharashtra,Ulhasnagar,7,True,True,False,173.6
+"Sikulpuikawn, Aizawl - Mizoram PCB",Mizoram,Aizawl,7,True,True,False,77.46
+"Silk Board, Bengaluru - KSPCB",Karnataka,Bengaluru,7,True,True,False,270.3
+"Siltara Phase-II, Raipur - CECB",Chhattisgarh,Raipur,7,True,True,False,163.7
+"Sinchan Bhavan, Kolhapur - MPCB",Maharashtra,Kolhapur,7,True,True,False,117.5
+"Sion, Mumbai - MPCB",Maharashtra,Mumbai,7,True,True,False,283.5
+"Sirifort, Delhi - CPCB",Delhi,Delhi,7,True,True,False,405.36
+"Sita Rama Nagar, Kurnool - APPCB",Andhra Pradesh,Kurnool,7,True,True,False,243.9
+"Skara Yokma, Leh - LPCC",Ladakh,Leh,2,False,False,False,
+"Sneh Nagar, Nanded - MPCB",Maharashtra,Nanded,7,True,True,False,134.0
+"Somajiguda, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,88.57
+"Sonia Vihar, Delhi - DPCC",Delhi,Delhi,7,True,True,False,301.76
+"Sri Aurobindo Marg, Delhi - DPCC",Delhi,Delhi,7,True,True,False,307.85
+"Srinivas Nagar Colony, Machilipatnam - APPCB",Andhra Pradesh,Machilipatnam,7,True,True,False,96.73
+"Stuart Hill, Madikeri - KSPCB",Karnataka,Madikeri,7,True,True,False,78.77
+"Subash Chowk, Churu - RSPCB",Rajasthan,Churu,7,True,True,False,387.82
+"Suhagi, Jabalpur - JMC",Madhya Pradesh,Jabalpur,7,True,True,False,114.2
+"Suryakiran Bhawan NCL, Singrauli - MPPCB",Madhya Pradesh,Singrauli,7,True,True,False,312.42
+"T T Nagar, Bhopal - MPPCB",Madhya Pradesh,Bhopal,7,True,True,False,364.21
+"Talkatora District Industries Center, Lucknow - CPCB",Uttar Pradesh,Lucknow,7,True,True,False,308.62
+"Talkatora Garden, Delhi - DPCC",Delhi,Delhi,7,True,True,False,321.56
+"Tamaka Ind. Area, Kolar - KSPCB",Karnataka,Kolar,2,False,False,False,
+"Tarakpur, Ahmednagar - MPCB",Maharashtra,Ahmednagar,6,True,True,False,214.2
+"Tarapur, Silchar - PCBA",Assam,Silchar,7,True,True,False,86.93
+"Tata Stadium, Jorapokhar - JSPCB",Jharkhand,Jorapokhar,7,True,True,False,307.09
+"Tata Township, Bileipada - OSPCB",Odisha,Bileipada,7,True,True,False,365.73
+"Teri Gram, Gurugram - HSPCB",Haryana,Gurugram,7,True,True,False,333.75
+"Thavakkara, Kannur - Kerala PCB",Kerala,Kannur,2,False,False,False,
+"Thergaon, Pimpri Chinchwad - MPCB",Maharashtra,Pimpri-Chinchwad,7,True,True,False,220.8
+"Thimmalapura, Tumakuru - KSPCB",Karnataka,Tumakuru,2,False,False,False,
+"Tikri Kalan, Delhi-DPCC",Delhi,Delhi,7,True,True,False,343.65
+"Tilak Nagar, Kalyan-MPCB",Maharashtra,Kalyan,7,True,True,False,150.5
+"Toll Gate, Tirumala - APPCB",Andhra Pradesh,Tirumala,7,True,True,False,180.2
+"Tondare-Taloja, Navi Mumbai - MPCB",Maharashtra,Navi Mumbai,7,True,True,False,196.7
+"Town Hall - Lal Bagh, Darbhanga - BSPCB",Bihar,Darbhanga,5,True,True,False,408.92
+"Town Hall, Munger - BSPCB",Bihar,Munger,7,True,True,False,110.9
+"Transport Nagar, Moradabad - UPPCB",Uttar Pradesh,Moradabad,7,True,True,False,75.5
+"Transport Nagar-Nigdi, Pimpri-Chinchwad - IITM",Maharashtra,Pimpri-Chinchwad,5,True,True,False,280.2
+"Trivenidevi Bhalotia College, Asansol - WBPCB",West Bengal,Asansol,7,True,True,False,333.75
+"Udyogamandal, Eloor - Kerala PCB",Kerala,Eloor,2,False,False,False,
+"Upvan Fort, Thane - MPCB",Maharashtra,Thane,7,True,True,False,114.2
+"Urban Estate-II, Hisar - HSPCB",Haryana,Hisar,7,True,True,False,134.0
+"Urban, Chamarajanagar - KSPCB",Karnataka,Chamarajanagar,7,True,True,False,54.27
+"Urja Nagar, Korba - CECB",Chhattisgarh,Korba,7,True,True,False,143.9
+"Uttam Nagar, Delhi-DPCC",Delhi,Delhi,6,True,True,False,128.06
+"Vaikuntapuram, Tirupati - APPCB",Andhra Pradesh,Tirupati,7,True,True,False,95.1
+"Vasundhara Enclave, Delhi - DPCC",Delhi,Delhi,7,True,True,False,406.54
+"Vasundhara Nagar_UIT, Bhiwadi - RSPCB",Rajasthan,Bhiwadi,7,True,True,False,320.8
+"Vasundhara, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,7,True,True,False,240.6
+"Ved Vihar-Loni, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,5,True,True,False,358.88
+"Vedhaynath Colony, Sirohi - RSPCB",Rajasthan,Sirohi,7,True,True,False,280.2
+"Velachery Res. Area, Chennai - CPCB",Tamil Nadu,Chennai,6,True,True,False,97.06
+"Vibhab Nagar, Firozabad - UPPCB",Uttar Pradesh,Firozabad,7,True,True,False,308.62
+"Victoria, Kolkata - WBPCB",West Bengal,Kolkata,7,True,True,False,323.08
+"Vidayagiri, Bagalkot - KSPCB",Karnataka,Bagalkot,7,True,True,False,60.8
+"Vidhyanagar, Bhavnagar - Nexteng Enviro",Gujarat,Bhavnagar,7,True,True,False,183.5
+"Vigyan Nagar, Alwar - RSPCB",Rajasthan,Alwar,7,True,True,False,303.28
+"Vijay Nagar, Ramanagara - KSPCB",Karnataka,Ramanagara,5,True,True,False,237.3
+"Vijay Nagar, Sangli - MPCB",Maharashtra,Sangli,7,True,True,False,237.3
+"Vikas Sadan, Gurugram - HSPCB",Haryana,Gurugram,6,True,True,False,412.88
+"Vinoba Nagara, Shivamogga - KSPCB",Karnataka,Shivamogga,7,True,True,False,66.68
+"Vithalwadi, Ulhasnagar - MPCB",Maharashtra,Ulhasnagar,7,True,True,False,117.5
+"Vivek Vihar, Delhi - DPCC",Delhi,Delhi,6,True,True,False,313.18
+"Ward-32 Bapupara, Siliguri - WBPCB",West Bengal,Siliguri,7,True,True,False,316.99
+"Wave City, Ghaziabad - UPPCB",Uttar Pradesh,Ghaziabad,6,True,True,False,150.5
+"Wazirpur, Delhi - DPCC",Delhi,Delhi,7,True,True,False,307.85
+"Womens College_City Center, Durgapur - WBPCB",West Bengal,Durgapur,6,True,True,False,283.5
+"Worli, Mumbai - MPCB",Maharashtra,Mumbai,7,True,True,False,176.9
+"Yamunapuram, Bulandshahr - UPPCB",Uttar Pradesh,Bulandshahr,7,True,True,False,270.3
+"Yerramukkapalli, Kadapa - APPCB",Andhra Pradesh,Kadapa,6,True,True,False,100.0
+"Zero Point GICI, Gangtok - SSPCB",Sikkim,Gangtok,7,True,True,False,110.9
+"Zoo Park, Hyderabad - TSPCB",Telangana,Hyderabad,7,True,True,False,147.2

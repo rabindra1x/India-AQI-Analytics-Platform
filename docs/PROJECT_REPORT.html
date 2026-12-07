@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Air Quality Analytics - Project Report</title>
+<style>
+:root {
+  --ink: #1f2937;
+  --muted: #4b5563;
+  --accent: #0f4c81;
+  --accent-soft: #e8f0f8;
+  --line: #d1d5db;
+  --code-bg: #f3f4f6;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0 auto;
+  max-width: 900px;
+  padding: 40px 32px 80px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12pt;
+  line-height: 1.65;
+  color: var(--ink);
+  background: #ffffff;
+}
+h1, h2, h3, h4 {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--accent);
+  line-height: 1.25;
+}
+h1 { font-size: 26pt; margin: 0 0 6px; text-align: center; }
+h2 {
+  font-size: 16pt;
+  margin-top: 34px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--accent);
+}
+h3 { font-size: 13pt; margin-top: 24px; }
+p { margin: 10px 0; text-align: justify; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+blockquote {
+  margin: 16px 0;
+  padding: 12px 18px;
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  color: var(--muted);
+}
+blockquote p { margin: 4px 0; }
+code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 10pt;
+  background: var(--code-bg);
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  line-height: 1.4;
+}
+pre code { background: none; padding: 0; font-size: 9.5pt; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 10.5pt;
+}
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--accent); color: #ffffff; font-weight: 600; }
+tbody tr:nth-child(even) { background: #f9fafb; }
+ul, ol { margin: 10px 0 10px 24px; padding: 0; }
+li { margin: 5px 0; }
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  margin: -40px -32px 24px;
+  padding: 10px 20px;
+  background: var(--accent);
+  color: #ffffff;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 10.5pt;
+  text-align: center;
+}
+.toolbar button {
+  margin-left: 10px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: #ffffff;
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+@media print {
+  .toolbar { display: none; }
+  body { max-width: none; padding: 0; font-size: 11pt; }
+  h2 { page-break-after: avoid; }
+  table, pre, blockquote { page-break-inside: avoid; }
+  a { color: var(--ink); }
+}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  Print-ready report &mdash; press Ctrl+P and choose "Save as PDF"
+  <button onclick="window.print()">Print / Save as PDF</button>
+</div>
+<h1 id="india-air-quality-analytics">India Air Quality Analytics</h1>
+<h3 id="a-web-based-platform-for-analysing-real-time-cpcb-air-quality-data">A Web-Based Platform for Analysing Real-Time CPCB Air Quality Data</h3>
+<hr />
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Project Title</strong></td>
+<td>India Air Quality Analytics</td>
+</tr>
+<tr>
+<td><strong>Submitted by</strong></td>
+<td>______________________________</td>
+</tr>
+<tr>
+<td><strong>Roll Number</strong></td>
+<td>______________________________</td>
+</tr>
+<tr>
+<td><strong>Course</strong></td>
+<td>______________________________</td>
+</tr>
+<tr>
+<td><strong>Guided by</strong></td>
+<td>______________________________</td>
+</tr>
+<tr>
+<td><strong>Institution</strong></td>
+<td>______________________________</td>
+</tr>
+<tr>
+<td><strong>Academic Year</strong></td>
+<td>______________________________</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="table-of-contents">Table of Contents</h2>
+<ol>
+<li><a href="#1-one-minute-explanation-for-viva">One-Minute Explanation (For Viva)</a></li>
+<li><a href="#2-abstract">Abstract</a></li>
+<li><a href="#3-introduction">Introduction</a></li>
+<li><a href="#4-problem-statement">Problem Statement</a></li>
+<li><a href="#5-objectives">Objectives</a></li>
+<li><a href="#6-what-the-system-does">What the System Does</a></li>
+<li><a href="#7-data-source-and-dataset">Data Source and Dataset</a></li>
+<li><a href="#8-system-architecture">System Architecture</a></li>
+<li><a href="#9-technology-stack">Technology Stack</a></li>
+<li><a href="#10-how-the-data-pipeline-works">How the Data Pipeline Works</a></li>
+<li><a href="#11-data-quality-and-cleaning">Data Quality and Cleaning</a></li>
+<li><a href="#12-how-aqi-is-calculated">How AQI Is Calculated</a></li>
+<li><a href="#13-important-data-decisions">Important Data Decisions</a></li>
+<li><a href="#14-database-design">Database Design</a></li>
+<li><a href="#15-backend-api">Backend API</a></li>
+<li><a href="#16-frontend-pages">Frontend Pages</a></li>
+<li><a href="#17-how-to-run-the-project">How to Run the Project</a></li>
+<li><a href="#18-results">Results</a></li>
+<li><a href="#19-limitations">Limitations</a></li>
+<li><a href="#20-future-scope">Future Scope</a></li>
+<li><a href="#21-conclusion">Conclusion</a></li>
+<li><a href="#22-glossary">Glossary</a></li>
+<li><a href="#23-possible-viva-questions-and-answers">Possible Viva Questions and Answers</a></li>
+<li><a href="#24-appendix-project-folder-structure">Appendix: Project Folder Structure</a></li>
+</ol>
+<hr />
+<h2 id="1-one-minute-explanation-for-viva">1. One-Minute Explanation (For Viva)</h2>
+<blockquote>
+<p>"My project is called <strong>India Air Quality Analytics</strong>. It collects real air-quality
+data from the Government of India's open data platform, which comes from CPCB
+monitoring stations across the country. The data is downloaded, checked, cleaned,
+and converted into a standard format. Then the system calculates the Air Quality
+Index, or AQI, using the official CPCB formula. A FastAPI backend stores the data
+in a database and serves it through a REST API. A Next.js frontend displays the
+results as dashboards, charts, a map, and data tables. The project has information
+on <strong>31 states, 296 cities, 581 stations, and 4,067 observations</strong>. The main goal
+is to make air pollution data easy to understand for ordinary people, students,
+and researchers."</p>
+</blockquote>
+<hr />
+<h2 id="2-abstract">2. Abstract</h2>
+<p>Air pollution is a serious health problem in India. Government agencies collect
+air-quality data from monitoring stations, but the raw data is technical and hard
+for a normal person to understand. This project builds a complete web application
+that downloads this public data, validates it, calculates the Air Quality Index
+(AQI), stores it in a database, and presents it through an easy-to-use website.</p>
+<p>The system has four main parts:</p>
+<ol>
+<li><strong>Data pipeline</strong> – downloads and prepares the data.</li>
+<li><strong>Database</strong> – stores the cleaned observations.</li>
+<li><strong>Backend API</strong> – answers questions like "What is the AQI in Delhi?".</li>
+<li><strong>Frontend website</strong> – shows dashboards, maps, charts, and tables.</li>
+</ol>
+<p>The project uses <strong>Python, FastAPI, SQLAlchemy, pandas, SQLite, Next.js, React,
+TypeScript, and Tailwind CSS</strong>.</p>
+<hr />
+<h2 id="3-introduction">3. Introduction</h2>
+<p>The air we breathe affects our health every day. Tiny particles like <strong>PM2.5</strong> and
+<strong>PM10</strong> can enter our lungs and cause breathing problems, heart disease, and other
+illnesses. To control pollution, we first need to measure it.</p>
+<p>The Central Pollution Control Board (CPCB) of India runs monitoring stations in
+many cities. These stations measure pollutants such as:</p>
+<ul>
+<li><strong>PM2.5</strong> – very fine dust particles</li>
+<li><strong>PM10</strong> – slightly larger dust particles</li>
+<li><strong>NO2</strong> – nitrogen dioxide (mostly from vehicles)</li>
+<li><strong>SO2</strong> – sulphur dioxide (mostly from burning coal and fuel)</li>
+<li><strong>CO</strong> – carbon monoxide (from incomplete burning)</li>
+<li><strong>O3</strong> – ground-level ozone</li>
+<li><strong>NH3</strong> – ammonia (mostly from agriculture and waste)</li>
+</ul>
+<p>The data is published on <strong>data.gov.in</strong>, the Government of India's open data
+platform. However, the data is a large table of numbers. Most people cannot read
+it or understand what it means.</p>
+<p>This project solves that problem by converting raw numbers into clear information:
+the <strong>Air Quality Index</strong>, charts, rankings, and maps.</p>
+<hr />
+<h2 id="4-problem-statement">4. Problem Statement</h2>
+<p>The raw CPCB data has several problems:</p>
+<ol>
+<li><strong>It is hard to understand.</strong> A value like "PM2.5 = 180" means nothing to a
+   normal person.</li>
+<li><strong>It is spread across thousands of rows.</strong> There are records for many
+   pollutants, stations, cities, and states.</li>
+<li><strong>It contains missing and duplicate values.</strong> Some readings are blank or
+   repeated.</li>
+<li><strong>There is no simple way to compare places.</strong> A user cannot easily see which
+   city or state is more polluted.</li>
+<li><strong>There is no single AQI value for each station.</strong> The data gives pollutant
+   concentrations, not the final AQI.</li>
+</ol>
+<p>Therefore, we need a system that <strong>cleans the data, calculates AQI, stores it
+properly, and presents it in a simple visual form</strong>.</p>
+<hr />
+<h2 id="5-objectives">5. Objectives</h2>
+<p>The main objectives of this project are:</p>
+<ol>
+<li>Download real air-quality data from data.gov.in.</li>
+<li>Validate the data and identify missing, duplicate, or impossible values.</li>
+<li>Clean and standardise the data into one consistent format.</li>
+<li>Calculate the CPCB Air Quality Index for each monitoring station.</li>
+<li>Store the processed data in a database.</li>
+<li>Build a REST API so other applications can use the data.</li>
+<li>Build a website with dashboards, charts, maps, and tables.</li>
+<li>Make the information easy to understand for non-technical users.</li>
+</ol>
+<hr />
+<h2 id="6-what-the-system-does">6. What the System Does</h2>
+<p>The finished system allows a user to:</p>
+<ul>
+<li>See the <strong>national summary</strong>: number of states, cities, stations, and records.</li>
+<li>View a <strong>dashboard</strong> with the most important pollution indicators.</li>
+<li>See the <strong>AQI of each station</strong>, sorted from most polluted to least polluted.</li>
+<li>Browse data <strong>state by state</strong> and <strong>city by city</strong>.</li>
+<li>View <strong>pollutant statistics</strong> such as average, median, minimum, and maximum.</li>
+<li>See <strong>historical trends</strong> of pollution.</li>
+<li>View a <strong>map</strong> of monitoring stations.</li>
+<li>Explore the <strong>raw processed data</strong> in a searchable table.</li>
+<li><strong>Export</strong> data as CSV or JSON.</li>
+<li>Check the <strong>quality of the data</strong> (how many values are missing or flagged).</li>
+</ul>
+<hr />
+<h2 id="7-data-source-and-dataset">7. Data Source and Dataset</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Source</strong></td>
+<td>Central Pollution Control Board (CPCB)</td>
+</tr>
+<tr>
+<td><strong>Platform</strong></td>
+<td>Open Government Data Platform India (data.gov.in)</td>
+</tr>
+<tr>
+<td><strong>Dataset</strong></td>
+<td>"Real time Air Quality Index from various locations"</td>
+</tr>
+<tr>
+<td><strong>Resource ID</strong></td>
+<td><code>3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69</code></td>
+</tr>
+<tr>
+<td><strong>Data type</strong></td>
+<td>Live snapshot (one reading per station per pollutant)</td>
+</tr>
+<tr>
+<td><strong>Total records</strong></td>
+<td>4,067</td>
+</tr>
+<tr>
+<td><strong>Monitoring stations</strong></td>
+<td>581</td>
+</tr>
+<tr>
+<td><strong>Cities</strong></td>
+<td>296</td>
+</tr>
+<tr>
+<td><strong>States / Union Territories</strong></td>
+<td>31</td>
+</tr>
+<tr>
+<td><strong>Pollutants</strong></td>
+<td>PM2.5, PM10, NO2, SO2, CO, O3, NH3</td>
+</tr>
+</tbody>
+</table>
+<p>Each row in the raw data contains:</p>
+<ul>
+<li>State, city, and station name</li>
+<li>Latitude and longitude</li>
+<li>Pollutant name</li>
+<li>Minimum, maximum, and average value</li>
+<li>Last update time</li>
+</ul>
+<blockquote>
+<p><strong>Note:</strong> This dataset is a <em>snapshot</em>, not a full history. It tells us the
+current reading at each station, not the readings for the whole day. This is an
+important limitation, explained later in the report.</p>
+</blockquote>
+<hr />
+<h2 id="8-system-architecture">8. System Architecture</h2>
+<p>The project follows a simple <strong>three-layer architecture</strong>:</p>
+<pre><code class="language-text">+-------------------------------------------------------------+
+|                        USER'S BROWSER                       |
+|          Next.js + React + TypeScript + Tailwind            |
+|   Dashboard | Map | State | City | Pollutants | Data Table  |
++-----------------------------+-------------------------------+
+                              |
+                              | HTTP / JSON (REST API)
+                              |
++-----------------------------v-------------------------------+
+|                      FASTAPI BACKEND                        |
+|   Endpoints | Validation | AQI calculation | Analytics       |
+|                     SQLAlchemy ORM                          |
++-----------------------------+-------------------------------+
+                              |
+                              |
++-----------------------------v-------------------------------+
+|                         DATABASE                            |
+|                  SQLite (development)                       |
+|  Observations | Stations | Data Sources | Ingestion Logs    |
++-------------------------------------------------------------+
+                              ^
+                              |
++-----------------------------+-------------------------------+
+|                      DATA PIPELINE                          |
+|  Download -&gt; Validate -&gt; Clean -&gt; Transform -&gt; Summaries    |
+|                (Python + pandas + numpy)                    |
++-------------------------------------------------------------+
+</code></pre>
+<h3 id="layers-explained-simply">Layers explained simply</h3>
+<ol>
+<li><strong>Data pipeline (behind the scenes):</strong> prepares the data. It runs like a
+   factory line: download → check → clean → convert → summarise.</li>
+<li><strong>Database:</strong> a storehouse where the prepared data is kept.</li>
+<li><strong>Backend API:</strong> a waiter. The website asks for data, and the API fetches it
+   from the database and returns it.</li>
+<li><strong>Frontend:</strong> the visible part. It shows the data as cards, charts, tables,
+   and maps.</li>
+</ol>
+<hr />
+<h2 id="9-technology-stack">9. Technology Stack</h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Technology</th>
+<th>Why it was used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data processing</td>
+<td>Python, pandas, numpy</td>
+<td>Powerful tools for handling large tables of data</td>
+</tr>
+<tr>
+<td>Backend framework</td>
+<td>FastAPI</td>
+<td>Fast, modern, automatically creates API documentation</td>
+</tr>
+<tr>
+<td>Database toolkit</td>
+<td>SQLAlchemy</td>
+<td>Lets Python talk to the database safely</td>
+</tr>
+<tr>
+<td>Database</td>
+<td>SQLite</td>
+<td>Simple file-based database, perfect for development</td>
+</tr>
+<tr>
+<td>Frontend framework</td>
+<td>Next.js 14 (React 18)</td>
+<td>Modern website framework with routing and fast rendering</td>
+</tr>
+<tr>
+<td>Language (frontend)</td>
+<td>TypeScript</td>
+<td>JavaScript with type checking, fewer bugs</td>
+</tr>
+<tr>
+<td>Styling</td>
+<td>Tailwind CSS</td>
+<td>Quick, consistent page design</td>
+</tr>
+<tr>
+<td>HTTP client</td>
+<td>requests</td>
+<td>Downloads data from data.gov.in</td>
+</tr>
+<tr>
+<td>API testing</td>
+<td>pytest, httpx</td>
+<td>Checks that the API works correctly</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="10-how-the-data-pipeline-works">10. How the Data Pipeline Works</h2>
+<p>The pipeline has five steps. Each step is a separate Python script.</p>
+<pre><code class="language-text">Step 1        Step 2         Step 3       Step 4          Step 5
+Download  -&gt;  Validate   -&gt;  Clean    -&gt;  Transform   -&gt;  Summarise
+(raw CSV)     (flags)        (fixed)      (AQI + DB)      (reports)
+</code></pre>
+<h3 id="step-1-download-download_datasetpy">Step 1: Download (<code>download_dataset.py</code>)</h3>
+<ul>
+<li>Connects to the data.gov.in API using an API key.</li>
+<li>Downloads the latest air-quality records.</li>
+<li>Saves them as a raw CSV file in <code>data/raw/data_gov_in/</code>.</li>
+</ul>
+<h3 id="step-2-validate-validate_datasetpy">Step 2: Validate (<code>validate_dataset.py</code>)</h3>
+<ul>
+<li>Checks for missing values.</li>
+<li>Checks for duplicate rows.</li>
+<li>Checks for invalid timestamps and coordinates.</li>
+<li>Checks for negative values.</li>
+<li>Checks for physically impossible values (for example, PM2.5 above 500 µg/m³).</li>
+<li>Adds a <strong>quality flag</strong> to every row: <code>VALID</code> or <code>FLAGGED</code>.</li>
+</ul>
+<h3 id="step-3-clean-clean_datasetpy">Step 3: Clean (<code>clean_dataset.py</code>)</h3>
+<ul>
+<li>Renames <code>OZONE</code> to <code>O3</code> for consistency.</li>
+<li>Removes extra spaces from state, city, and station names.</li>
+<li>Converts numbers from text to actual numeric values.</li>
+<li>Converts the last-update time from Indian Standard Time (IST) to Coordinated
+  Universal Time (UTC).</li>
+<li><strong>Does not delete any readings.</strong> All values are kept, but doubtful values are
+  marked with flags.</li>
+</ul>
+<h3 id="step-4-transform-transform_datasetpy">Step 4: Transform (<code>transform_dataset.py</code>)</h3>
+<ul>
+<li>Creates the final standard dataset.</li>
+<li>Calculates sub-indices and the overall AQI for each station.</li>
+<li>Creates a station list, state summary, and city summary.</li>
+<li>Writes a <strong>data dictionary</strong> that explains every column.</li>
+</ul>
+<h3 id="step-5-summarise-generate_summariespy">Step 5: Summarise (<code>generate_summaries.py</code>)</h3>
+<ul>
+<li>Creates a pollutant summary (mean, median, min, max).</li>
+<li>Creates an AQI readiness report.</li>
+<li>Creates a data freshness report (how old the data is).</li>
+</ul>
+<h3 id="processed-output-files">Processed output files</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it contains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>india_air_quality.csv</code></td>
+<td>Main cleaned dataset with AQI</td>
+</tr>
+<tr>
+<td><code>monitoring_stations.csv</code></td>
+<td>List of all stations</td>
+</tr>
+<tr>
+<td><code>state_summary.csv</code></td>
+<td>Statistics for each state</td>
+</tr>
+<tr>
+<td><code>city_summary.csv</code></td>
+<td>Statistics for each city</td>
+</tr>
+<tr>
+<td><code>pollutant_summary.csv</code></td>
+<td>Statistics for each pollutant</td>
+</tr>
+<tr>
+<td><code>aqi_readiness.csv</code></td>
+<td>Which stations have enough data for AQI</td>
+</tr>
+<tr>
+<td><code>validation_report.json</code></td>
+<td>Results of data checking</td>
+</tr>
+<tr>
+<td><code>freshness_report.json</code></td>
+<td>How old the data is</td>
+</tr>
+<tr>
+<td><code>data_dictionary.json</code></td>
+<td>Meaning of every column</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="11-data-quality-and-cleaning">11. Data Quality and Cleaning</h2>
+<p>Real-world data is never perfect. This project follows a clear rule:</p>
+<blockquote>
+<p><strong>Never silently delete data. Mark it, keep it, and explain it.</strong></p>
+</blockquote>
+<h3 id="quality-flags">Quality flags</h3>
+<p>Every row gets a quality status:</p>
+<ul>
+<li><strong>VALID</strong> – the row passed all checks.</li>
+<li><strong>FLAGGED</strong> – the row has a problem and needs review.</li>
+</ul>
+<p>The system also has a separate column called <strong><code>aqi_usable</code></strong>:</p>
+<ul>
+<li><code>True</code> – the reading can be used to calculate AQI.</li>
+<li><code>False</code> – the reading must <strong>not</strong> be used (for example, it is missing).</li>
+</ul>
+<h3 id="current-validation-results">Current validation results</h3>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total rows</td>
+<td>4,067</td>
+</tr>
+<tr>
+<td>Valid rows</td>
+<td>3,666</td>
+</tr>
+<tr>
+<td>Flagged rows</td>
+<td>401</td>
+</tr>
+<tr>
+<td>Rows usable for AQI</td>
+<td>3,698</td>
+</tr>
+<tr>
+<td>Missing values</td>
+<td>369</td>
+</tr>
+<tr>
+<td>Duplicate rows</td>
+<td>36</td>
+</tr>
+<tr>
+<td>Negative values</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Invalid timestamps</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Invalid coordinates</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Physically impossible values</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<h3 id="why-duplicates-are-still-usable">Why duplicates are still usable</h3>
+<p>A duplicate row contains the <strong>same valid reading</strong> as another row. Removing both
+copies would cause us to lose a real measurement. Therefore, duplicates are
+reported but still allowed in the AQI calculation.</p>
+<h3 id="why-we-do-not-use-a-simple-statistical-outlier-rule">Why we do not use a simple statistical outlier rule</h3>
+<p>A common method is to mark values far from the average as "outliers". But air
+pollution naturally varies a lot. A clean hill station may have PM2.5 = 20, while
+Delhi in winter may have PM2.5 = 300. A statistical rule would wrongly mark Delhi's
+real pollution as an error. Therefore, this project uses <strong>physical limits</strong>
+instead, such as PM2.5 above 500 µg/m³ being impossible.</p>
+<hr />
+<h2 id="12-how-aqi-is-calculated">12. How AQI Is Calculated</h2>
+<h3 id="what-is-aqi">What is AQI?</h3>
+<p>The <strong>Air Quality Index (AQI)</strong> is a single number that tells us how polluted the
+air is. Instead of reading seven different pollutant values, a person can look at
+one number and understand the situation.</p>
+<h3 id="aqi-categories-cpcb">AQI categories (CPCB)</h3>
+<table>
+<thead>
+<tr>
+<th>AQI Range</th>
+<th>Category</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 – 50</td>
+<td>Good</td>
+<td>Clean air</td>
+</tr>
+<tr>
+<td>51 – 100</td>
+<td>Satisfactory</td>
+<td>Acceptable</td>
+</tr>
+<tr>
+<td>101 – 200</td>
+<td>Moderate</td>
+<td>Sensitive people should be careful</td>
+</tr>
+<tr>
+<td>201 – 300</td>
+<td>Poor</td>
+<td>Breathing discomfort</td>
+</tr>
+<tr>
+<td>301 – 400</td>
+<td>Very Poor</td>
+<td>Respiratory illness on long exposure</td>
+</tr>
+<tr>
+<td>401 – 500</td>
+<td>Severe</td>
+<td>Serious health effects</td>
+</tr>
+</tbody>
+</table>
+<h3 id="step-1-calculate-the-sub-index-for-each-pollutant">Step 1: Calculate the sub-index for each pollutant</h3>
+<p>Each pollutant has its own breakpoint table. The sub-index is calculated using
+linear interpolation:</p>
+<pre><code class="language-text">Sub-index = ((I_high - I_low) / (C_high - C_low)) × (C - C_low) + I_low
+</code></pre>
+<p>Where:</p>
+<ul>
+<li><code>C</code> = measured concentration</li>
+<li><code>C_low</code>, <code>C_high</code> = concentration range of the bracket</li>
+<li><code>I_low</code>, <code>I_high</code> = AQI range of the bracket</li>
+</ul>
+<p><strong>Example:</strong> Suppose PM2.5 = 45 µg/m³.</p>
+<ul>
+<li>This falls in the bracket 30–60 µg/m³.</li>
+<li>That bracket maps to AQI 51–100.</li>
+</ul>
+<pre><code class="language-text">Sub-index = ((100 - 51) / (60 - 30)) × (45 - 30) + 51
+          = (49 / 30) × 15 + 51
+          = 24.5 + 51
+          = 75.5
+</code></pre>
+<p>So the PM2.5 sub-index is <strong>75.5</strong>, which is in the "Satisfactory" category.</p>
+<h3 id="step-2-calculate-the-overall-aqi">Step 2: Calculate the overall AQI</h3>
+<blockquote>
+<p><strong>Overall AQI = the highest (worst) valid sub-index among all pollutants.</strong></p>
+</blockquote>
+<p>The pollutant with the worst sub-index is called the <strong>driving pollutant</strong>. For
+example, if PM2.5 gives 75, PM10 gives 90, and NO2 gives 40, then the overall AQI
+is <strong>90</strong> (driven by PM10).</p>
+<h3 id="step-3-apply-the-official-data-rule">Step 3: Apply the official data rule</h3>
+<p>The official CPCB method requires:</p>
+<ol>
+<li>At least <strong>three pollutants</strong>, and</li>
+<li>One of them must be <strong>PM2.5 or PM10</strong>, and</li>
+<li>At least <strong>16 hours of data</strong>.</li>
+</ol>
+<p>Because this project uses a <strong>single live snapshot</strong>, the 16-hour rule cannot be
+met. Therefore, the AQI shown is labelled <strong>"indicative"</strong>, and the API returns
+<code>aqi_data_sufficient = false</code>. This is honest and scientifically correct.</p>
+<hr />
+<h2 id="13-important-data-decisions">13. Important Data Decisions</h2>
+<p>A good project does not only write code. It also explains difficult decisions.
+These are the three most important ones.</p>
+<h3 id="decision-1-co-carbon-monoxide-is-excluded-from-aqi">Decision 1: CO (carbon monoxide) is excluded from AQI</h3>
+<p>CPCB breakpoints for CO are written in <strong>mg/m³</strong>, but all other pollutants are in
+<strong>µg/m³</strong>. The data.gov.in feed does <strong>not declare the unit</strong> for CO. The raw CO
+values are also strange:</p>
+<ul>
+<li>If we treat them as <strong>mg/m³</strong>, CO becomes the worst pollutant at almost every
+  station, which is not realistic.</li>
+<li>If we treat them as <strong>µg/m³</strong>, the values are far too low.</li>
+</ul>
+<p>Because the unit is unconfirmed, the project keeps CO in the dataset (so it is
+still visible) but <strong>does not let CO drive the AQI</strong>. This follows the
+precautionary advice of independent data users. The unit is shown as
+<code>unconfirmed</code>, and the code documents how to enable CO again once the unit is
+confirmed.</p>
+<h3 id="decision-2-aqi-is-capped-at-500">Decision 2: AQI is capped at 500</h3>
+<p>The official CPCB scale ends at <strong>500 (Severe)</strong>. The project does not invent a
+category such as "Severe+". Any value above 500 is reported as <strong>Severe</strong>.</p>
+<h3 id="decision-3-real-pollution-is-not-treated-as-an-error">Decision 3: Real pollution is not treated as an error</h3>
+<p>As explained earlier, the system uses physical limits rather than statistical
+outlier rules. This prevents genuine high-pollution readings from being removed.</p>
+<hr />
+<h2 id="14-database-design">14. Database Design</h2>
+<p>The database has five tables.</p>
+<pre><code class="language-text">+----------------------+        +---------------------------+
+|   monitoring_stations|        |  air_quality_observations |
++----------------------+        +---------------------------+
+| station_id (PK)      |&lt;------&gt;| id (PK)                   |
+| station_name         |        | observation_id (unique)   |
+| state                |        | station_id (FK)           |
+| city                 |        | timestamp                 |
+| latitude             |        | pollutant                 |
+| longitude            |        | pollutant_value           |
+| agency               |        | unit                      |
+| n_pollutants_reported|        | calculated_aqi            |
+| last_update          |        | aqi_category              |
++----------------------+        | data_quality_status       |
+                                | aqi_usable                |
++----------------------+        | subindices_json           |
+|     data_sources     |        +---------------------------+
++----------------------+
+| id (PK)              |        +---------------------------+
+| name                 |        |      ingestion_logs       |
+| url                  |        +---------------------------+
+| license              |        | id (PK)                   |
+| frequency            |        | source_name               |
+| coverage             |        | record_count              |
++----------------------+        | status                    |
+                                | message                   |
++----------------------+        +---------------------------+
+|  data_quality_flags  |
++----------------------+
+| id (PK)              |
+| observation_id       |
+| check_name           |
+| flag_value           |
+| description          |
++----------------------+
+</code></pre>
+<h3 id="simple-explanation-of-each-table">Simple explanation of each table</h3>
+<ul>
+<li><strong>monitoring_stations</strong> – one row per station.</li>
+<li><strong>air_quality_observations</strong> – one row per pollutant reading at a station.</li>
+<li><strong>data_sources</strong> – information about where the data came from.</li>
+<li><strong>data_quality_flags</strong> – details of any quality problems.</li>
+<li><strong>ingestion_logs</strong> – a record of each data-loading operation.</li>
+</ul>
+<p>The relationship between stations and observations is <strong>one-to-many</strong>: one
+station has many observations.</p>
+<hr />
+<h2 id="15-backend-api">15. Backend API</h2>
+<p>The backend exposes a REST API under <code>/api/v1</code>. The API documentation is
+automatically available at <strong><code>/docs</code></strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Endpoint</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/health</code></td>
+<td>Check whether the API is running</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/coverage</code></td>
+<td>National totals and dataset coverage</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/states</code></td>
+<td>List of states</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/cities</code></td>
+<td>List of cities</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/stations</code></td>
+<td>List of stations</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/pollutants</code></td>
+<td>List of pollutants</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/air-quality/latest</code></td>
+<td>Latest observations</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/air-quality/historical</code></td>
+<td>Observations in a date range</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/air-quality/state/{state}</code></td>
+<td>Observations for a state</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/air-quality/city/{city}</code></td>
+<td>Observations for a city</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/analytics/national</code></td>
+<td>National statistics</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/analytics/state</code></td>
+<td>Statistics for all states</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/analytics/state/{state}</code></td>
+<td>Detailed state statistics</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/analytics/city</code></td>
+<td>Statistics for all cities</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/analytics/city/{city}</code></td>
+<td>Detailed city statistics</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/analytics/trends</code></td>
+<td>Pollution trends over time</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/analytics/pollutants</code></td>
+<td>Statistics for all pollutants</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/pollutants/{name}/stats</code></td>
+<td>Statistics for one pollutant</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/aqi/categories</code></td>
+<td>AQI categories and their ranges</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/aqi/stations</code></td>
+<td>AQI for each station</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/data/export</code></td>
+<td>Download data as CSV or JSON</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/data/quality</code></td>
+<td>Data quality report</td>
+</tr>
+</tbody>
+</table>
+<h3 id="example-response-simplified">Example response (simplified)</h3>
+<pre><code class="language-json">{
+  &quot;station&quot;: &quot;Railway Colony, Guwahati - PCBA&quot;,
+  &quot;city&quot;: &quot;Guwahati&quot;,
+  &quot;overall_aqi&quot;: 439.41,
+  &quot;overall_aqi_category&quot;: &quot;Severe&quot;,
+  &quot;n_pollutants&quot;: 5,
+  &quot;aqi_data_sufficient&quot;: false
+}
+</code></pre>
+<hr />
+<h2 id="16-frontend-pages">16. Frontend Pages</h2>
+<p>The website is built with Next.js. Each page has a clear purpose.</p>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Route</th>
+<th>What the user sees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Home</td>
+<td><code>/</code> and <code>/home</code></td>
+<td>Introduction, coverage numbers, quick links</td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td><code>/dashboard</code></td>
+<td>Key indicators and AQI overview</td>
+</tr>
+<tr>
+<td>Map</td>
+<td><code>/map</code></td>
+<td>Monitoring stations on a map</td>
+</tr>
+<tr>
+<td>State</td>
+<td><code>/state</code></td>
+<td>State-wise pollution summary</td>
+</tr>
+<tr>
+<td>City</td>
+<td><code>/city</code></td>
+<td>City-wise pollution summary</td>
+</tr>
+<tr>
+<td>Pollutants</td>
+<td><code>/pollutants</code></td>
+<td>Statistics for each pollutant</td>
+</tr>
+<tr>
+<td>Historical</td>
+<td><code>/historical</code></td>
+<td>Pollution trends over time</td>
+</tr>
+<tr>
+<td>Statistics</td>
+<td><code>/statistics</code></td>
+<td>National and comparative statistics</td>
+</tr>
+<tr>
+<td>Data</td>
+<td><code>/data</code></td>
+<td>Data explorer and export</td>
+</tr>
+<tr>
+<td>About</td>
+<td><code>/about</code></td>
+<td>Project information and methodology</td>
+</tr>
+</tbody>
+</table>
+<h3 id="design-features">Design features</h3>
+<ul>
+<li>Simple navigation bar and sidebar.</li>
+<li>Colour-coded AQI (green for Good, red for Severe).</li>
+<li>Loading messages and error messages with a retry button.</li>
+<li>Responsive layout (works on mobile and desktop).</li>
+<li>Data tables with filtering and pagination.</li>
+</ul>
+<hr />
+<h2 id="17-how-to-run-the-project">17. How to Run the Project</h2>
+<h3 id="requirements">Requirements</h3>
+<ul>
+<li>Python 3.11 or newer</li>
+<li>Node.js 18 or newer</li>
+<li>A data.gov.in API key (only needed to download fresh data)</li>
+</ul>
+<h3 id="step-1-start-the-backend">Step 1: Start the backend</h3>
+<p>Open a terminal in the project root:</p>
+<pre><code class="language-powershell">.\venv\Scripts\python.exe -m pip install -r backend\requirements.txt
+
+cd backend
+..\venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
+</code></pre>
+<p>Open http://localhost:8000/docs to see the API documentation.</p>
+<h3 id="step-2-start-the-frontend">Step 2: Start the frontend</h3>
+<p>Open a second terminal in the project root:</p>
+<pre><code class="language-powershell">cd frontend
+npm install
+Copy-Item .env.example .env.local
+npm run dev
+</code></pre>
+<p>Open http://localhost:3000.</p>
+<h3 id="step-3-optional-refresh-the-data">Step 3 (optional): Refresh the data</h3>
+<p>Create a <code>.env</code> file in the project root and add your API key:</p>
+<pre><code class="language-text">DATA_GOV_IN_API_KEY=your_key_here
+</code></pre>
+<p>Then run the pipeline:</p>
+<pre><code class="language-powershell">.\venv\Scripts\python.exe scripts\download_dataset.py
+.\venv\Scripts\python.exe scripts\validate_dataset.py
+.\venv\Scripts\python.exe scripts\clean_dataset.py
+.\venv\Scripts\python.exe scripts\transform_dataset.py
+.\venv\Scripts\python.exe scripts\generate_summaries.py
+</code></pre>
+<p>Delete <code>data\air_quality.db</code> and restart the backend so it loads the new data.</p>
+<h3 id="step-4-run-the-tests">Step 4: Run the tests</h3>
+<pre><code class="language-powershell">cd backend
+..\venv\Scripts\python.exe -m pytest tests -q
+</code></pre>
+<hr />
+<h2 id="18-results">18. Results</h2>
+<p>The project was tested on a real dataset downloaded on <strong>7 December 2026</strong>.</p>
+<h3 id="data-coverage">Data coverage</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total observations</td>
+<td>4,067</td>
+</tr>
+<tr>
+<td>Monitoring stations</td>
+<td>581</td>
+</tr>
+<tr>
+<td>Cities</td>
+<td>296</td>
+</tr>
+<tr>
+<td>States / Union Territories</td>
+<td>31</td>
+</tr>
+<tr>
+<td>Pollutants</td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<h3 id="aqi-distribution-per-station">AQI distribution (per station)</h3>
+<table>
+<thead>
+<tr>
+<th>AQI Category</th>
+<th>Number of Stations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Good</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Satisfactory</td>
+<td>72</td>
+</tr>
+<tr>
+<td>Moderate</td>
+<td>150</td>
+</tr>
+<tr>
+<td>Poor</td>
+<td>114</td>
+</tr>
+<tr>
+<td>Very Poor</td>
+<td>184</td>
+</tr>
+<tr>
+<td>Severe</td>
+<td>13</td>
+</tr>
+<tr>
+<td>No AQI (no valid PM reading)</td>
+<td>43</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>581</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="aqi-statistics">AQI statistics</h3>
+<table>
+<thead>
+<tr>
+<th>Statistic</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minimum</td>
+<td>26.67</td>
+</tr>
+<tr>
+<td>Median</td>
+<td>240.60</td>
+</tr>
+<tr>
+<td>Mean</td>
+<td>228.90</td>
+</tr>
+<tr>
+<td>Maximum</td>
+<td>439.41</td>
+</tr>
+<tr>
+<td>Standard deviation</td>
+<td>101.70</td>
+</tr>
+</tbody>
+</table>
+<h3 id="system-verification">System verification</h3>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Backend unit tests</td>
+<td>15 passed</td>
+</tr>
+<tr>
+<td>API endpoints tested</td>
+<td>21 returned HTTP 200</td>
+</tr>
+<tr>
+<td>Frontend lint</td>
+<td>No errors or warnings</td>
+</tr>
+<tr>
+<td>Frontend production build</td>
+<td>Successful (15 routes)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-these-results-mean">What these results mean</h3>
+<ul>
+<li>Most stations fall in <strong>Very Poor</strong> or <strong>Moderate</strong> categories.</li>
+<li>13 stations are in the <strong>Severe</strong> category.</li>
+<li>43 stations could not get an AQI because they had no valid PM2.5 or PM10
+  reading.</li>
+<li>The highest AQI is <strong>439.41</strong>, which is in the Severe range.</li>
+<li>These values are realistic for Indian winter conditions and are much more
+  believable than the earlier calculation, which made almost every station
+  "Severe" because of the CO unit problem.</li>
+</ul>
+<hr />
+<h2 id="19-limitations">19. Limitations</h2>
+<p>No project is perfect. The honest limitations are:</p>
+<ol>
+<li><strong>Single snapshot only.</strong> The dataset is one moment in time, not a full day.
+   Therefore, the official 16-hour AQI rule cannot be met, and the AQI is
+   "indicative".</li>
+<li><strong>CO unit is unconfirmed.</strong> CO is shown but excluded from the AQI until the
+   unit is verified.</li>
+<li><strong>Some stations have no AQI.</strong> 43 stations do not have a valid PM2.5 or PM10
+   reading.</li>
+<li><strong>SQLite is used for development.</strong> For a large production system, PostgreSQL
+   with PostGIS would be better.</li>
+<li><strong>No user accounts.</strong> The current system is read-only and public.</li>
+<li><strong>Dependence on data.gov.in.</strong> If the government API is slow or rate-limited,
+   fresh data cannot be downloaded.</li>
+<li><strong>Snapshot freshness.</strong> The data becomes stale over time and must be
+   re-downloaded.</li>
+</ol>
+<hr />
+<h2 id="20-future-scope">20. Future Scope</h2>
+<p>The project can be extended in the following ways:</p>
+<ol>
+<li><strong>Scheduled automatic downloads</strong> every hour using a scheduler such as cron or
+   APScheduler.</li>
+<li><strong>Historical database</strong> built over months and years for real trend analysis.</li>
+<li><strong>PostgreSQL + PostGIS</strong> for production use and advanced map queries.</li>
+<li><strong>User accounts and alerts</strong> so users can receive notifications when AQI is
+   dangerous.</li>
+<li><strong>Machine learning forecasting</strong> to predict tomorrow's AQI.</li>
+<li><strong>Mobile application</strong> using the same REST API.</li>
+<li><strong>Confirm the CO unit</strong> with CPCB and include CO in the AQI.</li>
+<li><strong>Multilingual interface</strong> in Hindi and other Indian languages.</li>
+<li><strong>Health advisories</strong> based on AQI categories.</li>
+<li><strong>Docker deployment</strong> for easy installation on any server.</li>
+</ol>
+<hr />
+<h2 id="21-conclusion">21. Conclusion</h2>
+<p>This project successfully converts raw government air-quality data into a useful,
+easy-to-understand web application. It covers 581 monitoring stations across 31
+states and 296 cities, calculates the CPCB Air Quality Index, stores the data in a
+database, and presents it through a modern website.</p>
+<p>The most important learning from this project is that <strong>data quality matters as
+much as code</strong>. Real data contains missing values, duplicates, inconsistent units,
+and misleading extremes. A good system does not hide these problems; it detects
+them, documents them, and handles them carefully.</p>
+<p>The project also demonstrates a complete real-world workflow:</p>
+<pre><code class="language-text">Data collection -&gt; Validation -&gt; Cleaning -&gt; Transformation
+-&gt; Database -&gt; API -&gt; User Interface
+</code></pre>
+<p>This makes it a practical example of a full-stack data engineering and web
+development project.</p>
+<hr />
+<h2 id="22-glossary">22. Glossary</h2>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Simple meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AQI</strong></td>
+<td>Air Quality Index – one number that shows how polluted the air is</td>
+</tr>
+<tr>
+<td><strong>CPCB</strong></td>
+<td>Central Pollution Control Board, the government body that monitors air quality</td>
+</tr>
+<tr>
+<td><strong>PM2.5</strong></td>
+<td>Very fine dust particles smaller than 2.5 micrometres</td>
+</tr>
+<tr>
+<td><strong>PM10</strong></td>
+<td>Dust particles smaller than 10 micrometres</td>
+</tr>
+<tr>
+<td><strong>NO2</strong></td>
+<td>Nitrogen dioxide, a gas mostly from vehicles</td>
+</tr>
+<tr>
+<td><strong>SO2</strong></td>
+<td>Sulphur dioxide, a gas from burning coal and fuel</td>
+</tr>
+<tr>
+<td><strong>CO</strong></td>
+<td>Carbon monoxide, a gas from incomplete burning</td>
+</tr>
+<tr>
+<td><strong>O3</strong></td>
+<td>Ozone, a gas formed by chemical reactions in sunlight</td>
+</tr>
+<tr>
+<td><strong>NH3</strong></td>
+<td>Ammonia, a gas from agriculture and waste</td>
+</tr>
+<tr>
+<td><strong>Sub-index</strong></td>
+<td>The AQI score for one pollutant</td>
+</tr>
+<tr>
+<td><strong>Breakpoint</strong></td>
+<td>A range of concentration that maps to a range of AQI</td>
+</tr>
+<tr>
+<td><strong>API</strong></td>
+<td>A way for two programs to talk to each other</td>
+</tr>
+<tr>
+<td><strong>REST</strong></td>
+<td>A common style for building web APIs</td>
+</tr>
+<tr>
+<td><strong>Database</strong></td>
+<td>An organised storehouse of data</td>
+</tr>
+<tr>
+<td><strong>SQLite</strong></td>
+<td>A simple database stored in one file</td>
+</tr>
+<tr>
+<td><strong>ORM</strong></td>
+<td>A tool that lets Python work with database tables as objects</td>
+</tr>
+<tr>
+<td><strong>CSV</strong></td>
+<td>A simple text file with comma-separated values</td>
+</tr>
+<tr>
+<td><strong>JSON</strong></td>
+<td>A text format for structured data</td>
+</tr>
+<tr>
+<td><strong>ETL</strong></td>
+<td>Extract, Transform, Load – the process of preparing data</td>
+</tr>
+<tr>
+<td><strong>Snapshot</strong></td>
+<td>A reading taken at one moment in time</td>
+</tr>
+<tr>
+<td><strong>Flag</strong></td>
+<td>A marker that shows a data-quality problem</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="23-possible-viva-questions-and-answers">23. Possible Viva Questions and Answers</h2>
+<h3 id="q1-what-is-the-main-purpose-of-your-project">Q1. What is the main purpose of your project?</h3>
+<p>To collect real air-quality data from the government, calculate the AQI, and show
+it in a simple website so that anyone can understand pollution levels.</p>
+<h3 id="q2-why-did-you-choose-fastapi">Q2. Why did you choose FastAPI?</h3>
+<p>FastAPI is fast, easy to write, and automatically generates API documentation. It
+also works very well with Python's data libraries.</p>
+<h3 id="q3-why-did-you-choose-nextjs-and-react">Q3. Why did you choose Next.js and React?</h3>
+<p>Next.js provides a modern, fast frontend with routing and good performance. React
+makes it easy to build reusable components such as cards and tables.</p>
+<h3 id="q4-what-is-aqi">Q4. What is AQI?</h3>
+<p>AQI is a single number that summarises the pollution level. It is calculated from
+the worst pollutant sub-index. Lower is better.</p>
+<h3 id="q5-how-is-the-overall-aqi-calculated">Q5. How is the overall AQI calculated?</h3>
+<p>First, calculate a sub-index for each pollutant using the CPCB breakpoint formula.
+Then take the highest sub-index as the overall AQI.</p>
+<h3 id="q6-why-are-some-stations-missing-an-aqi">Q6. Why are some stations missing an AQI?</h3>
+<p>Because the official method needs PM2.5 or PM10. If a station has no valid PM
+reading, we cannot calculate a meaningful AQI.</p>
+<h3 id="q7-why-is-your-aqi-called-indicative">Q7. Why is your AQI called "indicative"?</h3>
+<p>The official method needs at least 16 hours of data. We only have a single
+snapshot, so we cannot meet that rule. We show the value but clearly mark it as
+indicative.</p>
+<h3 id="q8-why-did-you-exclude-co-from-aqi">Q8. Why did you exclude CO from AQI?</h3>
+<p>The data source does not declare the unit for CO. If we guess the wrong unit, CO
+dominates the AQI and gives unrealistic results. So we keep CO visible but do not
+let it drive the AQI until the unit is confirmed.</p>
+<h3 id="q9-how-did-you-handle-missing-and-duplicate-data">Q9. How did you handle missing and duplicate data?</h3>
+<p>We did not delete anything. Every row is kept and marked with quality flags. A
+separate <code>aqi_usable</code> column tells the calculation which readings are safe to use.</p>
+<h3 id="q10-what-is-the-difference-between-reported-aqi-and-calculated-aqi">Q10. What is the difference between reported AQI and calculated AQI?</h3>
+<p>Reported AQI is the value given by the source. Calculated AQI is the value our
+system computes from pollutant concentrations using the CPCB formula. The source
+does not provide a final AQI in this dataset, so we calculate it ourselves.</p>
+<h3 id="q11-what-database-did-you-use-and-why">Q11. What database did you use and why?</h3>
+<p>SQLite, because it is simple, requires no separate server, and is perfect for
+development. The code can switch to PostgreSQL by changing one environment
+variable.</p>
+<h3 id="q12-how-do-you-ensure-the-data-is-correct">Q12. How do you ensure the data is correct?</h3>
+<p>We validate timestamps, coordinates, negative values, missing values, duplicates,
+and physically impossible values. We also produce a validation report so the
+results can be checked.</p>
+<h3 id="q13-what-was-the-biggest-challenge">Q13. What was the biggest challenge?</h3>
+<p>Handling real-world data quality, especially the CO unit ambiguity and avoiding
+the mistake of deleting genuine high-pollution readings as "outliers".</p>
+<h3 id="q14-what-did-you-learn-from-this-project">Q14. What did you learn from this project?</h3>
+<p>I learned how to build a complete data pipeline, design a database, create a REST
+API, connect a modern frontend, and make careful decisions about messy real-world
+data.</p>
+<h3 id="q15-can-this-project-be-used-in-real-life">Q15. Can this project be used in real life?</h3>
+<p>Yes. The architecture is suitable for a real system. With scheduled data updates,
+a production database, and confirmed units, it could be deployed publicly.</p>
+<hr />
+<h2 id="24-appendix-project-folder-structure">24. Appendix: Project Folder Structure</h2>
+<pre><code class="language-text">air quality analytics/
+|
++-- backend/                      # FastAPI backend
+|   +-- app/
+|   |   +-- api/v1/               # API endpoints
+|   |   +-- core/                 # configuration
+|   |   +-- database/             # database connection
+|   |   +-- models/               # database tables
+|   |   +-- schemas/              # response models
+|   |   +-- services/             # AQI, analytics, ingestion
+|   +-- tests/                    # automated tests
+|   +-- requirements.txt
+|
++-- data/
+|   +-- raw/                      # downloaded raw data
+|   +-- processed/                # cleaned and processed data
+|   +-- metadata/                 # data dictionary, freshness report
+|   +-- air_quality.db            # SQLite database
+|
++-- frontend/                     # Next.js website
+|   +-- app/                      # pages and routes
+|   +-- components/               # reusable UI components
+|   +-- lib/                      # API client and helpers
+|   +-- public/                   # static assets
+|   +-- package.json
+|
++-- scripts/                      # data pipeline
+|   +-- download_dataset.py
+|   +-- validate_dataset.py
+|   +-- clean_dataset.py
+|   +-- transform_dataset.py
+|   +-- generate_summaries.py
+|
++-- docs/                         # documentation
++-- .env.example                  # environment variable template
++-- test_api.py                   # API connection test
+</code></pre>
+<hr />
+<h3 id="end-of-report">End of Report</h3>
+<blockquote>
+<p><strong>Tip for presentation:</strong> Start with the one-minute explanation in Section 1,
+then show the live dashboard, then explain the pipeline diagram in Section 10,
+and finish with the AQI example in Section 12. That gives a clear story from
+problem to solution.</p>
+</blockquote>
+</body>
+</html>

@@ -1,0 +1,140 @@
+{
+  "dataset": "india_air_quality.csv",
+  "description": "Standardized CPCB air-quality observations (live snapshot)",
+  "source": "Central Pollution Control Board via Open Government Data Platform India (data.gov.in)",
+  "retrieval_timestamp_utc": "2026-12-07T17:23:09.114543Z",
+  "columns": [
+    {
+      "name": "observation_id",
+      "type": "string",
+      "description": "Unique observation identifier (UUID)"
+    },
+    {
+      "name": "timestamp",
+      "type": "datetime_utc",
+      "description": "Observation timestamp in UTC"
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": "Country (India)"
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "State / Union Territory"
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "City"
+    },
+    {
+      "name": "station_name",
+      "type": "string",
+      "description": "Monitoring station name"
+    },
+    {
+      "name": "station_id",
+      "type": "string",
+      "description": "Station identifier"
+    },
+    {
+      "name": "latitude",
+      "type": "float",
+      "description": "Latitude (degrees)"
+    },
+    {
+      "name": "longitude",
+      "type": "float",
+      "description": "Longitude (degrees)"
+    },
+    {
+      "name": "pollutant",
+      "type": "string",
+      "description": "Pollutant (PM2.5, PM10, NO2, SO2, CO, O3, NH3, Pb)"
+    },
+    {
+      "name": "pollutant_value",
+      "type": "float",
+      "description": "Measured concentration (average)"
+    },
+    {
+      "name": "unit",
+      "type": "string",
+      "description": "Unit of measurement (µg/m³ for every pollutant; CO is reported as \"unconfirmed\" because the source does not declare a unit)"
+    },
+    {
+      "name": "reported_aqi",
+      "type": "float",
+      "description": "AQI as reported by source (null if not reported)"
+    },
+    {
+      "name": "data_source",
+      "type": "string",
+      "description": "Originating data source"
+    },
+    {
+      "name": "retrieval_timestamp",
+      "type": "datetime_utc",
+      "description": "When this record was retrieved"
+    },
+    {
+      "name": "data_quality_status",
+      "type": "string",
+      "description": "VALID or FLAGGED (see validation report). FLAGGED rows are retained in the dataset"
+    },
+    {
+      "name": "aqi_usable",
+      "type": "boolean",
+      "description": "False when the reading must not drive the AQI (missing, negative, misplaced or physically implausible); duplicates remain usable"
+    },
+    {
+      "name": "overall_aqi",
+      "type": "float",
+      "description": "Indicative AQI (worst valid sub-index, capped at 500); the official 16-hour rule cannot be met by a single snapshot"
+    },
+    {
+      "name": "overall_aqi_category",
+      "type": "string",
+      "description": "AQI category"
+    },
+    {
+      "name": "aqi_data_sufficient",
+      "type": "boolean",
+      "description": "Whether CPCB data-sufficiency rules met"
+    },
+    {
+      "name": "subindices_json",
+      "type": "string",
+      "description": "Per-pollutant sub-indices as JSON"
+    }
+  ],
+  "aq_categories": [
+    {
+      "aqi": "0-50",
+      "category": "Good"
+    },
+    {
+      "aqi": "51-100",
+      "category": "Satisfactory"
+    },
+    {
+      "aqi": "101-200",
+      "category": "Moderate"
+    },
+    {
+      "aqi": "201-300",
+      "category": "Poor"
+    },
+    {
+      "aqi": "301-400",
+      "category": "Very Poor"
+    },
+    {
+      "aqi": "401-500",
+      "category": "Severe"
+    }
+  ],
+  "methodology": "CPCB National AQI; worst sub-index determines AQI, capped at 500 (top of the CPCB scale); >=3 pollutants incl PM2.5/PM10; >=16 hrs data. The live snapshot cannot satisfy the 16-hour rule, so the stored AQI is indicative and aqi_data_sufficient is False. Readings marked aqi_usable=False are kept but excluded from the index. All concentrations are in µg/m³ except CO, whose source unit is unconfirmed; CO is therefore excluded from the AQI rather than guessed."
+}
