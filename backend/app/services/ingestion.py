@@ -16,14 +16,13 @@ from datetime import datetime, timezone
 
 import pandas as pd
 from sqlalchemy.orm import Session
-
-from app.core.config import BASE_DIR
+from app.core.config import PROCESSED_DATA_DIR
 from app.database.session import SessionLocal, engine
 from app.models.air_quality import (
     Base, DataSource, MonitoringStation, AirQualityObservation, IngestionLog,
 )
 
-PROCESSED_DIR = BASE_DIR / "data" / "processed"
+PROCESSED_DIR = PROCESSED_DATA_DIR
 
 _LOAD_LOCK = threading.Lock()
 

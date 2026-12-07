@@ -15,7 +15,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Response
 from sqlalchemy.orm import Session
 from sqlalchemy import func
 
-from app.core.config import BASE_DIR
+from app.core.config import PROCESSED_DATA_DIR
 from app.database.session import get_db, init_db
 from app.services.ingestion import load_data
 from app.services.analytics import (
@@ -32,7 +32,7 @@ from app.models.air_quality import AirQualityObservation, MonitoringStation
 
 router = APIRouter()
 
-VALIDATION_REPORT = BASE_DIR / "data" / "processed" / "validation_report.json"
+VALIDATION_REPORT = PROCESSED_DATA_DIR / "validation_report.json"
 
 
 def _load_once(db: Session):
