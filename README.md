@@ -1,3 +1,8 @@
+#Live website
+
+https://india-aqi-analytics-platform-k1otk234e-myself-5fec.vercel.app/
+
+
 # India Air Quality Analytics
 
 A full-stack web application for exploring real-time air quality data from CPCB monitoring stations across India. The project ingests data from the Government of India's Open Data Platform (`data.gov.in`), validates and cleans it, calculates CPCB Air Quality Index (AQI) values, serves the data through a FastAPI backend, and visualizes it in a Next.js dashboard.
