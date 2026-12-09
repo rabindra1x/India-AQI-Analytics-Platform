@@ -1,7 +1,6 @@
 #Live website
 
-https://india-aqi-analytics-platform-k1otk234e-myself-5fec.vercel.app/
-
+https://india-aqi-analytics-platform-six.vercel.app/
 
 # India Air Quality Analytics
 
