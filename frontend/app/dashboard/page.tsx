@@ -21,6 +21,7 @@ export default function DashboardPage() {
   const [stations, setStations] = useState<StationAQI[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [visitDate, setVisitDate] = useState("");
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -46,6 +47,19 @@ export default function DashboardPage() {
   useEffect(() => {
     load();
   }, [load]);
+
+  // Shown in the Data Freshness section. Set after mount so every visit
+  // displays that day's date without a server/client hydration mismatch.
+  useEffect(() => {
+    setVisitDate(
+      new Date().toLocaleDateString("en-IN", {
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+      })
+    );
+  }, []);
 
   if (loading) return <Loading label="Loading national dashboard..." />;
 
@@ -168,6 +182,10 @@ export default function DashboardPage() {
         <div className="border-t border-gray-200 pt-8">
           <h3 className="mb-3 font-semibold">Data Freshness</h3>
           <p className="text-muted">
+            Current date:{" "}
+            <span className="font-medium text-secondary">{visitDate || "—"}</span>
+          </p>
+          <p className="mt-1 text-muted">
             Latest snapshot: {formatDateTime(coverage?.latest_timestamp)} ·{" "}
             {coverage?.stale ? "older than 2 hours" : "fresh"} · Data retrieved via
             CPCB API

@@ -18,13 +18,14 @@ A full-stack web application for exploring real-time air quality data from CPCB 
 ## Features
 
 - National coverage summary (states, cities, stations, records, freshness)
+- **Live AQI Tracker** page with city/state search, station selection, browser geolocation, interactive station map, pollutant readings, observation timestamps and stored-history trends
 - Station-level AQI calculation using CPCB breakpoint/sub-index method
 - State, city, station, and pollutant analytics
 - Historical/trend view based on stored timestamps
 - Data explorer with filtering and pagination
 - CSV/JSON export API
 - Data quality/validation report endpoint
-- Interactive frontend pages: Home, Dashboard, Map, State, City, Pollutants, Historical, Statistics, Data, About
+- Interactive frontend pages: Home, Dashboard, **Live AQI**, Map, State, City, Pollutants, Historical, Statistics, Data, About
 
 ## Tech Stack
 
@@ -180,6 +181,7 @@ NEXT_PUBLIC_API_BASE_URL=http://localhost:8000/api/v1
 3. Open `http://localhost:3000`.
 4. Use the sidebar/navigation to explore:
    - **Dashboard** for national AQI overview
+   - **Live AQI** for near-real-time station tracking, city search and browser geolocation
    - **Map** for station locations
    - **State/City** for regional drill-down
    - **Pollutants** for pollutant statistics
@@ -258,6 +260,17 @@ Base URL: `http://localhost:8000/api/v1`
 | GET | `/pollutants/{pollutant}/stats` | Single pollutant stats |
 | GET | `/aqi/categories` | CPCB AQI category ranges |
 | GET | `/aqi/stations` | Station AQI summary |
+| GET | `/live/locations` | States and cities with monitoring coverage (live cache) |
+| GET | `/live/states` | Covered states with current-station counts |
+| GET | `/live/cities?state=...&query=...` | Covered cities with current-station counts |
+| GET | `/live/stations?state=...&city=...&query=...` | Stations with latest snapshot and freshness |
+| GET | `/live/aqi?state=...&city=...` | Per-station AQI for an area (never a city average) |
+| GET | `/live/station/{station_id}` | One station: AQI, pollutants, freshness, nearby stations |
+| GET | `/live/nearest-station?lat=...&lon=...` | Nearest station(s) to browser coordinates |
+| GET | `/live/pollutants` | Pollutant metadata, units, breakpoints and coverage |
+| GET | `/live/history?station_id=...` | Stored observation history for a station |
+| GET | `/live/status` | Source, freshness, ingestion and scheduler status |
+| POST | `/live/refresh` | Ask the backend to re-read the provider snapshot now |
 | GET | `/data/export` | Export data (`format=json` or `format=csv`) |
 | GET | `/data/quality` | Validation/data quality report |
 
@@ -288,7 +301,7 @@ npm run build
 
 | Variable | Purpose | Default |
 |---|---|---|
-| `DATA_GOV_IN_API_KEY` | data.gov.in API key (needed for downloads) | none |
+| `DATA_GOV_IN_API_KEY` | data.gov.in API key (downloads + scheduled live ingestion) | none |
 | `AQI_RESOURCE_ID` | data.gov.in dataset resource ID | `3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69` |
 | `DATABASE_URL` | SQLAlchemy DB URL | local SQLite `data/air_quality.db` |
 | `API_V1_STR` | API prefix | `/api/v1` |
@@ -296,19 +309,86 @@ npm run build
 | `PAGE_LIMIT` | Download page size | `1000` |
 | `PAGE_DELAY_SEC` | Delay between download requests | `1.2` |
 
+### Live AQI / scheduled ingestion (optional)
+
+These variables tune the live tracker and the periodic data.gov.in retrieval. See `.env.example` for the full list.
+
+| Variable | Purpose | Default |
+|---|---|---|
+| `LIVE_INGESTION_ENABLED` | Enable the periodic provider scheduler | `true` |
+| `LIVE_INGESTION_INTERVAL_MINUTES` | Backend re-read interval (provider updates roughly hourly) | `60` |
+| `LIVE_PAGE_LIMIT` | data.gov.in page size (max 1000) | `1000` |
+| `LIVE_API_RETRY_ATTEMPTS` | Attempts per provider request | `5` |
+| `LIVE_API_RETRY_BACKOFF_SECONDS` | Exponential backoff base | `8` |
+| `LIVE_REQUEST_COOLDOWN_SECONDS` | Minimum gap between manual/provider retrievals | `600` |
+| `LIVE_HISTORY_RETENTION_DAYS` | Days of live-ingested history to keep (0 = indefinitely) | `0` |
+| `LIVE_FRESH_MINUTES` | Window in which a reading is labelled "latest" | `90` |
+| `LIVE_RECENT_HOURS` | Window for "updated recently" | `6` |
+| `LIVE_DELAYED_HOURS` | Window for "delayed observation" | `24` |
+| `LIVE_STALE_HOURS` | Window before data is "unavailable" | `72` |
+| `LIVE_CO_UNIT_CONFIRMED` | Include CO in AQI only if source unit is verified | `false` |
+| `LIVE_MIN_24H_HOURS` | Minimum hours for a 24-hour average | `16` |
+| `LIVE_MIN_8H_HOURS` | Minimum hours for an 8-hour average | `6` |
+| `LIVE_NEAREST_RADIUS_KM` | Initial geolocation search radius | `100` |
+| `LIVE_NEAREST_MAX_RADIUS_KM` | Maximum geolocation search radius | `500` |
+| `LIVE_CACHE_TTL_SECONDS` | Backend response cache | `300` |
+| `LIVE_FRONTEND_REFRESH_SECONDS` | Frontend auto-refresh hint | `300` |
+
 ### Frontend `frontend/.env.local`
 
 | Variable | Purpose | Default |
 |---|---|---|
 | `NEXT_PUBLIC_API_BASE_URL` | Backend API base URL | `http://localhost:8000/api/v1` |
 
+## Live AQI Tracker
+
+The **Live AQI** page (`/live-aqi`) is a near-real-time module built on the documented data.gov.in resource. It is not a scraper of undocumented CPCB endpoints.
+
+### How data flows
+
+1. The backend reads `DATA_GOV_IN_API_KEY` from the environment. The key never leaves the backend and is never included in API responses or frontend JavaScript.
+2. On startup, the backend builds a per-station latest snapshot from observations already stored in the database, so the page works immediately after deployment.
+3. When `LIVE_INGESTION_ENABLED=true` and an API key is present, an in-process asyncio task re-reads the provider every `LIVE_INGESTION_INTERVAL_MINUTES`, validates/normalises records, appends new observations, updates the latest snapshot and refreshes the freshness status.
+4. `POST /api/v1/live/refresh` can trigger a retrieval on demand, subject to `LIVE_REQUEST_COOLDOWN_SECONDS`. The provider publishes roughly hourly snapshots; refreshing the page or calling the endpoint does not create a new station measurement.
+
+If no API key is configured, the app still serves stored observations with their real observation and retrieval timestamps, and the status endpoint explicitly reports `not_configured`. No synthetic values are generated.
+
+> **Deployment note:** the scheduler is an in-process task intended for a single backend instance. If you run multiple workers, run ingestion in exactly one dedicated worker/cron job (or disable it in the others) to avoid duplicate provider requests.
+
+### Freshness and status labels
+
+The UI never calls old data "live". The backend classifies every reading:
+
+| Status | Meaning |
+|---|---|
+| `latest` | Inside the fresh window; still the latest available provider reading, not a new measurement caused by a page refresh |
+| `recent` | Recent but older than the fresh window |
+| `delayed` | Delayed observation; not current |
+| `stale` | Stale data; must not be described as live |
+| `unavailable` | No current monitoring data; last stored observation shown only for context |
+
+The station observation timestamp is always displayed separately from the backend retrieval timestamp.
+
+### AQI labelling
+
+- The data.gov.in feed does **not** contain an official AQI field. Official AQI is shown only when a provider actually supplies one.
+- A **calculated** CPCB AQI is produced only when at least three pollutants have satisfied averaging periods and at least one is PM2.5 or PM10.
+- Otherwise the page shows **insufficient data** plus indicative pollutant sub-indices; it does not invent an overall AQI.
+- Station values are never averaged into an official city or state AQI. Missing city coverage is shown as "No current monitoring data available", with coverage suggestions and nearby reporting stations listed separately.
+- CO remains visible but is excluded from AQI calculation until its source unit is confirmed (`LIVE_CO_UNIT_CONFIRMED`).
+
+### Geolocation
+
+"Use My Location" asks the browser for coordinates, sends them only for that request, and returns the nearest monitoring station with recent valid observations when one exists. The page always states that this is a monitoring-station reading, not a measurement at the user's exact location. Manual city search works without granting location permission.
+
 ## Data Quality & AQI Notes
 
 - The pipeline keeps rows and flags quality issues instead of silently deleting readings.
 - Validation flags include missing values, duplicates, invalid timestamps/coords, negatives, and physical-limit outliers.
 - The AQI implementation follows CPCB breakpoint/sub-index logic.
-- The dataset is a live snapshot (not a 24-hour history), so station AQI is treated as **indicative** where 16-hour sufficiency is not met.
+- The dataset is a live snapshot (not a 24-hour history), so station AQI is treated as **indicative** where 16-hour sufficiency is not met. The live module exposes this distinction explicitly rather than labelling indicative values as a full AQI.
 - CO is retained in the dataset but excluded from AQI driving logic when unit confidence is insufficient (see project docs/code for rationale).
+- Live history grows only through periodic ingestion. A single provider snapshot cannot create a trend; the history chart shows stored observations only, with no interpolation.
 
 ## Troubleshooting
 
@@ -317,14 +397,19 @@ npm run build
   - Confirm `frontend/.env.local` has `NEXT_PUBLIC_API_BASE_URL=http://localhost:8000/api/v1`.
   - Check backend health: http://localhost:8000/api/v1/health
 
-- **`DATA_GOV_IN_API_KEY is not set` when downloading**
+- **`DATA_GOV_IN_API_KEY is not set` when downloading or refreshing live data**
   - Create `.env` from `.env.example` and add a valid data.gov.in API key.
+  - The live page still works from stored observations; `/api/v1/live/status` reports `not_configured` and never fabricates new values.
+
+- **Live page says "Delayed observation", "Stale data" or "Data unavailable"**
+  - This is the correct label for an older observation. Check the station observation timestamp and the backend retrieval timestamp; refreshing the page does not create a new station reading.
+  - To try a fresh provider retrieval, configure an API key and use "Check source now" or `POST /api/v1/live/refresh`.
 
 - **Port already in use**
   - Run backend on another port (e.g. `--port 8001`) and update `NEXT_PUBLIC_API_BASE_URL` accordingly.
 
-- **Stale/old data shown**
-  - Re-run the data pipeline and reload the DB (delete `data/air_quality.db`, restart backend).
+- **Stale/old data shown in the analytical pages**
+  - Re-run the data pipeline and reload the DB (delete `data/air_quality.db`, restart backend). The Live AQI page labels its own freshness independently.
 
 - **CORS error in browser**
   - Add your frontend origin to `BACKEND_CORS_ORIGINS` in `.env` and restart backend.

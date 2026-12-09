@@ -34,4 +34,9 @@ def get_db():
 
 def init_db():
     """Create all tables."""
+    # Import the model package inside the function to avoid a circular import
+    # (models import Base from this module) while ensuring every table is
+    # registered before create_all runs.
+    from app import models  # noqa: F401
+
     Base.metadata.create_all(bind=engine)

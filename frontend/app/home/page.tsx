@@ -54,7 +54,10 @@ export default function HomePage() {
               interactive charts, and geographical visualization.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
-              <Link href="/dashboard" className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-blue-800">
+              <Link href="/live-aqi" className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-blue-800">
+                Live AQI Tracker
+              </Link>
+              <Link href="/dashboard" className="rounded-md border border-primary px-4 py-2 text-sm font-medium text-primary hover:bg-blue-50">
                 Explore Dashboard
               </Link>
               <Link href="/map" className="rounded-md border border-primary px-4 py-2 text-sm font-medium text-primary hover:bg-blue-50">
@@ -117,6 +120,7 @@ export default function HomePage() {
               <Card>
                 <h2 className="mb-4 text-xl font-semibold">Key Features</h2>
                 <ul className="space-y-3 text-muted">
+                  <li>Live AQI tracker with city search and browser geolocation</li>
                   <li>Interactive station map with AQI colour coding</li>
                   <li>State-wise and city-wise air quality analysis</li>
                   <li>CPCB-compliant AQI methodology</li>

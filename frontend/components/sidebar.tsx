@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 const links = [
   { href: "/", label: "Home", exact: true },
   { href: "/dashboard", label: "Dashboard" },
+  { href: "/live-aqi", label: "Live AQI Tracker" },
   { href: "/map", label: "India Map" },
   { href: "/state", label: "State Analysis" },
   { href: "/city", label: "City Analysis" },
