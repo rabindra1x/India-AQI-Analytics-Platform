@@ -39,7 +39,6 @@ venv/
 .venv/
 env/
 ENV/
-.env.example/
 # Tool caches
 .pytest_cache/
 .mypy_cache/
